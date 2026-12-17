@@ -213,6 +213,28 @@ def test_about_dialog_institutional_card_and_orcid_link(root, monkeypatch):
     dlg.destroy()
 
 
+def test_about_dialog_shows_clickable_version_doi(root, monkeypatch):
+    assert gui.DOI == "10.5281/zenodo.25333474"
+    assert gui.DOI_URL == "https://doi.org/10.5281/zenodo.25333474"
+    app = gui.Application(root)
+    calls = []
+    monkeypatch.setattr(gui.webbrowser, "open",
+                        lambda url, new=0: calls.append((url, new)) or True)
+    dlg = tk.Toplevel(root)
+    app._build_about(dlg)
+    root.update_idletasks()
+    doi_text = i18n.t("DOI: {doi}", doi=gui.DOI)
+    assert doi_text in _texts(dlg)
+    assert calls == []
+    doi_button = next(
+        widget for widget in _widgets(dlg)
+        if isinstance(widget, tk.Button) and str(widget.cget("text")) == doi_text
+    )
+    doi_button.invoke()
+    assert calls == [(gui.DOI_URL, 2)]
+    dlg.destroy()
+
+
 def test_gui_logo_controls_and_language_state(root, tmp_path, monkeypatch):
     app = gui.Application(root)
     root.update()

@@ -208,6 +208,7 @@ TEXTOS = {
     "Facultad de Ciencias Sociales y de la Comunicación": "Faculty of Social Sciences and Communication",
     "Departamento de Comunicación Audiovisual y Publicidad": "Department of Audiovisual Communication and Advertising",
     "ORCID: {orcid}": "ORCID: {orcid}",
+    "DOI: {doi}": "DOI: {doi}",
     "Los pesos personalizados deben ser números.": "Custom weights must be numbers.",
     "Los pesos personalizados deben ser una tabla código = peso.": "Custom weights must be a table of code = weight.",
     "Los pesos personalizados deben sumar más de cero.": "Custom weights must add up to more than zero.",

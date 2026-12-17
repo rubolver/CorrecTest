@@ -71,6 +71,7 @@ def test_textos_identidad_institucional_en_tres_idiomas():
         assert i18n.t(gui.DEPARTMENT_KEY) == departamento[language]
         assert i18n.t(gui.INSTITUTION_HEADING_KEY)
         assert i18n.t("ORCID: {orcid}", orcid=gui.ORCID) == f"ORCID: {gui.ORCID}"
+        assert i18n.t("DOI: {doi}", doi="10.5281/zenodo.1234567") == "DOI: 10.5281/zenodo.1234567"
 
 
 def test_boton_junto_a_acerca_de_cambia_idioma_y_conserva_datos(root):

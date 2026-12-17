@@ -32,11 +32,15 @@ def _read_version():
 
 VERSION = _read_version()
 
-# ---- Central release and dissemination settings (final pass: fill DOI when Zenodo assigns it) ----
+# ---- Central release and dissemination settings ----
 REPO_URL = "https://github.com/rubolver/CorrecTest"
 RELEASES_URL = f"{REPO_URL}/releases"
-DOI = ""  # e.g. "10.5281/zenodo.0000000"; when set, it is shown, linked and encoded in a QR code.
-DOI_URL = f"https://doi.org/{DOI}" if DOI else ""
+# Zenodo DOIs for the archived release v1.0.0: the version DOI identifies this release and the
+# concept DOI identifies the project across all versions.
+DOI_VERSION = "10.5281/zenodo.25333474"
+CONCEPT_DOI = "10.5281/zenodo.25333473"
+DOI_URL = f"https://doi.org/{DOI_VERSION}" if DOI_VERSION else ""
+CONCEPT_DOI_URL = f"https://doi.org/{CONCEPT_DOI}" if CONCEPT_DOI else ""
 
 AUTHOR = "Rubén Olveira-Araujo"
 ORCID = "0000-0003-4797-8746"
@@ -238,7 +242,7 @@ def prepare_qr():
     COMUN.mkdir(parents=True, exist_ok=True)
     make_qr("qr_repo", REPO_URL)
     make_qr("qr_releases", RELEASES_URL)
-    if DOI:
+    if DOI_VERSION:
         make_qr("qr_doi", DOI_URL)
     else:
         stale = COMUN / "qr_doi.png"
@@ -249,14 +253,18 @@ def prepare_qr():
 def config_values(manual):
     lang = manual["lang"]
     aff = manual["affiliation"]
-    if DOI:
-        doi_text = DOI
+    if DOI_VERSION:
+        doi_text = DOI_VERSION
         doi_qr = '<img src="doc_assets/comun/qr_doi.png" alt="QR DOI">'
         apa_software_url = DOI_URL
+        apa_manual_url = DOI_URL
     else:
         doi_text = DOI_PENDING[lang]
         doi_qr = f'<div class="qr-pending">{DOI_PENDING_SHORT[lang]}</div>'
         apa_software_url = REPO_URL
+        apa_manual_url = RELEASES_URL
+    concept_doi = CONCEPT_DOI or DOI_VERSION or DOI_PENDING[lang]
+    concept_doi_url = CONCEPT_DOI_URL if CONCEPT_DOI else (DOI_URL if DOI_VERSION else REPO_URL)
     values = {
         "version": VERSION,
         "author": AUTHOR,
@@ -273,7 +281,13 @@ def config_values(manual):
         "releases_label": RELEASES_LABEL,
         "doi_text": doi_text,
         "doi_qr": doi_qr,
+        "doi_version": DOI_VERSION or DOI_PENDING[lang],
+        "doi_version_url": DOI_URL if DOI_VERSION else REPO_URL,
+        "doi_concept": concept_doi,
+        "doi_concept_url": concept_doi_url,
         "apa_software_url": apa_software_url,
+        "apa_manual_url": apa_manual_url,
+        "apa_publisher": "Zenodo" if DOI_VERSION else "GitHub",
     }
     if lang == "es":
         values["date_label"] = "Diciembre de 2026"

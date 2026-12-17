@@ -5,6 +5,10 @@
   "alternateName": "correctest",
   "description": "Automated Multiple-Choice Exam Correction for Higher Education. Local, offline desktop and command-line tool that generates printable multiple-choice answer sheets and grades scanned or photographed exams, with manual review of doubtful marks and item analysis reports.",
   "version": "1.0.0",
+  "datePublished": "2026-12-17",
+  "identifier": "https://doi.org/10.5281/zenodo.25333474",
+  "url": "https://doi.org/10.5281/zenodo.25333473",
+  "codeRepository": "https://github.com/rubolver/CorrecTest",
   "license": "https://spdx.org/licenses/MIT.html",
   "programmingLanguage": {
     "@type": "ComputerLanguage",

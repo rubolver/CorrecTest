@@ -134,10 +134,10 @@
 
   <h2 id="s12">1.2 La pantalla inicial</h2>
   <p>Al abrir la aplicación verás una cabecera azul con el nombre <strong>CorrecTest</strong>, el lema oficial en inglés, el botón <span class="quote-ui">«Idioma: Castellano»</span> y el enlace <span class="quote-ui">«Acerca de»</span>, y tres pestañas de trabajo: <strong>«1. Generar plantilla»</strong>, <strong>«2. Corregir exámenes»</strong> y <strong>«3. Ayuda y comentarios»</strong>. La primera se abre por defecto. La ventana se ajusta al espacio disponible de la pantalla y todas las pestañas tienen barra de desplazamiento vertical.</p>
-  <p>En la franja inferior se muestran el logotipo y el nombre de la EHU, el copyright <strong>© 2026 Rubén Olveira-Araujo</strong>, la versión y la licencia MIT. La ventana «Acerca de» recoge la autoría completa: nombre, universidad, facultad, departamento, ORCID como enlace y texto de la licencia MIT.</p>
+  <p>En la franja inferior se muestran el logotipo y el nombre de la EHU, el copyright <strong>© 2026 Rubén Olveira-Araujo</strong>, la versión y la licencia MIT. La ventana «Acerca de» recoge la autoría completa: nombre, universidad, facultad, departamento, ORCID y DOI de versión como enlaces, y el texto de la licencia MIT.</p>
   <figure><img class="shot w168" src="doc_assets/es/01_inicio.png" alt="Pantalla inicial de CorrecTest con la pestaña Generar plantilla"><figcaption><b>Figura 1.</b> Pantalla inicial de CorrecTest con los valores por defecto. En la captura, la ruta de salida apunta a la carpeta pública de ejemplo; en un equipo normal lo hace al Escritorio.</figcaption></figure>
   <p>En la pestaña inicial encontrarás la configuración completa de la plantilla, las instrucciones que se imprimirán en la hoja, el logo y la ruta de guardado. Los botones <span class="quote-ui">«Generar plantilla PDF»</span> y <span class="quote-ui">«Abrir PDF generado»</span> son el punto de partida del capítulo 2.</p>
-  <figure><img class="shot w126" src="doc_assets/es/15_acerca_de.png" alt="Ventana Acerca de CorrecTest con la tarjeta de autoría e institución"><figcaption><b>Figura 2.</b> Ventana «Acerca de»: autoría, universidad, facultad, departamento, ORCID como enlace y licencia MIT. El botón ORCID solo abre el navegador cuando se pulsa.</figcaption></figure>
+  <figure><img class="shot w126" src="doc_assets/es/15_acerca_de.png" alt="Ventana Acerca de CorrecTest con la tarjeta de autoría e institución"><figcaption><b>Figura 2.</b> Ventana «Acerca de»: autoría, universidad, facultad, departamento, ORCID y DOI de versión como enlaces, y licencia MIT. Los botones ORCID y DOI solo abren el navegador cuando se pulsan.</figcaption></figure>
 
   <h2 id="s13">1.3 Idioma de la interfaz</h2>
   <p>El botón de idioma alterna con cada clic entre <strong>Castellano</strong> (idioma por defecto), <strong>Euskara</strong> y <strong>English</strong>. El cambio se aplica al instante a toda la interfaz, los diálogos, las instrucciones por defecto, las plantillas, los informes Excel y la página de revisión; los datos ya introducidos se conservan. Al volver a abrir el programa siempre se inicia en castellano.</p>
@@ -576,7 +576,7 @@ A2;ACBBCDABDCAB</pre>
   <div class="grid2">
     <div class="card soft"><h3>Persona autora</h3>
       <p><strong>{{author}}</strong><br>ORCID: <a href="{{orcid_url}}">{{orcid}}</a></p>
-      <p style="margin-bottom:0">El código se distribuye bajo licencia MIT © 2026 {{author}}. La aplicación muestra la autoría en la franja inferior de la ventana y en la ventana «Acerca de», y los ejecutables de Windows incluyen autor, copyright y versión en sus propiedades.</p>
+      <p style="margin-bottom:0">El código se distribuye bajo licencia MIT © 2026 {{author}}. La aplicación muestra la autoría en la franja inferior de la ventana y en la ventana «Acerca de», que incluye el DOI de versión como enlace; los ejecutables de Windows incluyen autor, copyright y versión en sus propiedades.</p>
     </div>
     <div class="card"><h3>Afiliación institucional</h3>
       <p><strong>{{univ}}</strong><br>{{faculty}}<br>{{department}}</p>
@@ -587,10 +587,10 @@ A2;ACBBCDABDCAB</pre>
   <h2 id="s92">9.2 Cómo citar CorrecTest y este manual</h2>
   <p>Si utilizas CorrecTest en docencia, investigación o materiales de formación, cita el software con sus datos de versión. Si distribuyes o adaptas este manual, cita también la guía. Las referencias siguen el estilo APA, 7.ª edición.</p>
   <h3>Software</h3>
-  <div class="cite"><p class="ref">Olveira-Araujo, R. (2026). <em>CorrecTest</em> (Versión {{version}}) [Software]. GitHub. <span class="url">{{apa_software_url}}</span></p></div>
+  <div class="cite"><p class="ref">Olveira-Araujo, R. (2026). <em>CorrecTest</em> (Versión {{version}}) [Software]. {{apa_publisher}}. <span class="url">{{apa_software_url}}</span></p></div>
   <h3>Manual</h3>
-  <div class="cite"><p class="ref">Olveira-Araujo, R. (2026). <em>Manual de uso y resolución de incidencias de CorrecTest</em> (Versión {{version}}) [Guía práctica]. GitHub. <span class="url">{{releases_url}}</span></p></div>
-  <div class="callout info"><span class="ci">i</span><p><strong>Metadatos y DOI.</strong> Los metadatos de citación están en <code>CITATION.cff</code>, <code>codemeta.json</code> y <code>.zenodo.json</code> en el repositorio; puedes importar <code>CITATION.cff</code> en tu gestor de referencias. En esta versión, el DOI de Zenodo está {{doi_text}}; cuando se publique, se añadirá también a los metadatos, a la página de versiones y a la portada de la documentación. Para citar el proyecto completo usa el DOI de concepto; para una versión concreta, el DOI de esa versión.</p></div>
+  <div class="cite"><p class="ref">Olveira-Araujo, R. (2026). <em>Manual de uso y resolución de incidencias de CorrecTest</em> (Versión {{version}}) [Guía práctica]. {{apa_publisher}}. <span class="url">{{apa_manual_url}}</span></p></div>
+  <div class="callout info"><span class="ci">i</span><p><strong>Metadatos y DOI.</strong> Los metadatos de citación están en <code>CITATION.cff</code>, <code>codemeta.json</code> y <code>.zenodo.json</code> en el repositorio; puedes importar <code>CITATION.cff</code> en tu gestor de referencias. El DOI de esta versión es <a href="{{doi_version_url}}">{{doi_version}}</a> y el DOI de concepto, que identifica el proyecto en todas sus versiones, es <a href="{{doi_concept_url}}">{{doi_concept}}</a>. Para citar esta versión 1.0.0 usa el DOI de versión; para citar el proyecto en conjunto, usa el DOI de concepto. Ambos están registrados en Zenodo y enlazados desde la página de versiones.</p></div>
 
   <h2 id="s93">9.3 Licencias y códigos QR</h2>
   <div class="license-grid">

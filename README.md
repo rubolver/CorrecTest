@@ -9,12 +9,14 @@ un enlace en el navegador cuando la persona usuaria lo solicita desde «Ayuda y 
 ## Aplicación de escritorio
 
 Las versiones publicadas en [GitHub Releases](https://github.com/rubolver/CorrecTest/releases)
-incluyen dos ejecutables para Windows:
+incluyen el paquete completo `CorrecTest_1.0.0.zip`, con los ejecutables y los manuales, y además
+los archivos individuales:
 
 - `CorrecTest.exe`: versión portable; se ejecuta sin instalar.
 - `CorrecTest_Instalador.exe`: instala CorrecTest en el usuario actual y crea accesos directos.
+- `Manual_CorrecTest.pdf` (castellano), `Manual_CorrecTest_eu.pdf` (euskera), `Manual_CorrecTest_en.pdf` (inglés) y `Guia_Rapida_CorrecTest.pdf` (guía rápida imprimible).
 
-Si compilas el proyecto localmente con `construir_ejecutables.ps1`, ambos se generan en `dist/`.
+Si compilas el proyecto localmente con `construir_ejecutables.ps1`, ambos ejecutables se generan en `dist/`.
 
 La aplicación tiene tres pestañas y dispone de barra de desplazamiento vertical en todas para
 poder acceder a todos los controles en portátiles y pantallas pequeñas. La ventana se abre
@@ -30,8 +32,8 @@ En la franja inferior de la ventana se muestra el logotipo de la EHU, el nombre 
 (Universidad del País Vasco / Euskal Herriko Unibertsitatea (EHU)), el copyright del autor
 (© 2026 Rubén Olveira-Araujo), la versión y la licencia. La ventana «Acerca de» incluye además
 el bloque «Autoría e institución» con el nombre de la persona autora, la universidad, la
-facultad, el departamento y el ORCID como enlace. El lema de marca se mantiene siempre en
-inglés.
+facultad, el departamento, el ORCID y el DOI de versión como enlaces. El lema de marca se
+mantiene siempre en inglés.
 
 1. **Generar plantilla**: elige modelo (A-F), bloque (1-4 o «Sin bloque»), cantidad de ítems
    (1-50; por defecto 30), número de opciones de respuesta (2-5, de A-B a A-E; siempre se añade
@@ -291,4 +293,14 @@ Las sugerencias, mejoras y errores se pueden comunicar desde la pestaña «Ayuda
 - **Manual, guías y documentación:** Creative Commons Atribución 4.0 Internacional (CC BY 4.0). Consulta [LICENSE-DOCS](LICENSE-DOCS).
 - **Hojas y datos de ejemplo:** CC0 1.0 Universal, siempre con datos ficticios. Consulta [ejemplo/LICENSE](ejemplo/LICENSE).
 
-La autoría y los metadatos de citación están en [CITATION.cff](CITATION.cff); el DOI se añadirá cuando se publique la release. La versión actual es la 1.0.0.
+## Cómo citar
+
+La autoría y los metadatos de citación están en [CITATION.cff](CITATION.cff). La versión actual es la **1.0.0**, publicada el 17 de diciembre de 2026.
+
+- **DOI de esta versión:** [10.5281/zenodo.25333474](https://doi.org/10.5281/zenodo.25333474)
+- **DOI de concepto (todas las versiones):** [10.5281/zenodo.25333473](https://doi.org/10.5281/zenodo.25333473)
+- **Registro en Zenodo:** <https://zenodo.org/records/25333474>
+
+**Software (APA 7.ª):** Olveira-Araujo, R. (2026). *CorrecTest* (Versión 1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25333474
+
+**Manual (APA 7.ª):** Olveira-Araujo, R. (2026). *Manual de uso y resolución de incidencias de CorrecTest* (Versión 1.0.0) [Guía práctica]. Zenodo. https://doi.org/10.5281/zenodo.25333474

@@ -4,7 +4,7 @@ Las notas siguen la [política de versiones](docs/politica-versiones.md). La ref
 
 ## 1.0.0 — versión inicial
 
-Estado: pendiente de publicación. La fecha, las descargas y las sumas SHA-256 se añaden en la Release al publicarla.
+Estado: publicada el 17 de diciembre de 2026. DOI de versión: [10.5281/zenodo.25333474](https://doi.org/10.5281/zenodo.25333474). DOI de concepto: [10.5281/zenodo.25333473](https://doi.org/10.5281/zenodo.25333473). Las descargas, el paquete completo y las sumas SHA-256 están en la Release de GitHub y en [Zenodo](https://zenodo.org/records/25333474).
 
 ### Qué cambia
 
@@ -17,7 +17,7 @@ Estado: pendiente de publicación. La fecha, las descargas y las sumas SHA-256 s
 - Genera un informe maestro con pestañas Resumen, Alumnos, Respuestas, Análisis de ítems e Incidencias, donde se listan por separado dudas, DNI repetidos, correcciones manuales inválidas, documentos cambiados, hojas sin respuestas correctas y errores; incluye análisis de ítems por pregunta con avisos de discriminación baja y distractores sin elecciones, y fiabilidad KR-20 por examen.
 - Incluye la pestaña «Ayuda y comentarios» con novedades locales, acceso a la página de versiones publicadas cuando se pulsa (con enlace copiable si el navegador no se abre), diagnóstico sin datos personales y acceso a los formularios de incidencia y sugerencias.
 - Todo funciona en local, sin IA, sin cuentas y sin servicios externos.
-- La autoría aparece en la franja inferior de la aplicación y en «Acerca de» (con facultad y departamento), y los ejecutables de Windows incluyen autor, copyright y versión en sus propiedades; los metadatos de citación recogen la afiliación institucional.
+- La autoría aparece en la franja inferior de la aplicación y en «Acerca de» (con facultad, departamento, ORCID y DOI de versión como enlaces), y los ejecutables de Windows incluyen autor, copyright y versión en sus propiedades; los metadatos de citación recogen la afiliación institucional y el DOI.
 
 ### ¿Afecta a las notas?
 
@@ -25,7 +25,7 @@ No. Es la primera versión pública; no hay versiones anteriores cuyas notas pue
 
 ### ¿Qué tengo que hacer?
 
-Descargar `CorrecTest.exe` (portable) o `CorrecTest_Instalador.exe` desde la página de versiones.
+Descargar `CorrecTest.exe` (portable), `CorrecTest_Instalador.exe` o el paquete `CorrecTest_1.0.0.zip` con los ejecutables y los cuatro manuales desde la página de versiones.
 
 ### Compatibilidad
 
@@ -37,4 +37,4 @@ Ninguna conocida.
 
 ### Descarga y verificación
 
-Los enlaces de descarga y las sumas SHA-256 están en la Release de la versión.
+Los enlaces de descarga, las sumas SHA-256 y el DOI de la versión están en la Release y en el registro de [Zenodo](https://zenodo.org/records/25333474).

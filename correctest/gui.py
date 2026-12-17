@@ -21,6 +21,8 @@ AUTHOR = "Rubén Olveira-Araujo"
 COPYRIGHT = f"© 2026 {AUTHOR}"
 ORCID = "0000-0003-4797-8746"
 ORCID_URL = f"https://orcid.org/{ORCID}"
+DOI = "10.5281/zenodo.25333474"
+DOI_URL = f"https://doi.org/{DOI}"
 INSTITUTION_HEADING_KEY = "Autoría e institución"
 INSTITUTION_KEY = "Universidad del País Vasco / Euskal Herriko Unibertsitatea (EHU)"
 FACULTY_KEY = "Facultad de Ciencias Sociales y de la Comunicación"
@@ -441,6 +443,11 @@ class Application:
                   activebackground="#FFFFFF", activeforeground="#1F3864", relief="flat",
                   bd=0, highlightthickness=0, cursor="hand2", font=(FONT, 9, "underline"),
                   command=self._open_orcid).pack(anchor="w", pady=(3, 0))
+        if DOI:
+            tk.Button(institution, text=t("DOI: {doi}", doi=DOI), bg="#FFFFFF", fg=NAVY,
+                      activebackground="#FFFFFF", activeforeground="#1F3864", relief="flat",
+                      bd=0, highlightthickness=0, cursor="hand2", font=(FONT, 9, "underline"),
+                      command=self._open_doi).pack(anchor="w", pady=(1, 0))
 
         ttk.Label(body, text=t("Licencia MIT"), font=(FONT, 10, "bold"),
                   foreground=NAVY).pack(anchor="w")
@@ -460,6 +467,12 @@ class Application:
     def _open_orcid(self):
         try:
             return bool(webbrowser.open(ORCID_URL, new=2))
+        except Exception:
+            return False
+
+    def _open_doi(self):
+        try:
+            return bool(webbrowser.open(DOI_URL, new=2))
         except Exception:
             return False
 

@@ -126,10 +126,10 @@
 
   <h2 id="s12">1.2 The start screen</h2>
   <p>When you open the application you will see a blue header with <strong>CorrecTest</strong>, the official English tagline, the <span class="quote-ui">“Language: English”</span> button and the <span class="quote-ui">“About”</span> link, and three working tabs: <strong>“1. Generate template”</strong>, <strong>“2. Grade exams”</strong> and <strong>“3. Help and feedback”</strong>. The first one opens by default. The window fits the available screen space and all tabs have a vertical scrollbar.</p>
-  <p>The bottom strip shows the EHU logo and name, the copyright <strong>© 2026 Rubén Olveira-Araujo</strong>, the version and the MIT licence. The “About” window shows full authorship: name, university, faculty, department, ORCID as a link and the MIT licence text.</p>
+  <p>The bottom strip shows the EHU logo and name, the copyright <strong>© 2026 Rubén Olveira-Araujo</strong>, the version and the MIT licence. The “About” window shows full authorship: name, university, faculty, department, ORCID and the version DOI as links, and the MIT licence text.</p>
   <figure><img class="shot w168" src="doc_assets/en/01_inicio.png" alt="CorrecTest start screen with the Generate template tab"><figcaption><b>Figure 1.</b> CorrecTest start screen with the default values. In the screenshot the output path points to the public demo folder; on a normal computer it points to the Desktop.</figcaption></figure>
   <p>On the initial tab you will find the full template configuration, the instructions to be printed on the sheet, the logo and the save path. The buttons <span class="quote-ui">“Generate PDF template”</span> and <span class="quote-ui">“Open generated PDF”</span> are the starting point of chapter 2.</p>
-  <figure><img class="shot w126" src="doc_assets/en/15_acerca_de.png" alt="About CorrecTest window with the authorship and institution card"><figcaption><b>Figure 2.</b> “About” window: authorship, university, faculty, department, ORCID as a link and MIT licence. The ORCID button only opens the browser when clicked.</figcaption></figure>
+  <figure><img class="shot w126" src="doc_assets/en/15_acerca_de.png" alt="About CorrecTest window with the authorship and institution card"><figcaption><b>Figure 2.</b> “About” window: authorship, university, faculty, department, ORCID and version DOI as links, and MIT licence. The ORCID and DOI buttons only open the browser when clicked.</figcaption></figure>
 
   <h2 id="s13">1.3 Interface language</h2>
   <p>The language button cycles on each click between <strong>Castellano</strong> (default language), <strong>Euskara</strong> and <strong>English</strong>. The change applies instantly to the whole interface, dialogs, default instructions, templates, Excel reports and the review page; data already entered is preserved. When you reopen the program it always starts in Spanish.</p>
@@ -560,7 +560,7 @@ A2;ACBBCDABDCAB</pre>
   <div class="grid2">
     <div class="card soft"><h3>Author</h3>
       <p><strong>{{author}}</strong><br>ORCID: <a href="{{orcid_url}}">{{orcid}}</a></p>
-      <p style="margin-bottom:0">The code is distributed under the MIT licence © 2026 {{author}}. The application shows authorship in the bottom strip of the window and in the “About” window, and the Windows executables include author, copyright and version in their properties.</p>
+      <p style="margin-bottom:0">The code is distributed under the MIT licence © 2026 {{author}}. The application shows authorship in the bottom strip of the window and in the “About” window, which includes the version DOI as a link; the Windows executables include author, copyright and version in their properties.</p>
     </div>
     <div class="card"><h3>Institutional affiliation</h3>
       <p><strong>{{univ}}</strong><br>{{faculty}}<br>{{department}}</p>
@@ -571,10 +571,10 @@ A2;ACBBCDABDCAB</pre>
   <h2 id="s92">9.2 How to cite CorrecTest and this manual</h2>
   <p>If you use CorrecTest in teaching, research or training materials, cite the software with its version data. If you distribute or adapt this manual, cite the guide as well. References follow APA style, 7th edition.</p>
   <h3>Software</h3>
-  <div class="cite"><p class="ref">Olveira-Araujo, R. (2026). <em>CorrecTest</em> (Versión {{version}}) [Software]. GitHub. <span class="url">{{apa_software_url}}</span></p></div>
+  <div class="cite"><p class="ref">Olveira-Araujo, R. (2026). <em>CorrecTest</em> (Versión {{version}}) [Software]. {{apa_publisher}}. <span class="url">{{apa_software_url}}</span></p></div>
   <h3>Manual</h3>
-  <div class="cite"><p class="ref">Olveira-Araujo, R. (2026). <em>Manual de uso y resolución de incidencias de CorrecTest</em> (Versión {{version}}) [Guía práctica]. GitHub. <span class="url">{{releases_url}}</span></p></div>
-  <div class="callout info"><span class="ci">i</span><p><strong>Metadata and DOI.</strong> Citation metadata is in <code>CITATION.cff</code>, <code>codemeta.json</code> and <code>.zenodo.json</code> in the repository; you can import <code>CITATION.cff</code> into your reference manager. In this version, the Zenodo DOI is {{doi_text}}; once published, it will also be added to the metadata, the releases page and the documentation. To cite the whole project use the concept DOI; for a specific version, use that version's DOI. The official bibliographic data of the references remain in Spanish, as given above.</p></div>
+  <div class="cite"><p class="ref">Olveira-Araujo, R. (2026). <em>Manual de uso y resolución de incidencias de CorrecTest</em> (Versión {{version}}) [Guía práctica]. {{apa_publisher}}. <span class="url">{{apa_manual_url}}</span></p></div>
+  <div class="callout info"><span class="ci">i</span><p><strong>Metadata and DOI.</strong> Citation metadata is in <code>CITATION.cff</code>, <code>codemeta.json</code> and <code>.zenodo.json</code> in the repository; you can import <code>CITATION.cff</code> into your reference manager. The DOI of this version is <a href="{{doi_version_url}}">{{doi_version}}</a> and the concept DOI, which identifies the project across all versions, is <a href="{{doi_concept_url}}">{{doi_concept}}</a>. To cite version 1.0.0 use the version DOI; to cite the project as a whole use the concept DOI. Both are registered in Zenodo and linked from the releases page. The official bibliographic data of the references remain in Spanish, as given above.</p></div>
 
   <h2 id="s93">9.3 Licences and QR codes</h2>
   <div class="license-grid">

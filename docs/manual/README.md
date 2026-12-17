@@ -33,7 +33,12 @@ La versión se lee de `correctest/__init__.py`. Los archivos intermedios (`manua
 
 ## Datos de publicación y DOI
 
-Los datos de autoría, ORCID, afiliación, URL del repositorio y DOI están centralizados al principio de `build_pdf.py`. Mientras `DOI` esté vacío, los PDF muestran el aviso localizado de DOI pendiente de publicación en Zenodo y la cita del software enlaza al repositorio. Cuando Zenodo asigne el DOI, basta con rellenar `DOI` y reconstruir los cuatro documentos: la cita usará la URL del DOI y se generará e insertará su código QR automáticamente. No publiques los PDF ni el DOI sin la confirmación expresa correspondiente.
+Los datos de autoría, ORCID, afiliación, URL del repositorio y DOI están centralizados al principio de `build_pdf.py`:
+
+- `DOI_VERSION = "10.5281/zenodo.25333474"`: DOI de la versión 1.0.0, usado en las citas, en la ficha de metadatos y en el código QR.
+- `CONCEPT_DOI = "10.5281/zenodo.25333473"`: DOI de concepto que identifica el proyecto en todas sus versiones.
+
+Las citas del software y del manual y el QR apuntan al DOI de versión; la nota de metadatos y el capítulo 9 muestran ambos. Si en el futuro se cambia de versión, hay que actualizar `DOI_VERSION` (y `CONCEPT_DOI` si Zenodo lo cambiara) y reconstruir los cuatro documentos. Los códigos QR se regeneran automáticamente al construir. No publiques los PDF ni el DOI sin la confirmación expresa correspondiente.
 
 ## Licencia
 

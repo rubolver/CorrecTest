@@ -119,8 +119,8 @@ CorrecTest  Automated Multiple-Choice Exam Correction for Higher Education      
 - **Traducciones:** facultad y departamento se traducen al euskera y al inglés; el copyright
   es igual en los tres idiomas y no pasa por el catálogo.
 - **Metadatos de citación:** la afiliación (universidad, facultad y departamento) se añade a
-  `CITATION.cff`, `codemeta.json` y `.zenodo.json`. El DOI de Zenodo se añadirá cuando se
-  publique la release; no se escribe ningún valor provisional.
+  `CITATION.cff`, `codemeta.json` y `.zenodo.json`. El DOI de Zenodo se añadió al publicarse
+  la release 1.0.0 (`10.5281/zenodo.25333474`); no se escribió ningún valor provisional.
 - **Recurso de versión:** `generar_version_info.py` construye el `VSVersionInfo` de Windows a
   partir de `correctest.__version__` (autor, copyright, compañía, descripción, nombre de
   producto y versión). `construir_ejecutables.ps1` lo genera y lo pasa con `--version-file` a

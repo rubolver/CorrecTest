@@ -208,6 +208,7 @@ TEXTOS = {
     "Facultad de Ciencias Sociales y de la Comunicación": "Gizarte eta Komunikazio Zientzien Fakultatea",
     "Departamento de Comunicación Audiovisual y Publicidad": "Ikus-entzunezko Komunikazio eta Publizitate Saila",
     "ORCID: {orcid}": "ORCID: {orcid}",
+    "DOI: {doi}": "DOI: {doi}",
     "Los pesos personalizados deben ser números.": "Pisu pertsonalizatuek zenbakiak izan behar dituzte.",
     "Los pesos personalizados deben ser una tabla código = peso.": "Pisu pertsonalizatuek kodea = pisua taula bat izan behar dute.",
     "Los pesos personalizados deben sumar más de cero.": "Pisu pertsonalizatuek zero baino gehiago batzen dute.",
