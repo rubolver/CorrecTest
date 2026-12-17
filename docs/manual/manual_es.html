@@ -1,0 +1,612 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>CorrecTest — Manual de uso y resolución de incidencias</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+
+<!-- ============================== COVER ============================== -->
+<section class="cover">
+  <div class="cover-top">
+    <div class="brandmark">CT</div>
+    <div class="cover-brand">CorrecTest</div>
+    <div class="cover-edition">MANUAL DE USUARIO · {{version}}</div>
+    <div class="cover-logo"><img src="doc_assets/comun/logo_EHU.png" alt="Logotipo de la EHU"></div>
+  </div>
+  <div class="cover-kicker">GUÍA PRÁCTICA · {{date_label}}</div>
+  <h1>Manual de uso<span>y resolución de incidencias</span></h1>
+  <p class="cover-desc">Guía paso a paso para generar hojas de respuestas, corregir exámenes tipo test y resolver las dudas de lectura con seguridad.</p>
+  <div class="cover-pills">
+    <span class="pill"><b>100 % local</b> · sin IA ni servicios externos</span>
+    <span class="pill">Windows · Escritorio</span>
+    <span class="pill">Castellano · Euskara · English</span>
+  </div>
+  <div class="cover-author">
+    <div class="ca-name">{{author}} <span>ORCID {{orcid}}</span></div>
+    <div class="ca-aff">{{univ}}</div>
+    <div class="ca-dept">{{faculty}} · {{department}}</div>
+  </div>
+  <div class="cover-visual"><img src="doc_assets/es/14_notas_finales.png" alt="Pestaña Corregir exámenes con las notas finales del lote de demostración"></div>
+  <div class="cover-stamp">Capturas reales · datos ficticios</div>
+</section>
+
+<!-- ============================== INTRO ============================== -->
+<section id="intro">
+  <div class="eyebrow">BIENVENIDA</div>
+  <h1 class="plain-h1">Cómo usar este manual</h1>
+  <p class="lead"><strong>CorrecTest</strong> es una aplicación de escritorio para Windows que genera hojas de respuestas listas para imprimir y corrige exámenes tipo test en papel a partir de escaneos o fotografías. Todo el proceso ocurre en tu equipo: no hay inteligencia artificial, no se envían imágenes a ningún servidor y no hace falta conexión a Internet.</p>
+
+  <div class="overview">
+    <div class="ov-card"><div class="ov-ico">1</div><h3>Genera</h3><p>Crea plantillas A4 con modelo, bloque, rejilla de respuestas, casillas de DNI/NIE y marcas de esquina.</p></div>
+    <div class="ov-card"><div class="ov-ico">2</div><h3>Corrige</h3><p>Lee un lote de fotos o PDF, compara con las respuestas correctas y calcula notas individuales y finales.</p></div>
+    <div class="ov-card"><div class="ov-ico">✓</div><h3>Revisa</h3><p>Las marcas dudosas y los DNI ilegibles o repetidos quedan pendientes para que los resuelva una persona.</p></div>
+  </div>
+
+  <h2>La ruta completa en cinco pasos</h2>
+  <ol class="flow">
+    <li><i>1</i><b>Genera las plantillas</b><span>Una por cada modelo y bloque que vayas a usar.</span></li>
+    <li><i>2</i><b>Escanea o fotografía</b><span>Hojas planas, con luz uniforme y las cuatro marcas visibles.</span></li>
+    <li><i>3</i><b>Corrige el lote</b><span>Añade plantillas, respuestas correctas, puntuación y carpetas en la pestaña 2.</span></li>
+    <li><i>4</i><b>Revisa incidencias</b><span>Solo si las hay: completa la página de revisión y vuelve a corregir.</span></li>
+    <li><i>5</i><b>Consulta y guarda</b><span>Excel maestro, informes individuales y nota final por DNI.</span></li>
+  </ol>
+
+  <div class="grid2">
+    <div class="card soft"><h3>Qué encontrarás en cada capítulo</h3>
+      <p style="margin-bottom:1.4mm">Los capítulos 1 a 5 recorren el uso cotidiano de principio a fin. Los capítulos 6 y 7 explican cómo resolver dudas, repetir cálculos sin volver a escanear y actuar ante los errores más frecuentes. El capítulo 8 reúne los mensajes de solución de problemas y las listas de comprobación; el capítulo 9 explica autoría, licencias y cómo citar el programa.</p>
+      <p style="margin:0">Las capturas pertenecen a la interfaz real en castellano. Los botones y etiquetas se escriben entre «comillas» tal como aparecen en pantalla.</p>
+    </div>
+    <div class="card"><h3>Señales que verás en las páginas</h3>
+      <div class="callout tip" style="margin:1.3mm 0 .9mm;padding:2.1mm 2.6mm"><span class="ci">✓</span><p><strong>Consejo:</strong> buena práctica que ahorra tiempo o evita errores.</p></div>
+      <div class="callout warn" style="margin:0 0 .9mm;padding:2.1mm 2.6mm"><span class="ci">!</span><p><strong>Importante:</strong> comprobación necesaria antes de continuar.</p></div>
+      <div class="callout info" style="margin:0;padding:2.1mm 2.6mm"><span class="ci">i</span><p><strong>Nota:</strong> aclaración sobre el funcionamiento del programa.</p></div>
+    </div>
+  </div>
+
+  <div class="callout info" style="margin-top:4mm"><span class="ci">i</span><p><strong>Sobre los ejemplos y las ediciones.</strong> Este manual se ha elaborado con CorrecTest {{version}}. Las capturas usan un lote de demostración con dos plantillas (A1 y A2), 12 ítems y 4 opciones, seis alumnos ficticios y ocho escaneos sintéticos; los DNI, nombres de archivo y notas son ficticios. La carpeta de ejemplo es <code>C:\Users\Public\CorrecTest_Demo</code>. Junto a este manual se entrega <code>Guia_Rapida_CorrecTest.pdf</code> (dos páginas imprimibles) y las ediciones en euskera (<code>Manual_CorrecTest_eu.pdf</code>) e inglés (<code>Manual_CorrecTest_en.pdf</code>).</p></div>
+</section>
+
+<!-- ============================== TOC ============================== -->
+<section class="toc-page">
+  <div class="eyebrow">GUÍA RÁPIDA</div>
+  <h1 class="plain-h1">Contenido</h1>
+  <p class="lead toc-lead">Localiza en segundos el apartado que necesitas. Primero tienes el recorrido completo; después, todas las contingencias y cómo resolverlas.</p>
+  <div class="toc">
+    <a class="chapter-row" href="#intro"><span class="tnum">00</span><span class="ttl">Cómo usar este manual</span><span class="dots"></span><span class="pg">{{intro}}</span></a>
+    <a class="chapter-row" href="#ch1"><span class="tnum">01</span><span class="ttl">Instalación y primer inicio</span><span class="dots"></span><span class="pg">{{ch1}}</span></a>
+    <a class="sub-row" href="#s11"><span class="tnum">1.1</span><span class="ttl">Dos formas de trabajar</span><span class="dots"></span><span class="pg">{{s11}}</span></a>
+    <a class="sub-row" href="#s12"><span class="tnum">1.2</span><span class="ttl">La pantalla inicial</span><span class="dots"></span><span class="pg">{{s12}}</span></a>
+    <a class="sub-row" href="#s13"><span class="tnum">1.3</span><span class="ttl">Idioma de la interfaz</span><span class="dots"></span><span class="pg">{{s13}}</span></a>
+    <a class="sub-row" href="#s14"><span class="tnum">1.4</span><span class="ttl">Ayuda, comentarios y avisos de versión</span><span class="dots"></span><span class="pg">{{s14}}</span></a>
+    <a class="chapter-row" href="#ch2"><span class="tnum">02</span><span class="ttl">Generar hojas de respuestas</span><span class="dots"></span><span class="pg">{{ch2}}</span></a>
+    <a class="sub-row" href="#s21"><span class="tnum">2.1</span><span class="ttl">Configurar la plantilla</span><span class="dots"></span><span class="pg">{{s21}}</span></a>
+    <a class="sub-row" href="#s22"><span class="tnum">2.2</span><span class="ttl">Guardar y revisar el PDF</span><span class="dots"></span><span class="pg">{{s22}}</span></a>
+    <a class="sub-row" href="#s23"><span class="tnum">2.3</span><span class="ttl">Anatomía de la hoja generada</span><span class="dots"></span><span class="pg">{{s23}}</span></a>
+    <a class="chapter-row" href="#ch3"><span class="tnum">03</span><span class="ttl">Preparar los escaneos</span><span class="dots"></span><span class="pg">{{ch3}}</span></a>
+    <a class="sub-row" href="#s31"><span class="tnum">3.1</span><span class="ttl">Cómo escanear o fotografiar</span><span class="dots"></span><span class="pg">{{s31}}</span></a>
+    <a class="sub-row" href="#s32"><span class="tnum">3.2</span><span class="ttl">Formatos y organización</span><span class="dots"></span><span class="pg">{{s32}}</span></a>
+    <a class="chapter-row" href="#ch4"><span class="tnum">04</span><span class="ttl">Corregir exámenes paso a paso</span><span class="dots"></span><span class="pg">{{ch4}}</span></a>
+    <a class="sub-row" href="#s41"><span class="tnum">4.1</span><span class="ttl">Añadir las plantillas</span><span class="dots"></span><span class="pg">{{s41}}</span></a>
+    <a class="sub-row" href="#s42"><span class="tnum">4.2</span><span class="ttl">Respuestas correctas y puntuación</span><span class="dots"></span><span class="pg">{{s42}}</span></a>
+    <a class="sub-row" href="#s43"><span class="tnum">4.3</span><span class="ttl">Cómo se calcula la nota final</span><span class="dots"></span><span class="pg">{{s43}}</span></a>
+    <a class="sub-row" href="#s44"><span class="tnum">4.4</span><span class="ttl">Cargar respuestas correctas desde Excel, CSV o una hoja</span><span class="dots"></span><span class="pg">{{s44}}</span></a>
+    <a class="sub-row" href="#s45"><span class="tnum">4.5</span><span class="ttl">Carpetas y ejecución de la corrección</span><span class="dots"></span><span class="pg">{{s45}}</span></a>
+    <a class="chapter-row" href="#ch5"><span class="tnum">05</span><span class="ttl">Interpretar los resultados</span><span class="dots"></span><span class="pg">{{ch5}}</span></a>
+    <a class="sub-row" href="#s51"><span class="tnum">5.1</span><span class="ttl">Registro y notas por alumno</span><span class="dots"></span><span class="pg">{{s51}}</span></a>
+    <a class="sub-row" href="#s52"><span class="tnum">5.2</span><span class="ttl">Archivos y libros Excel</span><span class="dots"></span><span class="pg">{{s52}}</span></a>
+    <a class="sub-row" href="#s53"><span class="tnum">5.3</span><span class="ttl">Ejemplo completo de notas</span><span class="dots"></span><span class="pg">{{s53}}</span></a>
+    <a class="chapter-row" href="#ch6"><span class="tnum">06</span><span class="ttl">Resolver incidencias en revisión manual</span><span class="dots"></span><span class="pg">{{ch6}}</span></a>
+    <a class="sub-row" href="#s61"><span class="tnum">6.1</span><span class="ttl">El flujo de revisión paso a paso</span><span class="dots"></span><span class="pg">{{s61}}</span></a>
+    <a class="sub-row" href="#s62"><span class="tnum">6.2</span><span class="ttl">Respuestas dudosas y DNI</span><span class="dots"></span><span class="pg">{{s62}}</span></a>
+    <a class="sub-row" href="#s63"><span class="tnum">6.3</span><span class="ttl">DNI repetidos y hojas con error</span><span class="dots"></span><span class="pg">{{s63}}</span></a>
+    <a class="sub-row" href="#s64"><span class="tnum">6.4</span><span class="ttl">Si no se pueden guardar las correcciones</span><span class="dots"></span><span class="pg">{{s64}}</span></a>
+    <a class="chapter-row" href="#ch7"><span class="tnum">07</span><span class="ttl">Recalcular y ajustar notas sin volver a escanear</span><span class="dots"></span><span class="pg">{{ch7}}</span></a>
+    <a class="sub-row" href="#s71"><span class="tnum">7.1</span><span class="ttl">Corregir sin respuestas correctas y añadirlas después</span><span class="dots"></span><span class="pg">{{s71}}</span></a>
+    <a class="sub-row" href="#s72"><span class="tnum">7.2</span><span class="ttl">Cambiar respuestas correctas, puntuación o ponderación</span><span class="dots"></span><span class="pg">{{s72}}</span></a>
+    <a class="sub-row" href="#s73"><span class="tnum">7.3</span><span class="ttl">Ejemplos de ponderación y recuperación</span><span class="dots"></span><span class="pg">{{s73}}</span></a>
+    <a class="chapter-row" href="#ch8"><span class="tnum">08</span><span class="ttl">Solución de problemas y comprobaciones finales</span><span class="dots"></span><span class="pg">{{ch8}}</span></a>
+    <a class="sub-row" href="#s81"><span class="tnum">8.1</span><span class="ttl">Mensajes frecuentes y cómo actuar</span><span class="dots"></span><span class="pg">{{s81}}</span></a>
+    <a class="sub-row" href="#s82"><span class="tnum">8.2</span><span class="ttl">Lista de comprobación final</span><span class="dots"></span><span class="pg">{{s82}}</span></a>
+    <a class="chapter-row" href="#ch9"><span class="tnum">09</span><span class="ttl">Cómo citar, licencias y difusión</span><span class="dots"></span><span class="pg">{{ch9}}</span></a>
+    <a class="sub-row" href="#s91"><span class="tnum">9.1</span><span class="ttl">Autoría y afiliación</span><span class="dots"></span><span class="pg">{{s91}}</span></a>
+    <a class="sub-row" href="#s92"><span class="tnum">9.2</span><span class="ttl">Cómo citar CorrecTest y este manual</span><span class="dots"></span><span class="pg">{{s92}}</span></a>
+    <a class="sub-row" href="#s93"><span class="tnum">9.3</span><span class="ttl">Licencias y códigos QR</span><span class="dots"></span><span class="pg">{{s93}}</span></a>
+  </div>
+</section>
+
+<!-- ============================== CHAPTER 1 ============================== -->
+<section class="chapter" id="ch1">
+  <div class="chapter-head"><div class="num">CAPÍTULO 01</div><h1>1. Instalación y primer inicio</h1><p class="lead">Elige cómo quieres usar CorrecTest y familiarízate con la pantalla desde la que se controla todo el proceso.</p></div>
+
+  <h2 id="s11">1.1 Dos formas de trabajar</h2>
+  <p>Las versiones publicadas en la página de versiones del proyecto incluyen dos ejecutables para Windows. Si compilas el proyecto localmente con <code>construir_ejecutables.ps1</code>, se generan en la carpeta <code>dist\</code>. En ambos casos no necesitas instalar Python ni tener conexión a Internet para utilizarlos.</p>
+  <table>
+    <thead><tr><th style="width:25%">Ejecutable</th><th style="width:15%">Tipo</th><th>Cómo se usa</th></tr></thead>
+    <tbody>
+      <tr><td><strong>CorrecTest.exe</strong></td><td>Portable</td><td>Se ejecuta directamente con doble clic; no requiere instalación. Cópialo a una carpeta local con permisos de escritura.</td></tr>
+      <tr><td><strong>CorrecTest_Instalador.exe</strong></td><td>Instalador</td><td>Instala CorrecTest para el usuario actual y crea accesos directos para abrirlo como cualquier otra aplicación.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout info"><span class="ci">i</span><p><strong>¿Y si Windows muestra un aviso?</strong> Los ejecutables de esta versión no llevan firma digital de editor. Windows puede mostrar el aviso de SmartScreen «Windows ha protegido tu equipo». Comprueba que el archivo procede de una fuente fiable y que su suma SHA-256 coincide con la publicada en la página de versiones; si es así y tu organización lo permite, pulsa «Más información» y «Ejecutar de todas formas».</p></div>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Todo se queda en el equipo.</strong> CorrecTest no utiliza inteligencia artificial, no envía imágenes a ningún servidor y no necesita Internet. La revisión manual se sirve desde un servidor local que solo escucha en <code>127.0.0.1</code>. La aplicación tampoco incluye telemetría, analítica ni rastreo.</p></div>
+
+  <h2 id="s12">1.2 La pantalla inicial</h2>
+  <p>Al abrir la aplicación verás una cabecera azul con el nombre <strong>CorrecTest</strong>, el lema oficial en inglés, el botón <span class="quote-ui">«Idioma: Castellano»</span> y el enlace <span class="quote-ui">«Acerca de»</span>, y tres pestañas de trabajo: <strong>«1. Generar plantilla»</strong>, <strong>«2. Corregir exámenes»</strong> y <strong>«3. Ayuda y comentarios»</strong>. La primera se abre por defecto. La ventana se ajusta al espacio disponible de la pantalla y todas las pestañas tienen barra de desplazamiento vertical.</p>
+  <p>En la franja inferior se muestran el logotipo y el nombre de la EHU, el copyright <strong>© 2026 Rubén Olveira-Araujo</strong>, la versión y la licencia MIT. La ventana «Acerca de» recoge la autoría completa: nombre, universidad, facultad, departamento, ORCID como enlace y texto de la licencia MIT.</p>
+  <figure><img class="shot w168" src="doc_assets/es/01_inicio.png" alt="Pantalla inicial de CorrecTest con la pestaña Generar plantilla"><figcaption><b>Figura 1.</b> Pantalla inicial de CorrecTest con los valores por defecto. En la captura, la ruta de salida apunta a la carpeta pública de ejemplo; en un equipo normal lo hace al Escritorio.</figcaption></figure>
+  <p>En la pestaña inicial encontrarás la configuración completa de la plantilla, las instrucciones que se imprimirán en la hoja, el logo y la ruta de guardado. Los botones <span class="quote-ui">«Generar plantilla PDF»</span> y <span class="quote-ui">«Abrir PDF generado»</span> son el punto de partida del capítulo 2.</p>
+  <figure><img class="shot w126" src="doc_assets/es/15_acerca_de.png" alt="Ventana Acerca de CorrecTest con la tarjeta de autoría e institución"><figcaption><b>Figura 2.</b> Ventana «Acerca de»: autoría, universidad, facultad, departamento, ORCID como enlace y licencia MIT. El botón ORCID solo abre el navegador cuando se pulsa.</figcaption></figure>
+
+  <h2 id="s13">1.3 Idioma de la interfaz</h2>
+  <p>El botón de idioma alterna con cada clic entre <strong>Castellano</strong> (idioma por defecto), <strong>Euskara</strong> y <strong>English</strong>. El cambio se aplica al instante a toda la interfaz, los diálogos, las instrucciones por defecto, las plantillas, los informes Excel y la página de revisión; los datos ya introducidos se conservan. Al volver a abrir el programa siempre se inicia en castellano.</p>
+  <p>Este manual utiliza capturas de la interfaz en castellano. Las ediciones en euskera e inglés incluyen las mismas secciones con capturas de la interfaz en su idioma.</p>
+
+  <h2 id="s14">1.4 Ayuda, comentarios y avisos de versión</h2>
+  <p>La pestaña <strong>«3. Ayuda y comentarios»</strong> reúne las novedades incluidas en la versión y los cauces para informar de un problema o sugerir una mejora. Los botones <span class="quote-ui">«Informar de un problema»</span> y <span class="quote-ui">«Sugerir una mejora»</span> abren en el navegador predeterminado los formularios públicos del proyecto solo cuando se pulsan; la aplicación no envía respuestas ni el diagnóstico por su cuenta. Cada formulario muestra su enlace visible y un botón <span class="quote-ui">«Copiar enlace»</span> por si el navegador no se puede abrir.</p>
+  <figure><img class="shot w168" src="doc_assets/es/16_ayuda.png" alt="Pestaña Ayuda y comentarios con novedades y formularios"><figcaption><b>Figura 3.</b> Pestaña «3. Ayuda y comentarios»: novedades locales, acceso a la página de versiones y formularios externos de incidencias y sugerencias.</figcaption></figure>
+  <p>La pestaña incluye el aviso de protección de datos, el compromiso de respuesta y un <strong>diagnóstico local</strong> de seis líneas (versión de CorrecTest, sistema operativo, versión de Python, idioma, orden ejecutada y mensaje de error) que oculta DNI/NIE, rutas con usuario y nombres de archivo. El diagnóstico se muestra antes de copiarlo con <span class="quote-ui">«Copiar diagnóstico»</span> y nunca se guarda ni se envía automáticamente.</p>
+  <figure><img class="shot w168" src="doc_assets/es/17_ayuda_diagnostico.png" alt="Parte inferior de la pestaña Ayuda y comentarios con el diagnóstico local"><figcaption><b>Figura 4.</b> Parte inferior de la pestaña: aviso de datos personales, compromiso de respuesta y diagnóstico local listo para copiar.</figcaption></figure>
+  <div class="callout info"><span class="ci">i</span><p><strong>Avisos de versión.</strong> CorrecTest no comprueba actualizaciones por su cuenta ni descarga contenido. La referencia única es la página de versiones publicadas en GitHub, que puedes abrir con <span class="quote-ui">«Ver versiones publicadas en GitHub»</span> cuando lo pidas. Para recibir avisos, sigue esa página de versiones o su canal RSS/Atom.</p></div>
+</section>
+
+<!-- ============================== CHAPTER 2 ============================== -->
+<section class="chapter" id="ch2">
+  <div class="chapter-head"><div class="num">CAPÍTULO 02</div><h1>2. Generar hojas de respuestas</h1><p class="lead">Crea una plantilla PDF A4 por cada combinación de modelo y bloque que vayas a utilizar. Esa misma plantilla será la referencia para imprimir y para corregir.</p></div>
+
+  <h2 id="s21">2.1 Configurar la plantilla</h2>
+  <p>Trabaja en la pestaña <strong>«1. Generar plantilla»</strong>. Completa los campos en este orden:</p>
+  <table>
+    <thead><tr><th style="width:25%">Campo</th><th style="width:29%">Valores admitidos</th><th>Qué debes saber</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Modelo de examen</strong></td><td>A, B, C, D, E o F</td><td>Identifica la versión del examen. El modelo aparece en el encabezado y queda codificado en las marcas de esquina.</td></tr>
+      <tr><td><strong>Bloque</strong></td><td>1, 2, 3, 4 o «Sin bloque»</td><td>Elige «Sin bloque» solo si tu examen no usa bloques. En ese caso el encabezado no muestra bloque.</td></tr>
+      <tr><td><strong>Cantidad de ítems</strong></td><td>De 1 a 50 (30 por defecto)</td><td>Número de preguntas de la hoja. Con más de 10 se reparten visualmente en bloques de como máximo 10 por columna.</td></tr>
+      <tr><td><strong>Opciones de respuesta</strong></td><td>2 = A-B · 3 = A-C · 4 = A-D · 5 = A-E</td><td>La columna X para anular una respuesta se añade siempre, sea cual sea el número de opciones.</td></tr>
+      <tr><td><strong>Asignatura (opcional)</strong></td><td>Texto libre</td><td>Se imprime en mayúsculas debajo del modelo. Si lo dejas vacío, no aparece.</td></tr>
+      <tr><td><strong>Fecha o convocatoria (opcional)</strong></td><td>Texto libre</td><td>Se imprime debajo de la asignatura, también en mayúsculas.</td></tr>
+      <tr><td><strong>Instrucciones de respuesta</strong></td><td>Una instrucción por línea</td><td>Vienen tres instrucciones por defecto. La impresión admite como máximo 4 líneas; si te pasas, el programa lo avisa. «Restaurar instrucciones por defecto» recupera las originales.</td></tr>
+      <tr><td><strong>Logo de la universidad</strong></td><td>Vacío o ruta PNG, JPG o JPEG</td><td>Por defecto se usa el logo de la EHU. «Elegir logo…» permite seleccionar otro; «Usar logo de la EHU» restaura el predeterminado.</td></tr>
+      <tr><td><strong>Guardar plantilla PDF en</strong></td><td>Ruta terminada en .pdf</td><td>Por defecto se propone el Escritorio. Puedes escribir una ruta o pulsar «Examinar…». Si marcas «Usar el selector propio de la aplicación…», se usa el selector alternativo en vez del diálogo de Windows.</td></tr>
+    </tbody>
+  </table>
+  <figure><img class="shot w168" src="doc_assets/es/02_generar_configurada.png" alt="Pestaña Generar plantilla configurada con el ejemplo del manual"><figcaption><b>Figura 5.</b> Ejemplo configurado: modelo A, bloque 1, 12 ítems, 4 opciones, asignatura «Teoría de la Comunicación» y convocatoria ordinaria. El archivo se guardará como A1.pdf.</figcaption></figure>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Genera una plantilla por cada modelo y bloque.</strong> Si en un examen hay dos modelos del mismo bloque, por ejemplo A1 y B1, necesitarás los dos PDF. Para el ejemplo de este manual se generan A1 (modelo A, bloque 1, 12 ítems) y A2 (modelo A, bloque 2, 12 ítems).</p></div>
+
+  <h2 id="s22">2.2 Guardar y revisar el PDF</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div class="body"><strong>Revisa los campos</strong> y pulsa «Generar plantilla PDF». Si la ruta no termina en .pdf, la extensión se añade automáticamente.</div></div>
+    <div class="step"><div class="n">2</div><div class="body"><strong>Aparecerá el aviso «Plantilla generada»</strong> con la ruta del archivo. Pulsa «Aceptar».</div></div>
+    <div class="step"><div class="n">3</div><div class="body"><strong>Se activará «Abrir PDF generado»</strong> y, bajo los botones, verás un resumen como «Plantilla creada: … (Modelo A · Bloque 1 · 12 ítems · 4 opciones (A-D))».</div></div>
+    <div class="step"><div class="n">4</div><div class="body"><strong>Abre el PDF y compruébalo</strong> antes de imprimir: modelo y bloque correctos, asignatura y convocatoria si las has indicado, número de ítems y opciones, logo y las cuatro marcas de esquina visibles.</div></div>
+  </div>
+  <figure><img class="dialog w100" src="doc_assets/es/03_plantilla_generada.png" alt="Diálogo Plantilla generada"><figcaption><b>Figura 6.</b> Confirmación real tras generar la plantilla. El archivo queda listo para imprimir y para añadirlo después en la pestaña de corrección.</figcaption></figure>
+  <div class="callout warn"><span class="ci">!</span><p><strong>No confundas la plantilla con el enunciado.</strong> En la pestaña de corrección debes añadir este PDF de hoja de respuestas generado por CorrecTest, no el PDF del examen ni un escaneo ya relleno. Conserva los PDF originales sin recortes ni anotaciones.</p></div>
+
+  <h2 id="s23">2.3 Anatomía de la hoja generada</h2>
+  <p>La plantilla es una página A4 pensada para imprimirse al 100 % y rellenarse con lápiz o bolígrafo oscuro. Sus elementos son estos:</p>
+  <div class="anatomy">
+    <figure class="preview"><img src="doc_assets/es/04_plantilla_A1.png" alt="Hoja de respuestas A1 generada por CorrecTest"><figcaption><b>Figura 7.</b> Plantilla A1 real generada con 12 ítems, 4 opciones, asignatura «Teoría de la Comunicación» y los datos del ejemplo.</figcaption></figure>
+    <div class="anatomy-list">
+      <div class="an"><div class="k">1</div><div><h3>Encabezado e identificación</h3><p>Arriba a la izquierda va el logo de la EHU (o el logo propio elegido). Arriba a la derecha se imprimen «MODELO A – BLOQUE 1», la asignatura y la convocatoria. En las cuatro esquinas aparecen marcas negras de referencia.</p></div></div>
+      <div class="an"><div class="k">2</div><div><h3>Instrucciones</h3><p>Explican cómo rellenar las casillas, cómo cambiar una respuesta marcando la segunda fila y cómo anularla marcando la columna X. Se imprimen hasta un máximo de 4 líneas.</p></div></div>
+      <div class="an"><div class="k">3</div><div><h3>Rejilla de respuestas</h3><p>Cada pregunta tiene dos filas de casillas. Las columnas son las opciones elegidas (A-B, A-C, A-D o A-E) más la columna X para anular. Con más de 10 preguntas la rejilla continúa en la siguiente columna.</p></div></div>
+      <div class="an"><div class="k">4</div><div><h3>Zona de DNI / NIE</h3><p>Cada columna corresponde a un dígito o a la letra de control; los NIE disponen además de las casillas X, Y y Z. El programa lee esta zona y comprueba que la letra cuadra con el número.</p></div></div>
+      <div class="an"><div class="k">5</div><div><h3>Lista para imprimir y corregir</h3><p>Imprime en A4 al 100 %, sin ajustar ni recortar. Imprime una hoja por estudiante y examen y usa siempre esta plantilla original para corregir. No escribas ni hagas marcas fuera de las casillas: las esquinas y el encabezado son la referencia del corrector.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CHAPTER 3 ============================== -->
+<section class="chapter" id="ch3">
+  <div class="chapter-head"><div class="num">CAPÍTULO 03</div><h1>3. Preparar los escaneos</h1><p class="lead">La calidad de la lectura depende directamente de la imagen. Unos segundos de cuidado al escanear ahorran revisiones y repeticiones.</p></div>
+
+  <h2 id="s31">3.1 Cómo escanear o fotografiar</h2>
+  <div class="grid2">
+    <div class="card"><h3>Hazlo así</h3>
+      <ul class="checklist">
+        <li>Usa preferentemente el <strong>modo de escaneo del móvil</strong> (Google Drive en Android; Notas o Archivos en iPhone) y genera un PDF por lote o una imagen por hoja.</li>
+        <li>Elige <strong>color o escala de grises</strong>. Evita los filtros de alto contraste en blanco y negro.</li>
+        <li>Apoya la hoja sobre una superficie plana, con luz uniforme y sin flash.</li>
+        <li>Comprueba que se ven las <strong>cuatro marcas de esquina</strong>, el encabezado, todas las casillas y el DNI/NIE.</li>
+        <li>Revisa que las marcas sean oscuras y nítidas. Si una casilla queda a medias, lo mejor es repetir la captura.</li>
+      </ul>
+    </div>
+    <div class="card soft"><h3>Evita estos problemas</h3>
+      <ul class="checklist">
+        <li>Sombras del móvil o de la mano sobre la rejilla, brillos o papel doblado.</li>
+        <li>Fotos inclinadas, borrosas o con las esquinas fuera del encuadre.</li>
+        <li>Comprimir las imágenes con aplicaciones de mensajería que reducen la calidad.</li>
+        <li>Formatos no admitidos como <strong>HEIC</strong>. Convierte a JPG/PNG o escanea a PDF.</li>
+        <li>Renombrar o mover los archivos entre la corrección y la revisión.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout info"><span class="ci">i</span><p><strong>Más de un modelo en la misma carpeta.</strong> Los escaneos de distintos modelos o bloques pueden mezclarse en una carpeta siempre que hayas añadido a CorrecTest todas las plantillas correspondientes. El programa identifica cada hoja por sus marcas y su encabezado. Se admiten nombres de archivo con <code>#</code> y PDF con páginas de distinto tamaño u orientación.</p></div>
+
+  <h2 id="s32">3.2 Formatos y organización</h2>
+  <p>La <strong>carpeta de escaneos</strong> debe contener los archivos directamente en su primer nivel; no se recorren subcarpetas. Se admiten estos formatos:</p>
+  <table>
+    <thead><tr><th style="width:33%">Formato</th><th>Cómo se procesa</th></tr></thead>
+    <tbody>
+      <tr><td><strong>PDF</strong> (<code>.pdf</code>)</td><td>Se leen todas sus páginas, en orden. Cada página se identifica internamente como <code>archivo.pdf#1</code>, <code>archivo.pdf#2</code>, etc.</td></tr>
+      <tr><td><strong>Imágenes</strong> (<code>.jpg</code>, <code>.jpeg</code>, <code>.png</code>, <code>.tif</code>, <code>.tiff</code>, <code>.bmp</code>)</td><td>Cada archivo es una hoja. El identificador es su nombre de archivo.</td></tr>
+      <tr><td><strong>Otros archivos</strong></td><td>No se ignoran en silencio: si hay un archivo no admitido (por ejemplo <code>.heic</code>), figurará como hoja con error para que puedas convertirlo o retirarlo. Se ignoran archivos de sistema como <code>desktop.ini</code> y <code>Thumbs.db</code>.</td></tr>
+    </tbody>
+  </table>
+  <p>Se recomienda una estructura sencilla y separada por lotes. Por ejemplo:</p>
+  <pre class="tree"><b>CorrecTest_Demo\</b>
+├─ <b>Plantillas\</b>     A1.pdf, A2.pdf, … (las plantillas originales)
+├─ <b>Escaneos\</b>      directamente los JPG, PNG o PDF del lote
+├─ Respuestas_correctas.csv
+└─ <b>Resultados\</b>    carpeta de salida, fuera de Escaneos</pre>
+  <figure class="scan-pair">
+    <figure><img src="doc_assets/es/escaneo_limpio.jpg" alt="Escaneo sintético limpio de la hoja A1"><figcaption><b>01_A1.jpg.</b> Hoja correctamente encuadrada. Las cuatro marcas de esquina, el encabezado y todo el DNI están dentro de la imagen.</figcaption></figure>
+    <figure><img src="doc_assets/es/escaneo_dudoso.jpg" alt="Escaneo sintético de la hoja A1 con doble marca en la pregunta 4"><figcaption><b>03_A1.jpg.</b> Hoja que irá a revisión. La pregunta 4 tiene dos opciones marcadas en la misma fila; el DNI sí es legible.</figcaption></figure>
+  </figure>
+  <p class="small" style="text-align:center;margin-top:-2mm">Captura <b>Figura 8.</b> Ejemplos sintéticos del lote de demostración: son las imágenes de entrada reales utilizadas en las capturas de este manual.</p>
+  <div class="callout warn"><span class="ci">!</span><p><strong>Una carpeta de resultados por lote.</strong> Las correcciones manuales se asocian al documento, la página, el examen y la huella de la hoja. No mezcles escaneos ni reutilices la misma salida con lotes distintos. El programa rechaza que la carpeta de resultados esté dentro de la de escaneos.</p></div>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Protege los datos personales.</strong> Los escaneos contienen DNI y calificaciones. Trabaja en local, no los envíes por servicios externos ni los subas a repositorios. Guarda las copias solo en dispositivos y ubicaciones autorizadas.</p></div>
+</section>
+
+<!-- ============================== CHAPTER 4 ============================== -->
+<section class="chapter" id="ch4">
+  <div class="chapter-head"><div class="num">CAPÍTULO 04</div><h1>4. Corregir exámenes paso a paso</h1><p class="lead">En la pestaña «2. Corregir exámenes» se reúnen las plantillas, las respuestas correctas, la puntuación y las carpetas. Las respuestas correctas son opcionales: puedes corregir sin ellas, dejar las hojas «Sin respuestas correctas» y calcular las notas más tarde.</p></div>
+
+  <h2 id="s41">4.1 Añadir las plantillas</h2>
+  <p>Pulsa <span class="quote-ui">«Añadir plantilla(s) PDF…»</span> y selecciona una o varias plantillas generadas con CorrecTest. Cada línea de la lista muestra el nombre del archivo, el código detectado, el número de ítems y las opciones; por ejemplo <code>A1.pdf — A1 (12 ítems, 4 opciones)</code>.</p>
+  <p>Debes añadir <strong>todas las plantillas presentes en los escaneos</strong>. Si una hoja es de un examen que no está en la lista, se registrará como hoja con error. Para retirar una plantilla, selecciónala en la lista y pulsa <span class="quote-ui">«Quitar seleccionada»</span>.</p>
+  <div class="callout warn"><span class="ci">!</span><p><strong>Plantillas repetidas o no preparadas.</strong> No se puede añadir dos veces el mismo código ni mezclar plantillas generadas con hojas sin preparar. El programa avisa con «Plantilla repetida» o con «La plantilla no está preparada. Usa una hoja preparada o genera una nueva.».</p></div>
+
+  <h2 id="s42">4.2 Respuestas correctas y puntuación</h2>
+  <p>Al añadir plantillas aparece un campo de <strong>respuestas correctas</strong> por cada examen. Escribe una letra por pregunta, usando las opciones de esa plantilla, o un guion <code>-</code> para anular una pregunta. Los espacios se ignoran y las minúsculas se convierten a mayúsculas. La secuencia debe tener exactamente tantas posiciones como ítems y no puede anular todas las preguntas.</p>
+  <figure><img class="shot w168" src="doc_assets/es/06_panel_respuestas.png" alt="Panel de respuestas correctas, puntuación y nota final"><figcaption><b>Figura 9.</b> Panel del ejemplo: A1 = BCAADACBBDAC y A2 = ACBBCDABDCAB. A la derecha de cada examen está la casilla «Sin respuestas correctas»; debajo se configuran la puntuación y la nota final.</figcaption></figure>
+  <p>Si marcas la casilla <span class="quote-ui">«Sin respuestas correctas»</span> de un examen, su campo se desactiva y se ignora aunque contenga texto: ese examen queda pendiente de respuestas correctas. Al desmarcarla, el campo vuelve a estar disponible. Esta casilla permite descartar de forma explícita una respuesta correcta guardada al repetir una corrección en la misma carpeta de resultados.</p>
+  <table>
+    <thead><tr><th style="width:24%">Campo</th><th style="width:24%">Valor por defecto</th><th>Significado</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Acierto</strong></td><td>1.0</td><td>Puntos que suma cada respuesta correcta. Debe ser mayor que cero.</td></tr>
+      <tr><td><strong>Fallo</strong></td><td>-0.333333… (−1/3)</td><td>Puntos que suma cada error. Para que penalice debe ser un número negativo. El campo admite decimales con punto o coma.</td></tr>
+      <tr><td><strong>Blanco</strong></td><td>0.0</td><td>Puntos que suma una pregunta en blanco.</td></tr>
+      <tr><td><strong>Nota sobre</strong></td><td>10.0</td><td>Calificación máxima. Debe ser mayor que cero.</td></tr>
+    </tbody>
+  </table>
+  <div class="formula"><span class="fr">Nota = máx(0, puntos) ÷ (preguntas válidas × acierto) × nota sobre</span><br><span class="fr">puntos = aciertos × acierto + fallos × fallo + blancos × blanco</span><small>Las preguntas anuladas con «-» no cuentan como válidas. La nota se redondea a dos decimales y nunca baja de cero.</small></div>
+  <div class="callout warn"><span class="ci">!</span><p><strong>Revisa las respuestas correctas antes de corregir.</strong> Un solo carácter de más, de menos o una opción que no existe en la plantilla impide continuar. El programa muestra qué examen y qué motivo falla (por ejemplo, «Examen A1: Las respuestas correctas deben tener 12 caracteres (ABCD o - para anulada); ahora es 'ABC'.») y no modifica los campos.</p></div>
+
+  <h2 id="s43">4.3 Cómo se calcula la nota final</h2>
+  <p>La fila <span class="quote-ui">«Nota final»</span> decide cómo se combinan las notas de un mismo DNI cuando hay varios exámenes o bloques. Hay tres modos excluyentes:</p>
+  <table>
+    <thead><tr><th style="width:31%">Modo</th><th>Cómo pondera</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Media simple (por defecto)</strong></td><td>Todos los exámenes con nota numérica del alumno pesan igual.</td></tr>
+      <tr><td><strong>Según nº total de preguntas</strong></td><td>Cada nota pesa según el número de ítems de su plantilla: un examen de 24 preguntas pesa el doble que uno de 12.</td></tr>
+      <tr><td><strong>Pesos personalizados</strong></td><td>Se asigna un peso a cada código de examen (A1, A2, B1…). Los pesos deben ser números no negativos y sumar más que cero. Un peso 0 excluye ese examen. Los campos solo se habilitan en este modo.</td></tr>
+    </tbody>
+  </table>
+  <figure><img class="shot w168" src="doc_assets/es/20_pesos_personalizados.png" alt="Controles de puntuación y nota final con pesos personalizados"><figcaption><b>Figura 10.</b> Controles reales con «Pesos personalizados» seleccionado (A1: 2, A2: 1). La captura se tomó antes de pulsar «Recalcular notas»; en el capítulo 7 se calcula el resultado.</figcaption></figure>
+  <p>Solo intervienen las <strong>notas numéricas disponibles</strong>. Un estado «Pendiente», «Sin respuestas correctas» o «REPETIDO» no cuenta hasta que se resuelva. Si el alumno solo tiene una nota numérica, la final coincide con ella; si no tiene ninguna, queda vacía. La ponderación se guarda con la corrección y puede cambiarse después y recalcularse sin volver a leer los escaneos.</p>
+
+  <h2 id="s44">4.4 Cargar respuestas correctas desde Excel, CSV o una hoja</h2>
+  <p>Si las respuestas correctas están en un archivo, pulsa <span class="quote-ui">«Cargar respuestas correctas desde Excel/CSV…»</span>. Primero deben estar añadidas las plantillas, porque el programa necesita conocer los códigos, el número de ítems y las opciones. Se admiten <code>.xlsx</code>, <code>.xlsm</code>, <code>.csv</code> y <code>.txt</code> (el antiguo <code>.xls</code> no). El enlace <span class="quote-ui">«¿Qué formato debe tener el archivo o la hoja?»</span> abre la ayuda integrada:</p>
+  <figure><img class="shot w120" src="doc_assets/es/07_formato_respuestas.png" alt="Ventana de ayuda Formato de las respuestas correctas"><figcaption><b>Figura 11.</b> Ayuda integrada sobre los formatos aceptados. La ventana tiene barra de desplazamiento con el resto de reglas y ejemplos.</figcaption></figure>
+  <pre class="code"><span class="c"># Formato 1 · una columna por examen (recomendado en CSV con «;»)</span>
+Pregunta;A1;A2
+1;B;A
+2;C;C
+3;A;B
+…
+<span class="c"># Formato 3 · una fila por examen con la secuencia completa</span>
+Examen;Respuestas correctas
+A1;BCAADACBBDAC
+A2;ACBBCDABDCAB</pre>
+  <p>También se admiten: una tabla con columnas <em>Examen | Pregunta | Respuesta correcta</em> (si la celda de examen está vacía, continúa el examen anterior); una sola columna o fila de respuestas cuando solo hay una plantilla cargada (por ejemplo, con cabecera <code>Respuesta</code> o <code>Correcta</code>); y un libro de Excel con una hoja por examen cuyo nombre sea el código. En CSV el separador puede ser <code>;</code>, coma, tabulador o <code>|</code>.</p>
+  <figure><img class="dialog w112" src="doc_assets/es/08_respuestas_cargadas.png" alt="Confirmación de respuestas correctas cargadas desde un CSV"><figcaption><b>Figura 12.</b> Confirmación real tras cargar <code>Respuestas_correctas.csv</code>: se rellenan los campos de A1 y A2 y todavía hay que revisarlos y pulsar «Corregir exámenes» o «Recalcular notas».</figcaption></figure>
+  <p>El botón <span class="quote-ui">«Leer respuestas correctas de una hoja…»</span> obtiene las respuestas correctas escaneando una hoja de respuestas rellenada. Admite un archivo <code>.pdf</code> de una sola página o una imagen <code>.png</code>, <code>.jpg</code>, <code>.jpeg</code>, <code>.tif</code>, <code>.tiff</code> o <code>.bmp</code>. La hoja debe haberse generado con una plantilla cargada en la aplicación, llevar el DNI <code>00000000</code> sin letra y tener una única opción marcada en cada pregunta. Si alguna pregunta queda en blanco, marcada con X, tiene varias opciones o una marca dudosa, se muestra una incidencia con las preguntas afectadas y no se carga ninguna respuesta hasta corregirla.</p>
+  <div class="callout info"><span class="ci">i</span><p><strong>Si el archivo o la hoja no son válidos, no se toca nada.</strong> Comprueba que los códigos coinciden con plantillas cargadas, que el número de respuestas es igual al de ítems, que las letras pertenecen a las opciones de esa plantilla y que los guiones solo aparecen donde quieres anular una pregunta. El diálogo «No se pudieron cargar las respuestas correctas» indica el archivo y el motivo.</p></div>
+
+  <h2 id="s45">4.5 Carpetas y ejecución de la corrección</h2>
+  <figure><img class="shot w168" src="doc_assets/es/05_corregir_configurada.png" alt="Pestaña Corregir exámenes lista para el lote de ejemplo"><figcaption><b>Figura 13.</b> Pestaña «2. Corregir exámenes» lista para el lote de ejemplo: plantillas A1 y A2 añadidas, respuestas correctas cargadas y carpetas de escaneos y resultados elegidas.</figcaption></figure>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div class="body"><strong>Elige la carpeta de escaneos.</strong> Pulsa «Elegir carpeta…» en la primera fila o escribe la ruta. Debe existir y contener directamente las imágenes o PDF del lote.</div></div>
+    <div class="step"><div class="n">2</div><div class="body"><strong>Elige la carpeta de resultados.</strong> Por defecto se propone <code>Documentos\CorrecTest_resultados</code>. Usa una carpeta nueva o vacía, fuera de la carpeta de escaneos. Si marcas «Abrir la carpeta de resultados al terminar», se abrirá el Explorador al acabar.</div></div>
+    <div class="step"><div class="n">3</div><div class="body"><strong>Pulsa «Corregir exámenes».</strong> Los botones se bloquean y la barra de progreso indica que el proceso está en marcha. El programa lee las hojas, aplica las correcciones manuales ya guardadas y genera los Excel.</div></div>
+    <div class="step"><div class="n">4</div><div class="body"><strong>Lee el resultado.</strong> Se activan «Recalcular notas» y «Abrir carpeta de resultados»; «Revisar incidencias…» solo se habilita si hay respuestas dudosas, DNI repetidos o por completar, valores manuales no válidos o incidencias bloqueantes. En las pestañas inferiores tendrás el registro y, si procede, la tabla de notas. El capítulo 5 explica cada salida.</div></div>
+  </div>
+</section>
+
+<!-- ============================== CHAPTER 5 ============================== -->
+<section class="chapter" id="ch5">
+  <div class="chapter-head"><div class="num">CAPÍTULO 05</div><h1>5. Interpretar los resultados</h1><p class="lead">Al terminar una corrección, CorrecTest deja en la carpeta de resultados un Excel maestro, un informe por hoja y, si hay dudas, la página de revisión. Aprende a leer las señales antes de dar una nota por definitiva.</p></div>
+
+  <h2 id="s51">5.1 Registro y notas por alumno</h2>
+  <p>En la parte inferior de la pestaña de corrección hay dos pestañas: <strong>«Registro»</strong> y <strong>«Notas por alumno»</strong>. El registro muestra el recuento de la lectura:</p>
+  <figure><img class="shot w168" src="doc_assets/es/09_registro_incidencias.png" alt="Registro de la primera pasada del ejemplo con incidencias pendientes"><figcaption><b>Figura 14.</b> Registro de la primera pasada del ejemplo. La barra vertical indica que hay más texto abajo: desplázate para ver las indicaciones y la ruta de salida.</figcaption></figure>
+  <table>
+    <thead><tr><th style="width:43%">Línea del registro</th><th>Qué significa</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Hojas leídas</strong></td><td>Páginas o imágenes procesadas correctamente. En el ejemplo, 8.</td></tr>
+      <tr><td><strong>Corregidas con respuestas correctas</strong></td><td>Hojas con nota numérica calculada. En el ejemplo, 7 en la primera pasada.</td></tr>
+      <tr><td><strong>Sin respuestas correctas (pendientes de completar)</strong></td><td>Hojas leídas correctamente pero sin respuestas correctas para ese examen. Esperan que las escribas o las cargues y pulses «Recalcular notas».</td></tr>
+      <tr><td><strong>Respuestas por revisar</strong></td><td>Preguntas con marca dudosa en una o varias hojas. En el ejemplo, la pregunta 4 de la hoja <code>03_A1.jpg</code>.</td></tr>
+      <tr><td><strong>DNI por completar</strong></td><td>Hojas cuyo DNI no se ha podido leer con certeza.</td></tr>
+      <tr><td><strong>DNI repetidos</strong></td><td>DNI que aparecen dos o más veces dentro del mismo bloque. En el ejemplo, <code>12345678Z</code> en las hojas <code>05_A2.jpg</code> y <code>08_A2.jpg</code>. Debe ser «ninguno» o revisarse.</td></tr>
+      <tr><td><strong>Valores manuales no válidos</strong></td><td>Correcciones guardadas cuyo valor ya no es válido para el examen o el campo. Quedan pendientes y bloquean la corrección hasta resolverse en la página de revisión.</td></tr>
+      <tr><td><strong>Hojas cambiadas tras la preparación</strong></td><td>El contenido del escaneo cambió respecto a la huella guardada en una corrección anterior. La corrección manual anterior no se aplica y se marca como incidencia.</td></tr>
+      <tr><td><strong>Hojas con error</strong></td><td>Archivos que no se han podido alinear o leer. El registro detalla archivo y motivo; no son editables en la página de revisión.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout warn"><span class="ci">!</span><p><strong>Fíjate en los contadores, no solo en el mensaje azul.</strong> El estado inferior puede indicar que la corrección ha terminado porque ya se han generado los Excel, pero si «Respuestas por revisar», «DNI por completar» o «DNI repetidos» son mayores que cero todavía no has terminado: pulsa «Revisar incidencias…» y repite la corrección después de guardar. En la primera pasada del ejemplo, <code>34567890V</code> aparece como «Pendiente» en su columna A1, <code>12345678Z</code> tiene A2 como «REPETIDO» y <code>56789012B</code> todavía no figura porque su DNI aún no se conoce.</p></div>
+  <figure><img class="shot w168" src="doc_assets/es/10_notas_pendientes.png" alt="Tabla Notas por alumno tras la primera pasada con estados pendientes y repetidos"><figcaption><b>Figura 15.</b> Detalle real de «Notas por alumno» tras la primera pasada: 34567890V tiene la nota de A1 pendiente, 12345678Z tiene A2 como REPETIDO y su nota final provisional es solo la de A1 (8.06).</figcaption></figure>
+
+  <h2 id="s52">5.2 Archivos y libros Excel</h2>
+  <p>En la carpeta de resultados solo quedan a la vista los entregables. Los archivos técnicos se guardan en una subcarpeta interna. Esta es la estructura real del ejemplo después de resolver las incidencias:</p>
+  <pre class="tree"><b>Resultados\</b>
+├─ Resultados_CorrecTest.xlsx    Excel maestro
+├─ <b>examenes\</b>
+│  ├─ <b>bloque_1\</b>
+│  │  ├─ 12345678Z.xlsx
+│  │  ├─ 23456789D.xlsx
+│  │  ├─ 34567890V.xlsx
+│  │  └─ 45678901G.xlsx
+│  └─ <b>bloque_2\</b>
+│     ├─ 12345678Z.xlsx
+│     ├─ 23456789D.xlsx
+│     ├─ 56789012B.xlsx
+│     └─ X1234567L.xlsx
+├─ revision.html                página de dudas (se regenera)
+└─ <b>.correctest\</b>           archivos internos de trabajo</pre>
+  <table>
+    <thead><tr><th style="width:30%">Archivo o carpeta</th><th>Contenido y uso</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Resultados_CorrecTest.xlsx</strong></td><td>Libro maestro con cinco hojas: <strong>Resumen</strong> (una fila por hoja con aciertos, fallos, blancos, nota, estado e informe individual por hoja), <strong>Alumnos</strong> (notas por examen y nota final por DNI), <strong>Respuestas</strong> (letras leídas; «?» en naranja si están pendientes y «—» si están en blanco), <strong>Análisis de ítems</strong> (dificultad, discriminación, recuento por opción y blancos, avisos y fiabilidad KR-20 por examen) e <strong>Incidencias</strong> (dudas, DNI repetidos, correcciones manuales inválidas, documentos cambiados, hojas sin respuestas correctas y errores).</td></tr>
+      <tr><td><strong>examenes\bloque_&lt;n&gt;\&lt;DNI&gt;.xlsx</strong></td><td>Un informe individual por hoja corregida. Contiene las hojas <strong>Resumen</strong>, <strong>Respuestas</strong> e <strong>Imagen corregida</strong> (la hoja original con las casillas anotadas, incrustada dentro del propio Excel). Los modelos del mismo bloque comparten carpeta: A1 y B1 van juntos en <code>bloque_1</code>. Si la plantilla es «Sin bloque», se usa <code>sin_bloque</code>.</td></tr>
+      <tr><td><strong>revision.html</strong></td><td>Página que presenta las incidencias con el recorte de la casilla o del DNI. Ábrela desde el botón «Revisar incidencias…» para que pueda guardar directamente. Si no hay incidencias, no necesitas usarla.</td></tr>
+      <tr><td><strong>.correctest\</strong></td><td>Carpeta interna con <code>datos.json</code> (datos completos para recalcular), <code>correccion.toml</code> (plantillas, respuestas correctas, puntuación y ponderación), <code>resumen.json</code> (contadores para scripts), <code>control\</code> (copias anotadas de cada hoja) y <code>correcciones.csv</code> (correcciones manuales, si las hay). No la borres mientras necesites recalcular o conservar el lote.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout info"><span class="ci">i</span><p><strong>Un mismo DNI en bloques distintos es normal:</strong> su informe está en la carpeta de cada bloque. Si un DNI falta, el informe se llama provisionalmente <code>sin_dni_&lt;archivo&gt;.xlsx</code>. Si un mismo DNI aparece dos veces en el mismo bloque, los informes se desempatan con el código del examen (<code>DNI_A1</code>, <code>DNI_A2</code>); si además se repite el mismo examen, la tabla Alumnos marca «REPETIDO» en esa celda. Un DNI repetido puede corregirse en la página de revisión si una de las hojas se marcó mal.</p></div>
+  <div class="callout info"><span class="ci">i</span><p><strong>Cómo leer el análisis de ítems.</strong> Solo entran exámenes con respuestas correctas y sin respuestas pendientes. La dificultad es el porcentaje de aciertos y la discriminación, la correlación entre acertar la pregunta y acertar el resto. Recibirás un aviso si la discriminación es menor que 0,20 o si alguna opción incorrecta no la ha elegido nadie. La fiabilidad KR-20 por examen se muestra con dos decimales, o «No calculable» si hay menos de 2 ítems, menos de 2 hojas o varianza total nula.</p></div>
+
+  <h2 id="s53">5.3 Ejemplo completo de notas</h2>
+  <p>Estos son los datos ficticios del lote de demostración tras resolver las incidencias. La puntuación es la de por defecto: acierto +1, fallo −1/3, blanco 0, nota sobre 10 y media simple.</p>
+  <table>
+    <thead><tr><th>DNI ficticio</th><th>Examen</th><th>Aciertos</th><th>Fallos</th><th>Blancos</th><th>Nota</th><th>Nota final</th></tr></thead>
+    <tbody>
+      <tr><td rowspan="2"><strong>12345678Z</strong></td><td>A1</td><td>10</td><td>1</td><td>1</td><td>8.06</td><td rowspan="2"><strong>7.64</strong></td></tr>
+      <tr><td>A2</td><td>9</td><td>1</td><td>2</td><td>7.22</td></tr>
+      <tr><td rowspan="2"><strong>23456789D</strong></td><td>A1</td><td>7</td><td>3</td><td>2</td><td>5.00</td><td rowspan="2"><strong>6.67</strong></td></tr>
+      <tr><td>A2</td><td>10</td><td>0</td><td>2</td><td>8.33</td></tr>
+      <tr><td><strong>34567890V</strong></td><td>A1</td><td>11</td><td>1</td><td>0</td><td>8.89</td><td><strong>8.89</strong></td></tr>
+      <tr><td><strong>45678901G</strong></td><td>A1</td><td>6</td><td>4</td><td>2</td><td>3.89</td><td><strong>3.89</strong></td></tr>
+      <tr><td><strong>56789012B</strong></td><td>A2</td><td>8</td><td>2</td><td>2</td><td>6.11</td><td><strong>6.11</strong></td></tr>
+      <tr><td><strong>X1234567L</strong></td><td>A2</td><td>7</td><td>2</td><td>3</td><td>5.28</td><td><strong>5.28</strong></td></tr>
+    </tbody>
+  </table>
+  <p>Para <strong>12345678Z</strong>, la nota de A1 es 10×1 + 1×(−1/3) + 1×0 = 9.666… → <strong>8.06</strong>; la de A2 es 9×1 + 1×(−1/3) + 2×0 = 8.666… → <strong>7.22</strong>; y la final, (8.06 + 7.22) ÷ 2 = <strong>7.64</strong>. Para <strong>23456789D</strong>, A1 da (7 − 3/3) × 10/12 = <strong>5.00</strong>, A2 da 10 × 10/12 = <strong>8.33</strong> y la media, 6.665, se redondea a <strong>6.67</strong>.</p>
+  <p>En la primera pasada, <code>34567890V</code> quedó pendiente por una doble marca en la pregunta 4; al revisarla se eligió A y resultó correcta (11 aciertos, <strong>8.89</strong>). <code>12345678Z</code> tenía A2 como REPETIDO porque las hojas <code>05_A2.jpg</code> y <code>08_A2.jpg</code> llevaban el mismo DNI; al escribir el DNI correcto <code>56789012B</code> en la segunda hoja, esta obtiene <strong>6.11</strong> y <code>12345678Z</code> recupera su nota de A2 (<strong>7.22</strong>) y la final (<strong>7.64</strong>). Ambos casos se resuelven en el capítulo 6.</p>
+</section>
+
+<!-- ============================== CHAPTER 6 ============================== -->
+<section class="chapter" id="ch6">
+  <div class="chapter-head"><div class="num">CAPÍTULO 06</div><h1>6. Resolver incidencias en revisión manual</h1><p class="lead">CorrecTest no adivina. Cuando una marca es dudosa o un DNI no es fiable, la hoja queda pendiente y el programa te muestra el recorte exacto para que decidas tú. Este es el corazón del uso responsable del corrector.</p></div>
+
+  <div class="grid2">
+    <div class="card soft"><h3>Incidencias que se resuelven en la página de revisión</h3>
+      <ul><li><strong>Respuestas por revisar:</strong> varias opciones marcadas en la misma fila, marcas incompatibles, o una marca débil o parcial.</li><li><strong>DNI por completar:</strong> falta la letra, número incompleto, letra que no cuadra, marcas débiles o casillas ilegibles.</li><li><strong>DNI repetidos:</strong> el mismo DNI en dos o más hojas del mismo bloque, cuando una se marcó mal.</li><li><strong>Valores manuales no válidos</strong> y <strong>hojas cambiadas tras la preparación</strong>: correcciones guardadas que ya no pueden aplicarse.</li></ul>
+    </div>
+    <div class="card"><h3>Incidencias que requieren corregir el escaneo</h3>
+      <ul><li><strong>Hojas con error:</strong> no se ven las marcas de esquina, la alineación es deficiente, el examen no está configurado, formato no admitido o archivo dañado.</li><li>Un DNI repetido cuando una hoja es una copia duplicada o el papel original está mal marcado: retira la copia o repite el escaneo.</li></ul>
+    </div>
+  </div>
+
+  <h2 id="s61">6.1 El flujo de revisión paso a paso</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div class="body"><strong>Detecta que hay incidencias.</strong> En el registro aparecen contadores mayores que cero y en la tabla de notas pueden verse celdas «Pendiente» o «REPETIDO». El botón «Revisar incidencias…» se ha activado y el mensaje azul invita a resolverlas.</div></div>
+    <div class="step"><div class="n">2</div><div class="body"><strong>Pulsa «Revisar incidencias…».</strong> Se abre en tu navegador la página «Revisión manual», servida por la propia aplicación desde <code>http://127.0.0.1:&lt;puerto&gt;/…/revision.html</code>. Es un servidor local: solo es accesible desde ese equipo y deja de estar disponible al cerrar CorrecTest.</div></div>
+    <div class="step"><div class="n">3</div><div class="body"><strong>Examina cada tarjeta.</strong> Cada una indica el archivo, el campo afectado y el motivo. Debajo se muestra el recorte ampliado de lo que ha leído el programa. En un DNI repetido aparece una tarjeta por cada hoja implicada: normalmente basta escribir el DNI correcto en la hoja que se marcó mal y dejar la otra sin tocar.</div></div>
+    <div class="step"><div class="n">4</div><div class="body"><strong>Completa lo que puedas.</strong> En una pregunta, elige en la lista la letra válida que corresponde a la marca que quieres dar por buena, o «blanco» si realmente no hay respuesta. En un DNI, escribe el DNI/NIE completo con letra o un código único acordado. Puedes dejar otras tarjetas sin completar; seguirán pendientes. En «Correcciones manuales guardadas» puedes marcar «Retirar» para anular una corrección anterior.</div></div>
+    <div class="step"><div class="n">5</div><div class="body"><strong>Pulsa «Guardar en la carpeta de resultados».</strong> Espera el mensaje de confirmación con el número de correcciones guardadas. No cierres CorrecTest mientras guardas. El programa escribe <code>.correctest\correcciones.csv</code> y te avisa en la barra de estado.</div></div>
+    <div class="step"><div class="n">6</div><div class="body"><strong>Vuelve a CorrecTest y pulsa «Corregir exámenes».</strong> Guardar no actualiza los Excel por sí solo: hay que repetir la corrección para aplicar las respuestas y DNI guardados. Cada corrección se asocia al documento, la página, el examen y la huella de la hoja; si el contenido cambia, se marca como incidencia en lugar de aplicarse. Si añades más adelante otra corrección para un campo, se sustituye la anterior.</div></div>
+  </div>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Ten a mano el original durante la revisión.</strong> El recorte de la página es la hoja ya enderezada por el programa y sirve para localizar la duda; si la marca es ambigua, compárala con el papel o con el escaneo original antes de decidir. Puedes guardar avances parciales y volver más tarde: las correcciones ya guardadas se conservan.</p></div>
+  <figure><img class="shot w162" src="doc_assets/es/11_revision_antes.png" alt="Página Revisión manual con una respuesta dudosa y un DNI repetido"><figcaption><b>Figura 16.</b> Página de revisión real antes de completarla. Arriba, una doble marca en la pregunta 4 de <code>03_A1.jpg</code>: se ven rellenas A y C en la primera fila. Debajo, las dos tarjetas de DNI del bloque 2 por el DNI repetido en <code>05_A2.jpg</code> y <code>08_A2.jpg</code>.</figcaption></figure>
+  <figure><img class="shot w162" src="doc_assets/es/12_revision_guardada.png" alt="Página Revisión manual completada y confirmación de guardado"><figcaption><b>Figura 17.</b> La misma página tras elegir A para la pregunta 4, escribir el DNI ficticio <code>56789012B</code> en la hoja <code>08_A2.jpg</code> y pulsar el botón. El mensaje azul confirma que se han guardado 2 correcciones en los archivos internos de resultados.</figcaption></figure>
+  <figure class="detail"><img class="w156" src="doc_assets/es/13_estado_guardado.png" alt="Aviso de estado tras guardar correcciones.csv"><figcaption><b>Figura 18.</b> Aviso que muestra CorrecTest al detectar el archivo guardado: las correcciones están listas, pero debes pulsar «Corregir exámenes» para aplicarlas.</figcaption></figure>
+  <p>Tras pulsar «Corregir exámenes» una segunda vez, el lote del ejemplo queda sin incidencias. La tabla de notas muestra a los seis alumnos con sus notas numéricas y la página de revisión ya no es necesaria:</p>
+  <figure><img class="shot w168" src="doc_assets/es/14_notas_finales.png" alt="Tabla final de notas por alumno sin incidencias"><figcaption><b>Figura 19.</b> Resultado final del ejemplo después de aplicar las correcciones: 34567890V obtiene 8.89 en A1, 56789012B aparece con 6.11 en A2 y la nota final de 12345678Z es la media de A1 (8.06) y A2 (7.22) = 7.64.</figcaption></figure>
+
+  <h2 id="s62">6.2 Respuestas dudosas y DNI</h2>
+  <table>
+    <thead><tr><th style="width:24%">Motivo mostrado</th><th style="width:34%">Qué ha visto el programa</th><th>Qué hacer</th></tr></thead>
+    <tbody>
+      <tr><td><strong>varias opciones en la misma fila</strong></td><td>Dos o más casillas de la fila que manda superan el umbral de relleno.</td><td>Mira el recorte y, si hace falta, el papel original. Elige la opción que realmente quisiste marcar. Si la doble marca es un error sin respuesta clara, no la conviertas en acierto: trata el caso según el criterio acordado.</td></tr>
+      <tr><td><strong>marcas incompatibles</strong></td><td>Hay una X y una opción marcadas en la misma fila que manda.</td><td>Comprueba el original y elige la opción válida o «blanco» si la pregunta quedó anulada.</td></tr>
+      <tr><td><strong>marca débil o parcial</strong></td><td>Alguna casilla está entre el umbral de vacía y el de rellena.</td><td>Comprueba el original: si la marca es intencionada y legible, selecciona esa letra; si no hay respuesta válida, elige «blanco». Ante la duda, vuelve a escanear la hoja con más calidad.</td></tr>
+      <tr><td><strong>falta la letra</strong></td><td>No se detecta ninguna casilla marcada en la columna de letra del DNI/NIE.</td><td>Escribe el DNI o NIE completo, incluida la letra. Si no puedes identificarlo con certeza, no lo inventes: usa un código único acordado o repite el escaneo.</td></tr>
+      <tr><td><strong>número incompleto</strong></td><td>Falta algún dígito o hay dos marcas en una misma columna.</td><td>Localiza el DNI en el original y escríbelo entero.</td></tr>
+      <tr><td><strong>la letra no cuadra con el número</strong></td><td>El DNI/NIE se leyó, pero su letra de control no es la que corresponde.</td><td>Revisa el original: puede haberse marcado mal una casilla. Escribe el DNI correcto con su letra.</td></tr>
+      <tr><td><strong>marca débil o varias en una columna</strong> / <strong>no se distinguen las casillas</strong></td><td>La zona de identificación es ambigua o no se alinea con suficiente calidad.</td><td>Si el DNI es legible en el original, escríbelo en la revisión. Si no se distingue nada, vuelve a escanear la hoja con mejor enfoque.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout warn"><span class="ci">!</span><p><strong>Regla de oro: no adivines.</strong> La revisión manual existe para que una decisión humana quede registrada. Si no puedes determinar una respuesta o un DNI ni siquiera con el original, no elijas al azar: repite el escaneo o pide la identificación por el cauce establecido.</p></div>
+
+  <h2 id="s63">6.3 DNI repetidos y hojas con error</h2>
+  <h3>Un mismo DNI aparece dos veces en el mismo bloque</h3>
+  <p>El registro muestra «DNI repetidos» con el identificador afectado. En <code>examenes\bloque_n\</code>, los informes individuales se desempatan con el código del examen: por ejemplo <code>12345678Z_A1.xlsx</code> y <code>12345678Z_A2.xlsx</code>. Si la repetición es del mismo examen, la tabla Alumnos marca REPETIDO en esa celda; si son modelos distintos del mismo bloque, aparecen las dos notas, pero el aviso indica que debes comprobar que no sea una hoja duplicada ni un DNI mal marcado. Un mismo DNI en bloques distintos no es un error y se guarda en carpetas separadas.</p>
+  <ul>
+    <li><strong>¿El DNI de una hoja está mal marcado?</strong> Abre «Revisar incidencias…», escribe el DNI correcto en la tarjeta de esa hoja (por ejemplo, <code>56789012B</code> en <code>08_A2.jpg</code>), guarda y vuelve a pulsar «Corregir exámenes». En el ejemplo, la otra hoja (<code>05_A2.jpg</code>) se deja sin tocar.</li>
+    <li><strong>¿Una de las hojas es una copia duplicada?</strong> Retírala del lote o muévela a otra carpeta y vuelve a pulsar «Corregir exámenes».</li>
+    <li><strong>¿El papel original está mal marcado?</strong> Corrígelo volviendo a cumplimentar o escanear la hoja; no debe resolverse adivinando.</li>
+    <li><strong>¿El mismo alumno tiene exámenes en bloques diferentes?</strong> No hagas nada: no es una incidencia y sus notas se combinarán en la nota final.</li>
+  </ul>
+  <h3>Una hoja figura en «Hojas con error»</h3>
+  <p>Estos errores aparecen en el registro y en la hoja Incidencias del Excel maestro, pero no se editan en la página de revisión. Localiza el archivo y actúa según el mensaje:</p>
+  <table>
+    <thead><tr><th style="width:39%">Mensaje o situación</th><th>Cómo resolverlo</th></tr></thead>
+    <tbody>
+      <tr><td><em>«no se ven las marcas de las esquinas: no sé qué modelo es»</em></td><td>Faltan una o más marcas de esquina o no se ven por recorte, sombra o baja calidad. Vuelve a escanear la hoja completa y plana.</td></tr>
+      <tr><td><em>«alineación deficiente (…); vuelve a escanear la hoja»</em>, <em>«no se parece a la plantilla»</em> o <em>«no se puede enderezar»</em></td><td>La foto está inclinada, borrosa, girada de forma extrema o no corresponde a una plantilla válida. Repite la captura con buena luz y enfoque; comprueba que usas la hoja generada para ese examen.</td></tr>
+      <tr><td><em>«es el examen B1, que no está en la configuración»</em></td><td>El escaneo es de un modelo o bloque cuya plantilla PDF no has añadido. Añade la plantilla que falta y vuelve a corregir.</td></tr>
+      <tr><td><em>«formato no admitido o archivo dañado (usa JPG, PNG o PDF)»</em></td><td>Convierte HEIC u otros formatos a JPG/PNG, o vuelve a generar el PDF dañado. También puede deberse a un archivo ajeno dentro de la carpeta.</td></tr>
+      <tr><td><em>«No hay imágenes ni PDF en …»</em></td><td>La carpeta de escaneos está vacía o solo tiene subcarpetas o archivos no admitidos. Copia las imágenes y PDF directamente en la carpeta elegida.</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="s64">6.4 Si no se pueden guardar las correcciones</h2>
+  <h3>Uso recomendado: abrir la revisión desde CorrecTest</h3>
+  <p>Al pulsar «Revisar incidencias…», CorrecTest inicia un servidor local y abre la página con el botón <span class="quote-ui">«Guardar en la carpeta de resultados»</span>. Debe seguir abierto mientras completas y guardas la revisión. Si aparece un mensaje como «No se pudo guardar: … Comprueba que CorrecTest sigue abierto.», vuelve a la aplicación, púlsala de nuevo para abrir una página actualizada y repite el guardado. Si el servidor no arranca, el diálogo «No se puede abrir la revisión» indica «No se pudo iniciar el servidor local: …»: cierra y vuelve a abrir CorrecTest, o utiliza el guardado alternativo. Si el navegador no se puede abrir, aparece «No se puede abrir el navegador» con la dirección completa para copiarla.</p>
+  <h3>Plan B: guardado manual del archivo</h3>
+  <p>Si has abierto <code>revision.html</code> con doble clic (dirección <code>file://</code>) o el navegador no puede escribir en disco, no se escribe directamente en la carpeta. En ese caso la página ofrece el botón <span class="quote-ui">«Descargar correcciones.csv»</span> y avisa: «Descargado. Muévelo a la subcarpeta .correctest de la carpeta de resultados.». Para aplicarlo:</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div class="body"><strong>Completa las tarjetas y pulsa el botón de descarga.</strong> El navegador guardará un archivo llamado <code>correcciones.csv</code> (o <code>correcciones (1).csv</code> si ya existía en Descargas).</div></div>
+    <div class="step"><div class="n">2</div><div class="body"><strong>Localiza la carpeta de resultados del lote</strong> y entra en la subcarpeta interna <code>.correctest</code>. Si no la ves en el Explorador, activa «Elementos ocultos» o escribe la ruta completa en la barra de direcciones.</div></div>
+    <div class="step"><div class="n">3</div><div class="body"><strong>Mueve o copia el archivo descargado</strong> a <code>resultados\.correctest\</code> con el nombre exacto <code>correcciones.csv</code>, sustituyendo el anterior si existe. No lo dejes en Descargas ni en la raíz de <code>resultados\</code>.</div></div>
+    <div class="step"><div class="n">4</div><div class="body"><strong>Vuelve a pulsar «Corregir exámenes».</strong> El programa leerá las correcciones y regenerará los Excel. Puedes comprobar que se han aplicado porque desaparecen los pendientes correspondientes del registro.</div></div>
+  </div>
+</section>
+
+<!-- ============================== CHAPTER 7 ============================== -->
+<section class="chapter" id="ch7">
+  <div class="chapter-head"><div class="num">CAPÍTULO 07</div><h1>7. Recalcular y ajustar notas sin volver a escanear</h1><p class="lead">Una vez leídas las respuestas, CorrecTest conserva los datos necesarios en la carpeta de resultados. Puedes añadir las respuestas correctas más tarde, corregir un valor o cambiar la ponderación y actualizar todos los Excel en segundos.</p></div>
+
+  <h2 id="s71">7.1 Corregir sin respuestas correctas y añadirlas después</h2>
+  <p>Las respuestas correctas son opcionales. Deja vacíos los campos que aún no tengas (o marca «Sin respuestas correctas» en los exámenes que quieras excluir explícitamente) y pulsa <span class="quote-ui">«Corregir exámenes»</span>. El programa leerá las respuestas y los DNI y dejará esas hojas con estado <strong>«Sin respuestas correctas»</strong>; el registro lo indica en la línea «Sin respuestas correctas (pendientes de completar)». Los Excel ya se crean con las respuestas leídas, pero todavía no habrá notas numéricas para esos exámenes.</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div class="body">Escribe las respuestas correctas en el campo del examen correspondiente, una vez que las tengas, o cárgalas desde un archivo Excel/CSV o desde una hoja rellenada.</div></div>
+    <div class="step"><div class="n">2</div><div class="body">Pulsa <span class="quote-ui">«Recalcular notas»</span>. No hace falta volver a leer las imágenes. Se recalculan aciertos, fallos, blancos y notas, y se actualizan el Excel maestro y los informes individuales.</div></div>
+    <div class="step"><div class="n">3</div><div class="body">Al terminar aparece el aviso «Notas finales» y la tabla «Notas por alumno». Revisa que ya no quede «Sin respuestas correctas» en el registro y que las notas coincidan con lo esperado.</div></div>
+  </div>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Útil cuando las respuestas correctas llegan más tarde.</strong> Puedes escanear el mismo día del examen y calcular las notas cuando dispongas de las respuestas correctas. Las respuestas dudosas seguirán pendientes hasta que se revisen aunque ya existan las respuestas correctas. Si repites la corrección en la misma carpeta de resultados, las respuestas guardadas se conservan; usa la casilla «Sin respuestas correctas» si quieres descartar alguna.</p></div>
+
+  <h2 id="s72">7.2 Cambiar respuestas correctas, puntuación o ponderación</h2>
+  <p>El botón <span class="quote-ui">«Recalcular notas»</span> se habilita cuando hay resultados en la carpeta de salida. Si cambias las respuestas correctas de un examen, la puntuación o la forma de combinar la nota final, edita los controles y pulsa ese botón: se regenerarán los Excel con los nuevos criterios sin repetir el escaneo. Si vuelves a abrir CorrecTest más tarde y escribes o seleccionas una carpeta de resultados existente, el programa reconoce los datos previos y carga las notas y la configuración guardada, avisando con «Resultados anteriores cargados de … Puedes cambiar las respuestas correctas o la puntuación y pulsar «Recalcular notas» sin volver a leer los escaneos.».</p>
+  <ul>
+    <li>Si las respuestas correctas nuevas no tienen la longitud o las letras correctas, verás el diálogo «Revisa las respuestas correctas o la puntuación» y no se recalculará nada.</li>
+    <li>Los pesos personalizados deben ser números no negativos y sumar más de cero; el peso 0 excluye un examen del cálculo de la nota final.</li>
+    <li>Las respuestas correctas guardadas se conservan al repetir la corrección en la misma carpeta de resultados. Para lotes distintos, usa siempre una carpeta de salida distinta.</li>
+    <li>Las respuestas leídas, los DNI confirmados y las correcciones manuales no se pierden al recalcular: solo se actualizan las notas y los Excel.</li>
+  </ul>
+
+  <h2 id="s73">7.3 Ejemplos de ponderación y recuperación</h2>
+  <p>Toma la alumna ficticia <strong>12345678Z</strong> del ejemplo, con A1 = <strong>8.06</strong> y A2 = <strong>7.22</strong>. Ambos exámenes tienen 12 ítems en la demostración:</p>
+  <table>
+    <thead><tr><th style="width:35%">Configuración de «Nota final»</th><th>Cálculo</th><th>Nota final</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Media simple (por defecto)</strong></td><td>(8.06 + 7.22) ÷ 2</td><td><strong>7.64</strong></td></tr>
+      <tr><td><strong>Según nº total de preguntas</strong></td><td>Ambos pesan 12: (8.06×12 + 7.22×12) ÷ 24</td><td><strong>7.64</strong></td></tr>
+      <tr><td><strong>Pesos personalizados</strong> A1: 2, A2: 1</td><td>(8.06×2 + 7.22×1) ÷ (2+1)</td><td><strong>7.78</strong></td></tr>
+      <tr><td><strong>Pesos personalizados</strong> A1: 0, A2: 1</td><td>A1 queda excluido; solo cuenta A2</td><td><strong>7.22</strong></td></tr>
+    </tbody>
+  </table>
+  <p>Si la plantilla de A2 tuviera 24 ítems en lugar de 12, el modo «Según nº total de preguntas» aplicaría pesos 12 y 24 y daría más importancia a A2: (8.06×12 + 7.22×24) ÷ 36 = 7.50. La Figura 10 muestra los pesos A1: 2 y A2: 1 introducidos en pantalla; al pulsar «Recalcular notas» con esa configuración, la final de 12345678Z pasa de 7.64 a 7.78.</p>
+  <div class="callout info"><span class="ci">i</span><p><strong>Estados que no se ponderan.</strong> «Pendiente», «Sin respuestas correctas» y «REPETIDO» no son notas numéricas y no participan en la media. Si 34567890V sigue pendiente antes de la revisión, su nota final está vacía. Si un alumno tiene A1 disponible y A2 pendiente, la final provisional es solo la de A1 hasta que se resuelva A2; eso es lo que le ocurre a 12345678Z con A2 marcada como REPETIDO en la primera pasada (final provisional 8.06).</p></div>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>¿Equivocaste las respuestas correctas?</strong> Corrígelas en el campo correspondiente y pulsa «Recalcular notas». Las respuestas leídas, las correcciones manuales y los DNI se mantienen; se actualizan las notas y los Excel. No necesitas volver a escanear el lote.</p></div>
+</section>
+
+<!-- ============================== CHAPTER 8 ============================== -->
+<section class="chapter" id="ch8">
+  <div class="chapter-head"><div class="num">CAPÍTULO 08</div><h1>8. Solución de problemas y comprobaciones finales</h1><p class="lead">La mayoría de las incidencias se explican por una ruta incorrecta, unas respuestas correctas que no encajan o un escaneo que necesita repetirse. Esta tabla relaciona los mensajes y situaciones más frecuentes con su solución.</p></div>
+
+  <h2 id="s81">8.1 Mensajes frecuentes y cómo actuar</h2>
+  <div class="figrow">
+    <figure><img class="dialog w72" src="doc_assets/es/18_falta_plantilla.png" alt="Aviso Falta la plantilla"><figcaption><b>Figura 20.</b> Aviso si se pulsa «Corregir exámenes» sin plantillas añadidas.</figcaption></figure>
+    <figure><img class="dialog w76" src="doc_assets/es/19_error_respuestas.png" alt="Error real al escribir respuestas correctas incompletas"><figcaption><b>Figura 21.</b> Error real al escribir «ABC» cuando la plantilla A1 tiene 12 ítems.</figcaption></figure>
+  </div>
+  <table>
+    <thead><tr><th style="width:27%">Mensaje o situación</th><th style="width:29%">Por qué ocurre</th><th>Cómo se resuelve</th></tr></thead>
+    <tbody>
+      <tr><td><strong>«Falta la plantilla»</strong></td><td>Se pulsa «Corregir exámenes» sin ninguna plantilla PDF en la lista.</td><td>Pulsa «Añadir plantilla(s) PDF…» y elige las plantillas generadas para los modelos del lote.</td></tr>
+      <tr><td><strong>«Faltan los escaneos»</strong></td><td>La ruta de la carpeta de escaneos está vacía.</td><td>Escribe la ruta o pulsa «Elegir carpeta…» y selecciona la carpeta que contiene las fotos o PDF.</td></tr>
+      <tr><td><strong>«Carpeta no encontrada»</strong></td><td>La ruta de escaneos no existe o la unidad no está disponible.</td><td>Comprueba la ruta, la unidad extraíble o la conexión de red y vuelve a intentarlo.</td></tr>
+      <tr><td><strong>«Falta la carpeta de salida»</strong> / <strong>«Carpeta de salida no válida»</strong></td><td>No se indicó destino o la carpeta de resultados está dentro de la de escaneos.</td><td>Elige una carpeta de resultados separada, por ejemplo <code>Lote_Enero\Resultados</code>.</td></tr>
+      <tr><td><strong>«Plantilla no válida»</strong></td><td>El PDF no es una plantilla generada por CorrecTest, está dañado, se modificó su contenido o la hoja no está preparada.</td><td>Usa el PDF original generado con la pestaña 1. Si se perdió, vuelve a generarlo con los mismos datos.</td></tr>
+      <tr><td><strong>«Plantilla repetida»</strong> / <strong>«Combinación no válida»</strong></td><td>Hay dos PDF con el mismo código o se mezcló una hoja sin preparar con otras plantillas.</td><td>Deja una sola plantilla por código y añade únicamente plantillas generadas y preparadas.</td></tr>
+      <tr><td><strong>«Revisa las respuestas correctas o la puntuación»</strong></td><td>Respuestas correctas con longitud incorrecta o letra no admitida; todas las preguntas anuladas; puntuación no numérica; acierto o nota sobre no mayores que cero; pesos negativos, no numéricos o que suman cero.</td><td>Lee el detalle del diálogo: indica el examen y el motivo. Corrige el valor y vuelve a pulsar el botón. En el ejemplo, A1 admite 12 caracteres entre A, B, C, D y «-» (Figura 21).</td></tr>
+      <tr><td><strong>«No se pudieron cargar las respuestas correctas»</strong></td><td>El archivo o la hoja no tiene un formato reconocible, usa un código no cargado, no coincide el número de respuestas o incluye opciones que no existen en la plantilla.</td><td>Revisa el formato con «¿Qué formato debe tener el archivo o la hoja?». Añade las plantillas necesarias. Un error no modifica los campos.</td></tr>
+      <tr><td><strong>«No hay imágenes ni PDF en …»</strong></td><td>La carpeta está vacía o solo contiene subcarpetas o archivos ignorados como <code>desktop.ini</code> y <code>Thumbs.db</code>.</td><td>Coloca las imágenes o PDF directamente en la carpeta, no en subcarpetas. Si hay archivos HEIC u otros formatos no admitidos, aparecerán como «Hojas con error»: conviértelos a JPG/PNG o PDF.</td></tr>
+      <tr><td><strong>«Hojas con error: n»</strong></td><td>Hojas que no se pueden alinear, de un modelo sin plantilla cargada, ilegibles o con formato no admitido.</td><td>Consulta el detalle en el Registro y en la hoja Incidencias. Vuelve a escanear, convierte o añade la plantilla que falte; después repite la corrección (apartado 6.3).</td></tr>
+      <tr><td><strong>«Respuestas por revisar»</strong>, <strong>«DNI por completar»</strong> o <strong>«DNI repetidos»</strong> mayores que cero</td><td>No es un fallo: son marcas o identificaciones que requieren decisión humana.</td><td>Pulsa «Revisar incidencias…», completa y guarda; vuelve a «Corregir exámenes». Si quedan dudas, repite el proceso (capítulo 6).</td></tr>
+      <tr><td><strong>«Valores manuales no válidos: n»</strong></td><td>Una corrección guardada tiene un valor que ya no es válido para ese examen o campo.</td><td>Abre «Revisar incidencias…»: la tarjeta marca «Valor guardado no válido: …». Corrige el valor o retira la corrección en «Correcciones manuales guardadas» y vuelve a corregir.</td></tr>
+      <tr><td><strong>«Hojas cambiadas tras la preparación: n»</strong></td><td>El escaneo cambió respecto a la huella de una corrección anterior.</td><td>La corrección guardada no se aplica a la hoja nueva. Abre la revisión para resolver la incidencia, restaura el archivo original o vuelve a corregir desde cero si el cambio es intencionado.</td></tr>
+      <tr><td><strong>Hojas con estado «Sin respuestas correctas»</strong></td><td>Faltan las respuestas correctas de ese examen o se marcó su casilla «Sin respuestas correctas»; las respuestas ya se leyeron.</td><td>Escribe o carga las respuestas correctas y pulsa «Recalcular notas». No rescanees.</td></tr>
+      <tr><td><strong>Una nota no coincide con lo esperado</strong></td><td>Respuestas correctas erróneas, pregunta anulada con «-», fallo con signo positivo o ponderación distinta de la deseada.</td><td>Comprueba las respuestas correctas, el signo de «Fallo», las opciones de la plantilla y el modo de nota final; corrige y pulsa «Recalcular notas». Los cálculos y el redondeo se explican en 4.2 y 4.3.</td></tr>
+      <tr><td><strong>«No se pudo guardar: … Comprueba que CorrecTest sigue abierto.»</strong></td><td>Se cerró la aplicación o se perdió el servidor local de revisión.</td><td>Vuelve a abrir la página desde «Revisar incidencias…» y guarda. Como alternativa, usa la descarga y mueve <code>correcciones.csv</code> a <code>.correctest\</code> (apartado 6.4).</td></tr>
+      <tr><td><strong>«No se puede abrir la revisión»</strong></td><td>El servidor local no ha podido iniciarse.</td><td>Comprueba que CorrecTest sigue abierto, cierra otros procesos del programa y vuelve a intentarlo. Si persiste, reinicia el equipo o usa el flujo manual de 6.4.</td></tr>
+      <tr><td><strong>«No se puede abrir el navegador»</strong></td><td>El navegador predeterminado no respondió o no está configurado.</td><td>Usa la dirección completa que muestra el aviso en un navegador cualquiera o recurre al flujo manual de 6.4.</td></tr>
+      <tr><td><strong>El diálogo de Windows para elegir archivos o carpetas falla</strong></td><td>Un problema del equipo con el selector nativo de Windows.</td><td>En la pestaña 1, marca la casilla «Usar el selector propio de la aplicación…» y vuelve a pulsar el botón. También puedes escribir o pegar la ruta directamente en los campos.</td></tr>
+      <tr><td><strong>Error de permisos al actualizar un Excel</strong></td><td>El archivo está abierto en Excel u otro programa lo bloquea.</td><td>Cierra el libro en Excel y pulsa «Recalcular notas» o «Corregir exámenes» de nuevo.</td></tr>
+      <tr><td><strong>La revisión no cambia los Excel</strong></td><td>Se guardó <code>correcciones.csv</code> pero no se repitió la corrección.</td><td>Pulsa «Corregir exámenes» en CorrecTest. Comprueba que la carpeta de resultados es la misma y que el archivo está en <code>.correctest\correcciones.csv</code>.</td></tr>
+      <tr><td><strong>No se activa «Revisar incidencias…»</strong></td><td>No hay respuestas, DNI ni incidencias bloqueantes pendientes, o todavía no hay una lectura en la carpeta de resultados.</td><td>Si no hay incidencias, no hay nada que revisar. Si esperabas que las hubiera, ejecuta primero «Corregir exámenes» y revisa los contadores del registro.</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="s82">8.2 Lista de comprobación final</h2>
+  <div class="grid2">
+    <div class="card soft"><h3>Antes de corregir</h3>
+      <ul class="checklist">
+        <li>He generado una plantilla por cada modelo y bloque y la he impreso al 100 %, sin recortar.</li>
+        <li>Los escaneos están planos, nítidos, en JPG/PNG/PDF y con las cuatro marcas de esquina visibles.</li>
+        <li>He añadido todas las plantillas necesarias; cada una muestra el código y el número de ítems correctos.</li>
+        <li>He revisado las respuestas correctas con el equipo docente: longitud, letras, opciones y preguntas anuladas.</li>
+        <li>Los valores de acierto, fallo, blanco y nota sobre son los criterios del examen; la ponderación es la acordada.</li>
+        <li>La carpeta de resultados está fuera de la de escaneos y no mezcla lotes distintos.</li>
+      </ul>
+    </div>
+    <div class="card soft"><h3>Después de corregir</h3>
+      <ul class="checklist">
+        <li>He leído el Registro: no quedan «Sin respuestas correctas», respuestas por revisar, DNI por completar, DNI repetidos, valores manuales no válidos, hojas cambiadas ni hojas con error.</li>
+        <li>Si hubo incidencias, las resolví revisando el original, guardé las correcciones desde la página de revisión y volví a pulsar «Corregir exámenes».</li>
+        <li>He abierto el Excel maestro y comprobado las hojas Resumen, Alumnos, Respuestas, Análisis de ítems e Incidencias.</li>
+        <li>Los informes individuales son los esperados en <code>examenes\bloque_n\</code> y contienen la imagen corregida.</li>
+        <li>La nota final coincide con el criterio elegido y el redondeo de dos decimales.</li>
+        <li>Guardo los resultados en un lugar autorizado y no comparto escaneos, DNI ni notas fuera del equipo.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout tip" style="margin-top:4mm"><span class="ci">✓</span><p><strong>Recomendación para exámenes reales.</strong> Antes de usarlo con un examen oficial, haz una prueba piloto con un lote pequeño y revisa las copias anotadas. Comprueba que las marcas de esquina se imprimen completas, que la lectura es correcta y que las notas cuadran con el cálculo manual.</p></div>
+</section>
+
+<!-- ============================== CHAPTER 9 ============================== -->
+<section class="chapter" id="ch9">
+  <div class="chapter-head"><div class="num">CAPÍTULO 09</div><h1>9. Cómo citar, licencias y difusión</h1><p class="lead">CorrecTest es software libre y documentación abierta. Este capítulo reúne la autoría, la afiliación institucional, las referencias para citar el programa y el manual, las licencias y los códigos QR de difusión.</p></div>
+
+  <h2 id="s91">9.1 Autoría y afiliación</h2>
+  <div class="grid2">
+    <div class="card soft"><h3>Persona autora</h3>
+      <p><strong>{{author}}</strong><br>ORCID: <a href="{{orcid_url}}">{{orcid}}</a></p>
+      <p style="margin-bottom:0">El código se distribuye bajo licencia MIT © 2026 {{author}}. La aplicación muestra la autoría en la franja inferior de la ventana y en la ventana «Acerca de», y los ejecutables de Windows incluyen autor, copyright y versión en sus propiedades.</p>
+    </div>
+    <div class="card"><h3>Afiliación institucional</h3>
+      <p><strong>{{univ}}</strong><br>{{faculty}}<br>{{department}}</p>
+      <p style="margin-bottom:0">La mención es de afiliación institucional de la persona autora: no implica aval, financiación ni titularidad no confirmada. El logotipo de la EHU identifica a la institución en las plantillas, en la interfaz y en este manual.</p>
+    </div>
+  </div>
+
+  <h2 id="s92">9.2 Cómo citar CorrecTest y este manual</h2>
+  <p>Si utilizas CorrecTest en docencia, investigación o materiales de formación, cita el software con sus datos de versión. Si distribuyes o adaptas este manual, cita también la guía. Las referencias siguen el estilo APA, 7.ª edición.</p>
+  <h3>Software</h3>
+  <div class="cite"><p class="ref">Olveira-Araujo, R. (2026). <em>CorrecTest</em> (Versión {{version}}) [Software]. GitHub. <span class="url">{{apa_software_url}}</span></p></div>
+  <h3>Manual</h3>
+  <div class="cite"><p class="ref">Olveira-Araujo, R. (2026). <em>Manual de uso y resolución de incidencias de CorrecTest</em> (Versión {{version}}) [Guía práctica]. GitHub. <span class="url">{{releases_url}}</span></p></div>
+  <div class="callout info"><span class="ci">i</span><p><strong>Metadatos y DOI.</strong> Los metadatos de citación están en <code>CITATION.cff</code>, <code>codemeta.json</code> y <code>.zenodo.json</code> en el repositorio; puedes importar <code>CITATION.cff</code> en tu gestor de referencias. En esta versión, el DOI de Zenodo está {{doi_text}}; cuando se publique, se añadirá también a los metadatos, a la página de versiones y a la portada de la documentación. Para citar el proyecto completo usa el DOI de concepto; para una versión concreta, el DOI de esa versión.</p></div>
+
+  <h2 id="s93">9.3 Licencias y códigos QR</h2>
+  <div class="license-grid">
+    <div class="license-card"><span class="lic">MIT</span><h3>Código</h3><p>Software libre y local. Puedes usar, copiar, modificar y distribuir el código conservando el aviso de copyright. Consulta <code>LICENSE</code>.</p></div>
+    <div class="license-card"><span class="lic">CC BY 4.0</span><h3>Manual y documentación</h3><p>Puedes compartir y adaptar el manual y la documentación indicando la autoría y la licencia. Consulta <code>LICENSE-DOCS</code>.</p></div>
+    <div class="license-card"><span class="lic">CC0 1.0</span><h3>Datos de ejemplo</h3><p>Las hojas y los datos de ejemplo son ficticios y se ceden al dominio público. Consulta <code>ejemplo/LICENSE</code>.</p></div>
+  </div>
+  <p>Este manual se distribuye bajo <strong>Creative Commons Atribución 4.0 Internacional (CC BY 4.0)</strong>: puedes compartirlo y adaptarlo indicando la autoría y la licencia. © 2026 {{author}}. Los códigos QR siguientes enlazan al repositorio, a las versiones publicadas y al DOI:</p>
+  <div class="qr-grid">
+    <div class="qr-card"><img src="doc_assets/comun/qr_repo.png" alt="Código QR del repositorio de CorrecTest"><b>Código fuente</b><span>{{repo_label}}</span></div>
+    <div class="qr-card"><img src="doc_assets/comun/qr_releases.png" alt="Código QR de las versiones publicadas de CorrecTest"><b>Descargas y manual</b><span>{{releases_label}}</span></div>
+    <div class="qr-card">{{doi_qr}}<b>DOI</b><span>{{doi_text}}</span></div>
+  </div>
+  <p class="small">El repositorio y la página de versiones pueden consultarse también escribiendo las direcciones anteriores en el navegador. Las capturas y los datos del lote de demostración son sintéticos; no contienen información personal real.</p>
+  <div class="endnote"><strong>CorrecTest {{version}}</strong> · Manual de uso y resolución de incidencias · {{date_label}}. Las capturas proceden de la aplicación real ejecutada con datos ficticios. Funciona en local, sin IA ni servicios externos. Manual con licencia CC BY 4.0 © 2026 {{author}}. Código bajo licencia MIT.</div>
+</section>
+
+</body>
+</html>

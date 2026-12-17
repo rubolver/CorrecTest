@@ -1,0 +1,179 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>CorrecTest — Guía rápida</title>
+<link rel="stylesheet" href="manual.css">
+<style>
+body.quick { font-size:8.15pt; line-height:1.33; }
+.quick h2 { font-size:11.3pt; margin:3mm 0 1.4mm; }
+.quick h3 { font-size:9.1pt; margin:2mm 0 .8mm; }
+.quick p { margin:0 0 1.8mm; }
+.quick table { font-size:7.45pt; line-height:1.27; margin:1.5mm 0 2mm; }
+.quick th { padding:1.25mm 1.8mm; font-size:7.5pt; }
+.quick td { padding:1.05mm 1.8mm; }
+.quick .callout { font-size:7.8pt; padding:1.8mm 2.6mm; margin:1.8mm 0 2.2mm; }
+.quick .card { padding:2.2mm 2.8mm; }
+.quick .card h3 { margin:0 0 .9mm; font-size:9.1pt; }
+.quick .card p, .quick .card li { font-size:7.7pt; line-height:1.31; }
+.quick .flow { margin:1.8mm 0 2.4mm; }
+.quick .flow li { min-height:19.5mm; padding:1.7mm 1.9mm; }
+.quick .flow li b { font-size:7.7pt; }
+.quick .flow li span { font-size:6.85pt; line-height:1.27; }
+.quick .flow li i { width:5mm; height:5mm; font-size:7.3pt; margin-bottom:1mm; }
+.quick .checklist li { padding-left:5.2mm; margin-bottom:.65mm; font-size:7.7pt; }
+.quick .checklist li::before { width:3.1mm; height:3.1mm; }
+.quick .steps { margin:1.1mm 0 1.5mm; }
+.quick .step { grid-template-columns:5.8mm 1fr; gap:1.8mm; margin-bottom:1.25mm; font-size:7.9pt; }
+.quick .step .n { width:5.1mm; height:5.1mm; font-size:7.4pt; }
+.q-hero { display:flex; align-items:center; gap:3.6mm; background:linear-gradient(135deg,#10213E,#1F3864 58%,#2A4B80); color:#fff; border-radius:3mm; padding:3.8mm 5.4mm; margin-bottom:3.2mm; }
+.q-hero .brandmark { flex:0 0 auto; width:11mm; height:11mm; font-size:13pt; }
+.q-hero h1 { color:#fff; font-size:21pt; margin:1mm 0 0; letter-spacing:-.4pt; }
+.q-hero p { color:#D5E1F2; margin:.8mm 0 0; font-size:8.7pt; }
+.q-badge { margin-left:auto; text-align:right; font-size:9.5pt; font-weight:700; color:#8BE4D8; white-space:nowrap; }
+.q-badge small { display:block; color:#BFD2EB; font-size:7.4pt; font-weight:600; margin-top:.7mm; }
+.q-page2 { }
+.q-two { display:grid; grid-template-columns:1fr 1fr; gap:3mm; margin:1.6mm 0 2.3mm; }
+.q-cite { display:flex; align-items:center; gap:3.4mm; border:.3mm solid var(--rule); background:var(--soft); border-radius:2.4mm; padding:2.2mm 3.2mm; margin-top:2mm; }
+.q-cite .qr { flex:0 0 auto; display:flex; gap:2.2mm; }
+.q-cite .qr img { width:17mm; height:17mm; display:block; }
+.q-cite .txt { font-size:7.15pt; line-height:1.31; color:#42546B; }
+.q-cite .txt b { color:var(--navy); font-size:7.8pt; }
+.q-cite .txt a, .q-cite .txt span.url { color:var(--navy); }
+</style>
+</head>
+<body class="quick">
+
+<div class="q-hero">
+  <div class="brandmark">CT</div>
+  <div>
+    <h1>CorrecTest · Guía rápida de uso</h1>
+    <p>Genera hojas de respuestas, corrige exámenes tipo test y revisa las dudas con seguridad. Todo en local, sin IA ni servicios externos.</p>
+  </div>
+  <div class="q-badge">Versión {{version}}<small>{{date_label}}</small></div>
+</div>
+
+<h2>La ruta completa en cinco pasos</h2>
+<ol class="flow">
+  <li><i>1</i><b>Genera las plantillas</b><span>Una por cada modelo y bloque. Imprímelas al 100 % en A4.</span></li>
+  <li><i>2</i><b>Escanea o fotografía</b><span>Hojas planas, buena luz, formato JPG/PNG/PDF y las cuatro marcas visibles.</span></li>
+  <li><i>3</i><b>Corrige el lote</b><span>Añade plantillas, respuestas correctas, puntuación y carpetas; pulsa «Corregir exámenes».</span></li>
+  <li><i>4</i><b>Revisa incidencias</b><span>Solo si hay: abre «Revisar incidencias…», resuelve, guarda y vuelve a corregir.</span></li>
+  <li><i>5</i><b>Consulta y guarda</b><span>Excel maestro, informes individuales y nota final por DNI.</span></li>
+</ol>
+
+<div class="q-two">
+  <div class="card soft">
+    <h3>1. Generar la plantilla · «1. Generar plantilla»</h3>
+    <table>
+      <tbody>
+        <tr><td><strong>Modelo</strong></td><td>A–F. Identifica la versión del examen.</td></tr>
+        <tr><td><strong>Bloque</strong></td><td>1–4 o «Sin bloque» si el examen no usa bloques.</td></tr>
+        <tr><td><strong>Ítems</strong></td><td>De 1 a 50 (30 por defecto). Más de 10 pasan a la siguiente columna.</td></tr>
+        <tr><td><strong>Opciones</strong></td><td>2 = A-B, 3 = A-C, 4 = A-D, 5 = A-E. La columna X se añade siempre.</td></tr>
+        <tr><td><strong>Asignatura y fecha</strong></td><td>Opcionales; se imprimen en mayúsculas bajo el modelo.</td></tr>
+        <tr><td><strong>Instrucciones</strong></td><td>Una por línea; máximo 4 líneas impresas. Hay tres por defecto.</td></tr>
+        <tr><td><strong>Logo</strong></td><td>Logo de la EHU por defecto; «Elegir logo…» admite PNG/JPG/JPEG.</td></tr>
+        <tr><td><strong>Guardar en</strong></td><td>Ruta .pdf (Escritorio por defecto) y «Generar plantilla PDF».</td></tr>
+      </tbody>
+    </table>
+    <p style="margin:0"><strong>Importante:</strong> en la pestaña de corrección se añade esta plantilla original generada por CorrecTest, no el enunciado ni un escaneo.</p>
+  </div>
+  <div class="card">
+    <h3>2. Corregir el lote · «2. Corregir exámenes»</h3>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div class="body"><strong>Añadir plantillas</strong> con «Añadir plantilla(s) PDF…». Deben estar todas las de los escaneos.</div></div>
+      <div class="step"><div class="n">2</div><div class="body"><strong>Respuestas correctas</strong> por examen: una letra por pregunta, «-» para anular. Son opcionales; «Sin respuestas correctas» descarta las guardadas. Se pueden escribir, cargar desde Excel/CSV o leer de una hoja rellenada.</div></div>
+      <div class="step"><div class="n">3</div><div class="body"><strong>Puntuación:</strong> Acierto 1.0, Fallo −0.333333 (−1/3), Blanco 0.0, Nota sobre 10.0. Nota = máx(0, puntos) ÷ (preguntas válidas × acierto) × nota sobre.</div></div>
+      <div class="step"><div class="n">4</div><div class="body"><strong>Nota final:</strong> media simple (por defecto), según nº total de preguntas o pesos personalizados no negativos (0 excluye).</div></div>
+      <div class="step"><div class="n">5</div><div class="body"><strong>Carpetas:</strong> escaneos (archivos en el primer nivel, sin subcarpetas) y resultados (fuera de escaneos, una por lote). Pulsa «Corregir exámenes».</div></div>
+    </div>
+    <p style="margin:0"><strong>Formatos:</strong> PDF (todas sus páginas), JPG, JPEG, PNG, TIF, TIFF y BMP. Los formatos no admitidos, como HEIC, aparecen como «Hojas con error».</p>
+  </div>
+</div>
+
+<div class="q-page2">
+  <h2>Resolver incidencias · «Revisar incidencias…»</h2>
+  <p>CorrecTest no adivina: las respuestas dudosas y los DNI ilegibles o repetidos quedan pendientes. El botón «Revisar incidencias…» abre en el navegador la página <strong>Revisión manual</strong>, servida por la propia aplicación desde <code>127.0.0.1</code>. En cada tarjeta:</p>
+  <div class="q-two" style="margin-top:1.5mm">
+    <div class="card soft">
+      <h3>Qué puedes resolver</h3>
+      <ul class="checklist">
+        <li><strong>Preguntas:</strong> elige la opción válida o «blanco» si no hay respuesta. Motivos: «varias opciones en la misma fila», «marcas incompatibles», «marca débil o parcial».</li>
+        <li><strong>DNI:</strong> escribe el DNI/NIE completo con letra o un código acordado. Motivos: «falta la letra», «número incompleto», «la letra no cuadra con el número», marcas débiles.</li>
+        <li><strong>DNI repetido en el bloque:</strong> escribe el DNI correcto en la hoja mal marcada y deja la otra sin tocar.</li>
+        <li><strong>Correcciones guardadas:</strong> marca «Retirar» para anularlas.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Flujo en cuatro gestos</h3>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><div class="body">Compara el recorte con el original.</div></div>
+        <div class="step"><div class="n">2</div><div class="body">Completa las tarjetas y pulsa «Guardar en la carpeta de resultados». Se escribe <code>.correctest\correcciones.csv</code>.</div></div>
+        <div class="step"><div class="n">3</div><div class="body">Vuelve a CorrecTest y pulsa <strong>«Corregir exámenes»</strong>: guardar no recalcula solo.</div></div>
+        <div class="step"><div class="n">4</div><div class="body">Si has abierto <code>revision.html</code> con doble clic y no puede guardar, usa «Descargar correcciones.csv» y muévelo a <code>resultados\.correctest\</code>.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Leer los resultados y recalcular</h2>
+  <div class="q-two" style="margin-top:1.5mm">
+    <div class="card soft">
+      <h3>Registro y estados</h3>
+      <table>
+        <tbody>
+          <tr><td><strong>Hojas leídas</strong></td><td>Páginas o imágenes procesadas.</td></tr>
+          <tr><td><strong>Corregidas con respuestas correctas</strong></td><td>Con nota numérica calculada.</td></tr>
+          <tr><td><strong>Sin respuestas correctas</strong></td><td>Leídas; esperan respuestas correctas y «Recalcular notas».</td></tr>
+          <tr><td><strong>Respuestas por revisar / DNI por completar</strong></td><td>Requieren tu decisión en la página de revisión.</td></tr>
+          <tr><td><strong>DNI repetidos</strong></td><td>Mismo DNI en el mismo bloque; revisor.</td></tr>
+          <tr><td><strong>Valores manuales no válidos / Hojas cambiadas</strong></td><td>Correcciones que ya no se aplican; revisar.</td></tr>
+          <tr><td><strong>Hojas con error</strong></td><td>No se alinean, formato no admitido o plantilla ausente: reescanear, convertir o añadir plantilla.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card">
+      <h3>Archivos y ajustes sin reescanear</h3>
+      <ul class="checklist">
+        <li><strong>Resultados_CorrecTest.xlsx</strong>: Resumen, Alumnos, Respuestas, Análisis de ítems (dificultad, discriminación, distractores, avisos y KR-20) e Incidencias.</li>
+        <li><strong>examenes\bloque_n\&lt;DNI&gt;.xlsx</strong>: un informe por hoja con Resumen, Respuestas e Imagen corregida.</li>
+        <li>Los archivos técnicos están en <code>.correctest\</code>; no la borres.</li>
+        <li>Si cambias respuestas correctas, puntuación o nota final, pulsa <strong>«Recalcular notas»</strong>: no hace falta volver a escanear.</li>
+        <li>Estados «Pendiente», «Sin respuestas correctas» y «REPETIDO» no se ponderan.</li>
+        <li>Antes de un examen oficial, haz una prueba piloto y revisa las copias anotadas.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Mensajes frecuentes</h2>
+  <table>
+    <thead><tr><th style="width:34%">Mensaje</th><th>Cómo resolverlo</th></tr></thead>
+    <tbody>
+      <tr><td><strong>«Falta la plantilla»</strong></td><td>Añade con «Añadir plantilla(s) PDF…» las plantillas generadas de los modelos del lote.</td></tr>
+      <tr><td><strong>«Revisa las respuestas correctas o la puntuación»</strong></td><td>Longitud o letra no válida, todas las preguntas anuladas, puntuación no numérica o pesos incorrectos. Corrige lo que indica el detalle.</td></tr>
+      <tr><td><strong>«No hay imágenes ni PDF en …»</strong></td><td>La carpeta está vacía o solo tiene subcarpetas o archivos no admitidos: copia las imágenes o PDF en el primer nivel.</td></tr>
+      <tr><td><strong>«No se pudo guardar: … Comprueba que CorrecTest sigue abierto»</strong></td><td>Reabre la revisión desde «Revisar incidencias…» y guarda; o descarga <code>correcciones.csv</code> y muévelo a <code>.correctest\</code>.</td></tr>
+      <tr><td><strong>La revisión no cambia los Excel</strong></td><td>Guarda y vuelve a pulsar «Corregir exámenes» en la misma carpeta de resultados.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Escaneos que se leen bien:</strong> hoja plana, luz uniforme sin flash, color o escala de grises, cuatro marcas de esquina visibles y sin comprimir con aplicaciones de mensajería. Los PDF de varias páginas se procesan página a página.</p></div>
+  <div class="callout warn"><span class="ci">!</span><p><strong>Protege los datos personales:</strong> los escaneos contienen DNI y notas. Trabaja en local, no los envíes a servicios externos ni los subas a repositorios y guarda copias solo en lugares autorizados.</p></div>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Lista rápida antes de dar las notas por definitivas:</strong> sin respuestas por revisar, sin DNI por completar ni repetidos, sin valores manuales no válidos, sin hojas cambiadas ni con error; Excel maestro e informes individuales revisados; nota final conforme al criterio acordado y redondeo a dos decimales.</p></div>
+
+  <div class="q-cite">
+    <div class="qr">
+      <img src="doc_assets/comun/qr_repo.png" alt="QR del repositorio">
+      <img src="doc_assets/comun/qr_releases.png" alt="QR de las versiones publicadas">
+    </div>
+    <div class="txt">
+      <b>CorrecTest {{version}} · Guía rápida · {{date_label}}</b><br>
+      {{author}} · ORCID {{orcid}} · {{univ}} · {{faculty}} · {{department}}<br>
+      Manual y guía con licencia CC BY 4.0 © 2026 {{author}}; código bajo licencia MIT; datos de ejemplo CC0 1.0. Capturas reales con datos ficticios.<br>
+      Manual completo y versiones: <span class="url">{{repo_label}}</span> · <span class="url">{{releases_label}}</span> · DOI: {{doi_text}}.
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

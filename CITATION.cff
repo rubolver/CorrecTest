@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use CorrecTest, please cite it using these metadata."
+type: software
+title: "CorrecTest"
+abstract: >-
+  Automated Multiple-Choice Exam Correction for Higher Education. Local, offline
+  desktop and command-line tool that generates printable multiple-choice answer
+  sheets and grades scanned or photographed exams, with manual review of doubtful
+  marks and item analysis reports.
+authors:
+  - family-names: Olveira-Araujo
+    given-names: Rubén
+    orcid: "https://orcid.org/0000-0003-4797-8746"
+    affiliation: >-
+      Universidad del País Vasco / Euskal Herriko Unibertsitatea (EHU),
+      Facultad de Ciencias Sociales y de la Comunicación,
+      Departamento de Comunicación Audiovisual y Publicidad
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/rubolver/CorrecTest"
+url: "https://github.com/rubolver/CorrecTest"
+keywords:
+  - multiple-choice exams
+  - exam correction
+  - OMR
+  - educational technology
+  - open-source software

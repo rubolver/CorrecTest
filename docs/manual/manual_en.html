@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CorrecTest — User manual and troubleshooting</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+
+<section class="cover">
+  <div class="cover-top">
+    <div class="brandmark">CT</div>
+    <div class="cover-brand">CorrecTest</div>
+    <div class="cover-edition">USER MANUAL · {{version}}</div>
+    <div class="cover-logo"><img src="doc_assets/comun/logo_EHU.png" alt="EHU logo"></div>
+  </div>
+  <div class="cover-kicker">PRACTICAL GUIDE · {{date_label}}</div>
+  <h1>User manual<span>and troubleshooting</span></h1>
+  <p class="cover-desc">A step-by-step guide to generating answer sheets, grading multiple-choice exams and resolving doubtful marks safely.</p>
+  <div class="cover-pills">
+    <span class="pill"><b>100% local</b> · no AI or external services</span>
+    <span class="pill">Windows · Desktop</span>
+    <span class="pill">Castellano · Euskara · English</span>
+  </div>
+  <div class="cover-author">
+    <div class="ca-name">{{author}} <span>ORCID {{orcid}}</span></div>
+    <div class="ca-aff">{{univ}}</div>
+    <div class="ca-dept">{{faculty}} · {{department}}</div>
+  </div>
+  <div class="cover-visual"><img src="doc_assets/en/14_notas_finales.png" alt="Grade exams tab with the final grades of the demo batch"></div>
+  <div class="cover-stamp">Real screenshots · fictitious data</div>
+</section>
+
+<section id="intro">
+  <div class="eyebrow">WELCOME</div>
+  <h1 class="plain-h1">How to use this manual</h1>
+  <p class="lead"><strong>CorrecTest</strong> is a Windows desktop application that generates answer sheets ready to print and grades paper multiple-choice exams from scans or photographs. Everything happens on your computer: there is no artificial intelligence, no images are sent to any server and no Internet connection is needed.</p>
+  <div class="overview">
+    <div class="ov-card"><div class="ov-ico">1</div><h3>Generate</h3><p>Create A4 templates with model, block, answer grid, DNI/NIE boxes and corner marks.</p></div>
+    <div class="ov-card"><div class="ov-ico">2</div><h3>Grade</h3><p>Read a batch of photos or PDFs, compare with the correct answers and calculate individual and final grades.</p></div>
+    <div class="ov-card"><div class="ov-ico">✓</div><h3>Review</h3><p>Doubtful marks and unreadable or repeated DNIs stay pending for a person to resolve.</p></div>
+  </div>
+  <h2>The complete route in five steps</h2>
+  <ol class="flow">
+    <li><i>1</i><b>Generate the templates</b><span>One for each model and block you will use.</span></li>
+    <li><i>2</i><b>Scan or photograph</b><span>Flat sheets, even light and all four marks visible.</span></li>
+    <li><i>3</i><b>Grade the batch</b><span>Add templates, correct answers, scoring and folders in tab 2.</span></li>
+    <li><i>4</i><b>Review issues</b><span>Only if any: complete the review page and grade again.</span></li>
+    <li><i>5</i><b>Check and save</b><span>Master Excel, individual reports and final grade by DNI.</span></li>
+  </ol>
+  <div class="grid2">
+    <div class="card soft"><h3>What you will find in each chapter</h3>
+      <p style="margin-bottom:1.4mm">Chapters 1 to 5 cover everyday use from start to finish. Chapters 6 and 7 explain how to resolve doubtful cases, repeat calculations without scanning again and act on the most frequent errors. Chapter 8 gathers troubleshooting messages and checklists; chapter 9 explains authorship, licences and how to cite the program.</p>
+      <p style="margin:0">Screenshots come from the real interface in English. Buttons and labels appear between “curly quotes” exactly as on screen.</p>
+    </div>
+    <div class="card"><h3>Signs you will see on the pages</h3>
+      <div class="callout tip" style="margin:1.3mm 0 .9mm;padding:2.1mm 2.6mm"><span class="ci">✓</span><p><strong>Tip:</strong> good practice that saves time or avoids errors.</p></div>
+      <div class="callout warn" style="margin:0 0 .9mm;padding:2.1mm 2.6mm"><span class="ci">!</span><p><strong>Important:</strong> check needed before continuing.</p></div>
+      <div class="callout info" style="margin:0;padding:2.1mm 2.6mm"><span class="ci">i</span><p><strong>Note:</strong> clarification about how the program works.</p></div>
+    </div>
+  </div>
+  <div class="callout info" style="margin-top:4mm"><span class="ci">i</span><p><strong>About the examples and editions.</strong> This manual was produced with CorrecTest {{version}}. Screenshots use a demo batch with two templates (A1 and A2), 12 items and 4 options, six fictitious students and eight synthetic scans; DNIs, file names and grades are fictitious. The example folder is <code>C:\Users\Public\CorrecTest_Demo</code>. Alongside this manual you will find <code>Guia_Rapida_CorrecTest.pdf</code> (a printable two-page guide) and the Spanish (<code>Manual_CorrecTest.pdf</code>) and Basque (<code>Manual_CorrecTest_eu.pdf</code>) editions.</p></div>
+</section>
+
+<section class="toc-page">
+  <div class="eyebrow">QUICK GUIDE</div>
+  <h1 class="plain-h1">Contents</h1>
+  <p class="lead toc-lead">Find the section you need in seconds. First you have the complete route; then every contingency and how to resolve it.</p>
+  <div class="toc">
+    <a class="chapter-row" href="#intro"><span class="tnum">00</span><span class="ttl">How to use this manual</span><span class="dots"></span><span class="pg">{{intro}}</span></a>
+    <a class="chapter-row" href="#ch1"><span class="tnum">01</span><span class="ttl">Installation and first start</span><span class="dots"></span><span class="pg">{{ch1}}</span></a>
+    <a class="sub-row" href="#s11"><span class="tnum">1.1</span><span class="ttl">Two ways to work</span><span class="dots"></span><span class="pg">{{s11}}</span></a>
+    <a class="sub-row" href="#s12"><span class="tnum">1.2</span><span class="ttl">The start screen</span><span class="dots"></span><span class="pg">{{s12}}</span></a>
+    <a class="sub-row" href="#s13"><span class="tnum">1.3</span><span class="ttl">Interface language</span><span class="dots"></span><span class="pg">{{s13}}</span></a>
+    <a class="sub-row" href="#s14"><span class="tnum">1.4</span><span class="ttl">Help, feedback and release notices</span><span class="dots"></span><span class="pg">{{s14}}</span></a>
+    <a class="chapter-row" href="#ch2"><span class="tnum">02</span><span class="ttl">Generate answer sheets</span><span class="dots"></span><span class="pg">{{ch2}}</span></a>
+    <a class="sub-row" href="#s21"><span class="tnum">2.1</span><span class="ttl">Configure the template</span><span class="dots"></span><span class="pg">{{s21}}</span></a>
+    <a class="sub-row" href="#s22"><span class="tnum">2.2</span><span class="ttl">Save and check the PDF</span><span class="dots"></span><span class="pg">{{s22}}</span></a>
+    <a class="sub-row" href="#s23"><span class="tnum">2.3</span><span class="ttl">Anatomy of the generated sheet</span><span class="dots"></span><span class="pg">{{s23}}</span></a>
+    <a class="chapter-row" href="#ch3"><span class="tnum">03</span><span class="ttl">Prepare the scans</span><span class="dots"></span><span class="pg">{{ch3}}</span></a>
+    <a class="sub-row" href="#s31"><span class="tnum">3.1</span><span class="ttl">How to scan or photograph</span><span class="dots"></span><span class="pg">{{s31}}</span></a>
+    <a class="sub-row" href="#s32"><span class="tnum">3.2</span><span class="ttl">Formats and organisation</span><span class="dots"></span><span class="pg">{{s32}}</span></a>
+    <a class="chapter-row" href="#ch4"><span class="tnum">04</span><span class="ttl">Grade exams step by step</span><span class="dots"></span><span class="pg">{{ch4}}</span></a>
+    <a class="sub-row" href="#s41"><span class="tnum">4.1</span><span class="ttl">Add the templates</span><span class="dots"></span><span class="pg">{{s41}}</span></a>
+    <a class="sub-row" href="#s42"><span class="tnum">4.2</span><span class="ttl">Correct answers and scoring</span><span class="dots"></span><span class="pg">{{s42}}</span></a>
+    <a class="sub-row" href="#s43"><span class="tnum">4.3</span><span class="ttl">How the final grade is calculated</span><span class="dots"></span><span class="pg">{{s43}}</span></a>
+    <a class="sub-row" href="#s44"><span class="tnum">4.4</span><span class="ttl">Load correct answers from Excel, CSV or a sheet</span><span class="dots"></span><span class="pg">{{s44}}</span></a>
+    <a class="sub-row" href="#s45"><span class="tnum">4.5</span><span class="ttl">Folders and running the grading</span><span class="dots"></span><span class="pg">{{s45}}</span></a>
+    <a class="chapter-row" href="#ch5"><span class="tnum">05</span><span class="ttl">Interpret the results</span><span class="dots"></span><span class="pg">{{ch5}}</span></a>
+    <a class="sub-row" href="#s51"><span class="tnum">5.1</span><span class="ttl">Log and grades by student</span><span class="dots"></span><span class="pg">{{s51}}</span></a>
+    <a class="sub-row" href="#s52"><span class="tnum">5.2</span><span class="ttl">Files and Excel workbooks</span><span class="dots"></span><span class="pg">{{s52}}</span></a>
+    <a class="sub-row" href="#s53"><span class="tnum">5.3</span><span class="ttl">Full grades example</span><span class="dots"></span><span class="pg">{{s53}}</span></a>
+    <a class="chapter-row" href="#ch6"><span class="tnum">06</span><span class="ttl">Resolve issues in manual review</span><span class="dots"></span><span class="pg">{{ch6}}</span></a>
+    <a class="sub-row" href="#s61"><span class="tnum">6.1</span><span class="ttl">The review flow step by step</span><span class="dots"></span><span class="pg">{{s61}}</span></a>
+    <a class="sub-row" href="#s62"><span class="tnum">6.2</span><span class="ttl">Doubtful answers and DNI</span><span class="dots"></span><span class="pg">{{s62}}</span></a>
+    <a class="sub-row" href="#s63"><span class="tnum">6.3</span><span class="ttl">Duplicate DNIs and sheets with errors</span><span class="dots"></span><span class="pg">{{s63}}</span></a>
+    <a class="sub-row" href="#s64"><span class="tnum">6.4</span><span class="ttl">If the corrections cannot be saved</span><span class="dots"></span><span class="pg">{{s64}}</span></a>
+    <a class="chapter-row" href="#ch7"><span class="tnum">07</span><span class="ttl">Recalculate and adjust grades without scanning again</span><span class="dots"></span><span class="pg">{{ch7}}</span></a>
+    <a class="sub-row" href="#s71"><span class="tnum">7.1</span><span class="ttl">Grade without correct answers and add them later</span><span class="dots"></span><span class="pg">{{s71}}</span></a>
+    <a class="sub-row" href="#s72"><span class="tnum">7.2</span><span class="ttl">Change correct answers, scoring or weighting</span><span class="dots"></span><span class="pg">{{s72}}</span></a>
+    <a class="sub-row" href="#s73"><span class="tnum">7.3</span><span class="ttl">Weighting and recovery examples</span><span class="dots"></span><span class="pg">{{s73}}</span></a>
+    <a class="chapter-row" href="#ch8"><span class="tnum">08</span><span class="ttl">Troubleshooting and final checks</span><span class="dots"></span><span class="pg">{{ch8}}</span></a>
+    <a class="sub-row" href="#s81"><span class="tnum">8.1</span><span class="ttl">Frequent messages and what to do</span><span class="dots"></span><span class="pg">{{s81}}</span></a>
+    <a class="sub-row" href="#s82"><span class="tnum">8.2</span><span class="ttl">Final checklist</span><span class="dots"></span><span class="pg">{{s82}}</span></a>
+    <a class="chapter-row" href="#ch9"><span class="tnum">09</span><span class="ttl">Citing, licences and dissemination</span><span class="dots"></span><span class="pg">{{ch9}}</span></a>
+    <a class="sub-row" href="#s91"><span class="tnum">9.1</span><span class="ttl">Authorship and affiliation</span><span class="dots"></span><span class="pg">{{s91}}</span></a>
+    <a class="sub-row" href="#s92"><span class="tnum">9.2</span><span class="ttl">How to cite CorrecTest and this manual</span><span class="dots"></span><span class="pg">{{s92}}</span></a>
+    <a class="sub-row" href="#s93"><span class="tnum">9.3</span><span class="ttl">Licences and QR codes</span><span class="dots"></span><span class="pg">{{s93}}</span></a>
+  </div>
+</section>
+
+<section class="chapter" id="ch1">
+  <div class="chapter-head"><div class="num">CHAPTER 01</div><h1>1. Installation and first start</h1><p class="lead">Choose how you want to use CorrecTest and get familiar with the screen that controls the whole process.</p></div>
+
+  <h2 id="s11">1.1 Two ways to work</h2>
+  <p>The releases published on the project's releases page include two executables for Windows. If you build the project locally with <code>construir_ejecutables.ps1</code>, they are generated in the <code>dist\</code> folder. In both cases you do not need Python or an Internet connection to use them.</p>
+  <table>
+    <thead><tr><th style="width:25%">Executable</th><th style="width:15%">Type</th><th>How to use it</th></tr></thead>
+    <tbody>
+      <tr><td><strong>CorrecTest.exe</strong></td><td>Portable</td><td>Runs directly with a double click; no installation required. Copy it to a local folder with write permissions.</td></tr>
+      <tr><td><strong>CorrecTest_Instalador.exe</strong></td><td>Installer</td><td>Installs CorrecTest for the current user and creates shortcuts so you can open it like any other application.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout info"><span class="ci">i</span><p><strong>What if Windows shows a warning?</strong> The executables in this version are not digitally signed by a publisher. Windows may show the SmartScreen warning “Windows protected your PC”. Check that the file comes from a reliable source and that its SHA-256 hash matches the one published on the releases page; if so and your organisation allows it, click “More info” and “Run anyway”.</p></div>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Everything stays on your computer.</strong> CorrecTest uses no artificial intelligence, sends no images to any server and needs no Internet. Manual review is served from a local server that only listens on <code>127.0.0.1</code>. The application also includes no telemetry, analytics or tracking.</p></div>
+
+  <h2 id="s12">1.2 The start screen</h2>
+  <p>When you open the application you will see a blue header with <strong>CorrecTest</strong>, the official English tagline, the <span class="quote-ui">“Language: English”</span> button and the <span class="quote-ui">“About”</span> link, and three working tabs: <strong>“1. Generate template”</strong>, <strong>“2. Grade exams”</strong> and <strong>“3. Help and feedback”</strong>. The first one opens by default. The window fits the available screen space and all tabs have a vertical scrollbar.</p>
+  <p>The bottom strip shows the EHU logo and name, the copyright <strong>© 2026 Rubén Olveira-Araujo</strong>, the version and the MIT licence. The “About” window shows full authorship: name, university, faculty, department, ORCID as a link and the MIT licence text.</p>
+  <figure><img class="shot w168" src="doc_assets/en/01_inicio.png" alt="CorrecTest start screen with the Generate template tab"><figcaption><b>Figure 1.</b> CorrecTest start screen with the default values. In the screenshot the output path points to the public demo folder; on a normal computer it points to the Desktop.</figcaption></figure>
+  <p>On the initial tab you will find the full template configuration, the instructions to be printed on the sheet, the logo and the save path. The buttons <span class="quote-ui">“Generate PDF template”</span> and <span class="quote-ui">“Open generated PDF”</span> are the starting point of chapter 2.</p>
+  <figure><img class="shot w126" src="doc_assets/en/15_acerca_de.png" alt="About CorrecTest window with the authorship and institution card"><figcaption><b>Figure 2.</b> “About” window: authorship, university, faculty, department, ORCID as a link and MIT licence. The ORCID button only opens the browser when clicked.</figcaption></figure>
+
+  <h2 id="s13">1.3 Interface language</h2>
+  <p>The language button cycles on each click between <strong>Castellano</strong> (default language), <strong>Euskara</strong> and <strong>English</strong>. The change applies instantly to the whole interface, dialogs, default instructions, templates, Excel reports and the review page; data already entered is preserved. When you reopen the program it always starts in Spanish.</p>
+  <p>This manual uses screenshots of the interface in English. The Spanish and Basque editions include the same sections with screenshots of the interface in their language.</p>
+
+  <h2 id="s14">1.4 Help, feedback and release notices</h2>
+  <p>The <strong>“3. Help and feedback”</strong> tab gathers the news included in the version and the channels to report a problem or suggest an improvement. The buttons <span class="quote-ui">“Report a problem”</span> and <span class="quote-ui">“Suggest an improvement”</span> open the project's public forms in the default browser only when clicked; the application does not send answers or diagnostics by itself. Each form shows its visible link and a <span class="quote-ui">“Copy link”</span> button in case the browser cannot be opened.</p>
+  <figure><img class="shot w168" src="doc_assets/en/16_ayuda.png" alt="Help and feedback tab with news and forms"><figcaption><b>Figure 3.</b> “3. Help and feedback” tab: local news, access to the releases page and external issue and suggestion forms.</figcaption></figure>
+  <p>The tab includes the data protection notice, the response commitment and a <strong>local diagnostic</strong> of six lines (CorrecTest version, operating system, Python version, language, command run and error message) that hides DNI/NIE, paths with user names and file names. The diagnostic is shown before copying it with <span class="quote-ui">“Copy diagnostic”</span> and is never saved or sent automatically.</p>
+  <figure><img class="shot w168" src="doc_assets/en/17_ayuda_diagnostico.png" alt="Lower part of the Help and feedback tab with the local diagnostic"><figcaption><b>Figure 4.</b> Lower part of the tab: personal data notice, response commitment and local diagnostic ready to copy.</figcaption></figure>
+  <div class="callout info"><span class="ci">i</span><p><strong>Release notices.</strong> CorrecTest does not check for updates by itself or download content. The single reference is the releases page published on GitHub, which you can open with <span class="quote-ui">“View published releases on GitHub”</span> when you ask. To receive notices, follow that releases page or its RSS/Atom feed.</p></div>
+</section>
+
+<section class="chapter" id="ch2">
+  <div class="chapter-head"><div class="num">CHAPTER 02</div><h1>2. Generate answer sheets</h1><p class="lead">Create one A4 PDF template for each model and block you are going to use. That same template will be the reference for printing and for grading.</p></div>
+
+  <h2 id="s21">2.1 Configure the template</h2>
+  <p>Work on the <strong>“1. Generate template”</strong> tab. Fill in the fields in this order:</p>
+  <table>
+    <thead><tr><th style="width:25%">Field</th><th style="width:29%">Allowed values</th><th>What you should know</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Exam model</strong></td><td>A, B, C, D, E or F</td><td>Identifies the exam version. The model appears in the header and is encoded in the corner marks.</td></tr>
+      <tr><td><strong>Block</strong></td><td>1, 2, 3, 4 or “No block”</td><td>Choose “No block” only if your exam does not use blocks. In that case the header shows no block.</td></tr>
+      <tr><td><strong>Number of items</strong></td><td>From 1 to 50 (30 by default)</td><td>Number of questions on the sheet. Above 10 they are arranged visually in blocks of at most 10 per column.</td></tr>
+      <tr><td><strong>Answer options</strong></td><td>2 = A-B · 3 = A-C · 4 = A-D · 5 = A-E</td><td>The X column to void an answer is always added, whatever the number of options.</td></tr>
+      <tr><td><strong>Subject (optional)</strong></td><td>Free text</td><td>Printed in uppercase below the model. If left empty, it does not appear.</td></tr>
+      <tr><td><strong>Date or exam session (optional)</strong></td><td>Free text</td><td>Printed below the subject, also in uppercase.</td></tr>
+      <tr><td><strong>Answer instructions</strong></td><td>One instruction per line</td><td>Three instructions are provided by default. Printing allows at most 4 lines; if you exceed that, the program warns you. “Restore default instructions” brings back the originals.</td></tr>
+      <tr><td><strong>University logo</strong></td><td>Empty or a PNG, JPG or JPEG path</td><td>The EHU logo is used by default. “Choose logo…” lets you select another one; “Use the EHU logo” restores the default.</td></tr>
+      <tr><td><strong>Save PDF template in</strong></td><td>Path ending in .pdf</td><td>The Desktop is proposed by default. You can type a path or click “Browse…”. If you tick “Use the application's own file picker…”, the alternative picker is used instead of the Windows dialog.</td></tr>
+    </tbody>
+  </table>
+  <figure><img class="shot w168" src="doc_assets/en/02_generar_configurada.png" alt="Generate template tab configured with the manual example"><figcaption><b>Figure 5.</b> Example configured: model A, block 1, 12 items, 4 options, subject “Communication Theory” and ordinary session. The file will be saved as A1.pdf.</figcaption></figure>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Generate one template per model and block.</strong> If an exam has two models of the same block, for example A1 and B1, you will need both PDFs. For the example in this manual, A1 (model A, block 1, 12 items) and A2 (model A, block 2, 12 items) are generated.</p></div>
+
+  <h2 id="s22">2.2 Save and check the PDF</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div class="body"><strong>Check the fields</strong> and click “Generate PDF template”. If the path does not end in .pdf, the extension is added automatically.</div></div>
+    <div class="step"><div class="n">2</div><div class="body"><strong>The “Template generated” dialog appears</strong> with the file path. Click “OK”.</div></div>
+    <div class="step"><div class="n">3</div><div class="body"><strong>“Open generated PDF” is enabled</strong> and, below the buttons, you will see a summary such as “Template created: … (Model A · Block 1 · 12 items · 4 options (A-D))”.</div></div>
+    <div class="step"><div class="n">4</div><div class="body"><strong>Open the PDF and check it</strong> before printing: correct model and block, subject and session if provided, number of items and options, logo and the four visible corner marks.</div></div>
+  </div>
+  <figure><img class="dialog w100" src="doc_assets/en/03_plantilla_generada.png" alt="Template generated dialog"><figcaption><b>Figure 6.</b> Real confirmation after generating the template. The file is ready to print and to be added later on the grading tab.</figcaption></figure>
+  <div class="callout warn"><span class="ci">!</span><p><strong>Do not confuse the template with the exam paper.</strong> On the grading tab you must add this answer-sheet PDF generated by CorrecTest, not the exam PDF or an already filled scan. Keep the original PDFs without cropping or annotations.</p></div>
+
+  <h2 id="s23">2.3 Anatomy of the generated sheet</h2>
+  <p>The template is a single A4 page designed to be printed at 100% and filled in with a pencil or dark pen. Its elements are:</p>
+  <div class="anatomy">
+    <figure class="preview"><img src="doc_assets/en/04_plantilla_A1.png" alt="A1 answer sheet generated by CorrecTest"><figcaption><b>Figure 7.</b> Real A1 template generated with 12 items, 4 options, subject “Communication Theory” and the example data.</figcaption></figure>
+    <div class="anatomy-list">
+      <div class="an"><div class="k">1</div><div><h3>Header and identification</h3><p>The EHU logo (or the chosen custom logo) is at the top left. At the top right the sheet prints “MODELO A – BLOQUE 1”, the subject and the session. Black reference marks appear in the four corners.</p></div></div>
+      <div class="an"><div class="k">2</div><div><h3>Instructions</h3><p>They explain how to fill in the boxes, how to change an answer by marking the second row and how to void it by marking the X column. Up to 4 lines are printed.</p></div></div>
+      <div class="an"><div class="k">3</div><div><h3>Answer grid</h3><p>Each question has two rows of boxes. The columns are the chosen options (A-B, A-C, A-D or A-E) plus the X column to void. Above 10 questions the grid continues in the next column.</p></div></div>
+      <div class="an"><div class="k">4</div><div><h3>DNI / NIE area</h3><p>Each column corresponds to a digit or the check letter; NIEs also have X, Y and Z boxes. The program reads this area and checks that the letter matches the number.</p></div></div>
+      <div class="an"><div class="k">5</div><div><h3>Ready to print and grade</h3><p>Print on A4 at 100%, without scaling or cropping. Print one sheet per student and exam and always use this original template for grading. Do not write or make marks outside the boxes: the corners and the header are the grader's reference.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="ch3">
+  <div class="chapter-head"><div class="num">CHAPTER 03</div><h1>3. Prepare the scans</h1><p class="lead">Reading quality depends directly on the image. A few seconds of care when scanning save reviews and repeats.</p></div>
+
+  <h2 id="s31">3.1 How to scan or photograph</h2>
+  <div class="grid2">
+    <div class="card"><h3>Do it like this</h3>
+      <ul class="checklist">
+        <li>Preferably use your phone's <strong>scan mode</strong> (Google Drive on Android; Notes or Files on iPhone) and produce one PDF per batch or one image per sheet.</li>
+        <li>Choose <strong>colour or greyscale</strong>. Avoid high-contrast black-and-white filters.</li>
+        <li>Place the sheet on a flat surface, with even light and no flash.</li>
+        <li>Check that the <strong>four corner marks</strong>, the header, all boxes and the DNI/NIE are visible.</li>
+        <li>Check that the marks are dark and sharp. If a box is half filled, it is best to take the picture again.</li>
+      </ul>
+    </div>
+    <div class="card soft"><h3>Avoid these problems</h3>
+      <ul class="checklist">
+        <li>Shadows from the phone or hand over the grid, glare or folded paper.</li>
+        <li>Tilted, blurry photos or corners outside the frame.</li>
+        <li>Compressing images with messaging apps that reduce quality.</li>
+        <li>Unsupported formats such as <strong>HEIC</strong>. Convert to JPG/PNG or scan to PDF.</li>
+        <li>Renaming or moving files between grading and review.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout info"><span class="ci">i</span><p><strong>More than one model in the same folder.</strong> Scans of different models or blocks can be mixed in one folder as long as you have added all the corresponding templates to CorrecTest. The program identifies each sheet by its marks and its header. File names containing <code>#</code> and PDFs with pages of different sizes or orientations are supported.</p></div>
+
+  <h2 id="s32">3.2 Formats and organisation</h2>
+  <p>The <strong>scans folder</strong> must contain the files directly at its first level; subfolders are not traversed. These formats are supported:</p>
+  <table>
+    <thead><tr><th style="width:33%">Format</th><th>How it is processed</th></tr></thead>
+    <tbody>
+      <tr><td><strong>PDF</strong> (<code>.pdf</code>)</td><td>All its pages are read, in order. Each page is identified internally as <code>file.pdf#1</code>, <code>file.pdf#2</code>, etc.</td></tr>
+      <tr><td><strong>Images</strong> (<code>.jpg</code>, <code>.jpeg</code>, <code>.png</code>, <code>.tif</code>, <code>.tiff</code>, <code>.bmp</code>)</td><td>Each file is one sheet. Its identifier is the file name.</td></tr>
+      <tr><td><strong>Other files</strong></td><td>They are not ignored silently: an unsupported file (for example <code>.heic</code>) will appear as a sheet with an error so you can convert or remove it. System files such as <code>desktop.ini</code> and <code>Thumbs.db</code> are ignored.</td></tr>
+    </tbody>
+  </table>
+  <p>A simple structure separated by batches is recommended. For example:</p>
+  <pre class="tree"><b>CorrecTest_Demo\</b>
+├─ <b>Plantillas\</b>     A1.pdf, A2.pdf, … (the original templates)
+├─ <b>Escaneos\</b>      directly the JPG, PNG or PDF files of the batch
+├─ Respuestas_correctas.csv
+└─ <b>Resultados\</b>    output folder, outside Escaneos</pre>
+  <figure class="scan-pair">
+    <figure><img src="doc_assets/en/escaneo_limpio.jpg" alt="Clean synthetic scan of sheet A1"><figcaption><b>01_A1.jpg.</b> Correctly framed sheet. The four corner marks, the header and the whole DNI are inside the image.</figcaption></figure>
+    <figure><img src="doc_assets/en/escaneo_dudoso.jpg" alt="Synthetic scan of sheet A1 with a double mark on question 4"><figcaption><b>03_A1.jpg.</b> Sheet that will go to review. Question 4 has two options marked in the same row; the DNI is legible.</figcaption></figure>
+  </figure>
+  <p class="small" style="text-align:center;margin-top:-2mm">Captures <b>Figure 8.</b> Synthetic examples of the demo batch: these are the real input images used in the screenshots of this manual.</p>
+  <div class="callout warn"><span class="ci">!</span><p><strong>One results folder per batch.</strong> Manual corrections are associated with the document, the page, the exam and the sheet fingerprint. Do not mix scans or reuse the same output with different batches. The program rejects a results folder inside the scans folder.</p></div>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Protect personal data.</strong> Scans contain DNI numbers and grades. Work locally, do not send them through external services or upload them to repositories. Keep copies only on authorised devices and locations.</p></div>
+</section>
+
+<section class="chapter" id="ch4">
+  <div class="chapter-head"><div class="num">CHAPTER 04</div><h1>4. Grade exams step by step</h1><p class="lead">The “2. Grade exams” tab brings together the templates, the correct answers, the scoring and the folders. Correct answers are optional: you can grade without them, leave the sheets as “No correct answers” and calculate the grades later.</p></div>
+
+  <h2 id="s41">4.1 Add the templates</h2>
+  <p>Click <span class="quote-ui">“Add PDF template(s)…”</span> and select one or more templates generated with CorrecTest. Each line in the list shows the file name, the detected code, the number of items and the options; for example <code>A1.pdf — A1 (12 items, 4 options)</code>.</p>
+  <p>You must add <strong>all the templates present in the scans</strong>. If a sheet belongs to an exam that is not in the list, it will be recorded as a sheet with an error. To remove a template, select it in the list and click <span class="quote-ui">“Remove selected”</span>.</p>
+  <div class="callout warn"><span class="ci">!</span><p><strong>Duplicate or unprepared templates.</strong> You cannot add the same code twice or mix generated templates with unprepared sheets. The program warns with “Duplicate template” or with “The template is not prepared. Use a prepared sheet or generate a new one.”.</p></div>
+
+  <h2 id="s42">4.2 Correct answers and scoring</h2>
+  <p>When templates are added, a <strong>correct answers</strong> field appears for each exam. Write one letter per question, using the options of that template, or a hyphen <code>-</code> to void a question. Spaces are ignored and lowercase letters become uppercase. The sequence must have exactly as many positions as items and cannot void all questions.</p>
+  <figure><img class="shot w168" src="doc_assets/en/06_panel_respuestas.png" alt="Correct answers, scoring and final grade panel"><figcaption><b>Figure 9.</b> Panel for the example: A1 = BCAADACBBDAC and A2 = ACBBCDABDCAB. To the right of each exam is the “No correct answers” checkbox; scoring and the final grade are configured below.</figcaption></figure>
+  <p>If you tick the <span class="quote-ui">“No correct answers”</span> checkbox for an exam, its field is disabled and ignored even if it contains text: that exam remains pending correct answers. When unticked, the field is available again. This checkbox explicitly discards a saved answer key when you grade again into the same results folder.</p>
+  <table>
+    <thead><tr><th style="width:24%">Field</th><th style="width:24%">Default value</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Correct</strong></td><td>1.0</td><td>Points added by each correct answer. Must be greater than zero.</td></tr>
+      <tr><td><strong>Wrong</strong></td><td>-0.333333… (−1/3)</td><td>Points added by each error. To penalise it must be a negative number. The field accepts decimals with a dot or a comma.</td></tr>
+      <tr><td><strong>Blank</strong></td><td>0.0</td><td>Points added by a blank question.</td></tr>
+      <tr><td><strong>Max grade</strong></td><td>10.0</td><td>Maximum grade. Must be greater than zero.</td></tr>
+    </tbody>
+  </table>
+  <div class="formula"><span class="fr">Grade = max(0, points) ÷ (valid questions × correct) × max grade</span><br><span class="fr">points = correct × correct + wrong × wrong + blank × blank</span><small>Questions voided with “-” do not count as valid. The grade is rounded to two decimals and never below zero.</small></div>
+  <div class="callout warn"><span class="ci">!</span><p><strong>Check the correct answers before grading.</strong> One extra character, one missing or an option that does not exist in the template prevents continuing. The program shows which exam and why it fails (for example, “Exam A1: The correct answers must have 12 characters (ABCD or - for a void question); it is currently 'ABC'.”) and does not modify the fields.</p></div>
+
+  <h2 id="s43">4.3 How the final grade is calculated</h2>
+  <p>The <span class="quote-ui">“Final grade”</span> row decides how the grades of the same DNI are combined when there are several exams or blocks. There are three mutually exclusive modes:</p>
+  <table>
+    <thead><tr><th style="width:31%">Mode</th><th>How it weights</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Simple average (default)</strong></td><td>All exams with a numerical grade for the student weigh the same.</td></tr>
+      <tr><td><strong>By total number of questions</strong></td><td>Each grade weighs according to the number of items in its template: a 24-question exam weighs twice as much as a 12-question one.</td></tr>
+      <tr><td><strong>Custom weights</strong></td><td>A weight is assigned to each exam code (A1, A2, B1…). Weights must be non-negative numbers and add up to more than zero. A weight of 0 excludes that exam. The fields are only enabled in this mode.</td></tr>
+    </tbody>
+  </table>
+  <figure><img class="shot w168" src="doc_assets/en/20_pesos_personalizados.png" alt="Scoring and final grade controls with custom weights"><figcaption><b>Figure 10.</b> Real controls with “Custom weights” selected (A1: 2, A2: 1). The screenshot was taken before clicking “Recalculate grades”; the result is calculated in chapter 7.</figcaption></figure>
+  <p>Only <strong>available numerical grades</strong> take part. A status “Pending”, “No correct answers” or “REPEATED” does not count until resolved. If the student has only one numerical grade, the final grade matches it; if none, it remains empty. Weighting is saved with the grading and can be changed later and recalculated without reading the scans again.</p>
+
+  <h2 id="s44">4.4 Load correct answers from Excel, CSV or a sheet</h2>
+  <p>If the correct answers are in a file, click <span class="quote-ui">“Load correct answers from Excel/CSV…”</span>. The templates must be added first, because the program needs to know the codes, the number of items and the options. <code>.xlsx</code>, <code>.xlsm</code>, <code>.csv</code> and <code>.txt</code> are supported (the old <code>.xls</code> is not). The link <span class="quote-ui">“What format should the file or sheet have?”</span> opens the built-in help:</p>
+  <figure><img class="shot w120" src="doc_assets/en/07_formato_respuestas.png" alt="Correct answers format help window"><figcaption><b>Figure 11.</b> Built-in help on the accepted formats. The window has a scrollbar with the remaining rules and examples.</figcaption></figure>
+  <pre class="code"><span class="c"># Format 1 · one column per exam (recommended in CSV with “;”)</span>
+Pregunta;A1;A2
+1;B;A
+2;C;C
+3;A;B
+…
+<span class="c"># Format 3 · one row per exam with the complete sequence</span>
+Examen;Respuestas correctas
+A1;BCAADACBBDAC
+A2;ACBBCDABDCAB</pre>
+  <p>Also supported: a table with columns <em>Examen | Pregunta | Respuesta correcta</em> (if the exam cell is empty, the previous exam continues); a single column or row of answers when only one template is loaded (for example with the header <code>Respuesta</code> or <code>Correcta</code>); and an Excel workbook with one sheet per exam named after the code. In CSV the separator may be <code>;</code>, comma, tab or <code>|</code>.</p>
+  <figure><img class="dialog w112" src="doc_assets/en/08_respuestas_cargadas.png" alt="Confirmation of correct answers loaded from a CSV"><figcaption><b>Figure 12.</b> Real confirmation after loading <code>Respuestas_correctas.csv</code>: the fields for A1 and A2 are filled and still need checking before clicking “Grade exams” or “Recalculate grades”.</figcaption></figure>
+  <p>The <span class="quote-ui">“Read correct answers from a sheet…”</span> button obtains the correct answers by scanning a filled answer sheet. It accepts a single-page <code>.pdf</code> file or a <code>.png</code>, <code>.jpg</code>, <code>.jpeg</code>, <code>.tif</code>, <code>.tiff</code> or <code>.bmp</code> image. The sheet must have been generated with a template loaded in the application, carry the DNI <code>00000000</code> without a letter and have a single option marked per question. If a question is blank, marked X, has several options or a doubtful mark, an issue is shown with the affected questions and no answer is loaded until it is corrected.</p>
+  <div class="callout info"><span class="ci">i</span><p><strong>If the file or sheet is not valid, nothing is touched.</strong> Check that the codes match loaded templates, that the number of answers equals the number of items, that letters belong to the options of that template and that hyphens only appear where you want to void a question. The “Could not load the correct answers” dialog shows the file and the reason.</p></div>
+
+  <h2 id="s45">4.5 Folders and running the grading</h2>
+  <figure><img class="shot w168" src="doc_assets/en/05_corregir_configurada.png" alt="Grade exams tab ready for the demo batch"><figcaption><b>Figure 13.</b> “2. Grade exams” tab ready for the demo batch: templates A1 and A2 added, correct answers loaded and scans and results folders chosen.</figcaption></figure>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div class="body"><strong>Choose the scans folder.</strong> Click “Choose folder…” in the first row or type the path. It must exist and directly contain the images or PDFs of the batch.</div></div>
+    <div class="step"><div class="n">2</div><div class="body"><strong>Choose the results folder.</strong> <code>Documents\CorrecTest_resultados</code> is proposed by default. Use a new or empty folder outside the scans folder. If you tick “Open the results folder when finished”, File Explorer opens at the end.</div></div>
+    <div class="step"><div class="n">3</div><div class="body"><strong>Click “Grade exams”.</strong> The buttons are disabled and the progress bar shows that the process is running. The program reads the sheets, applies any saved manual corrections and generates the Excel files.</div></div>
+    <div class="step"><div class="n">4</div><div class="body"><strong>Read the result.</strong> “Recalculate grades” and “Open results folder” are enabled; “Review issues…” is only enabled if there are doubtful answers, duplicate or missing DNIs, invalid manual values or blocking issues. In the lower tabs you will find the log and, if applicable, the grades table. Chapter 5 explains each output.</div></div>
+  </div>
+</section>
+
+<section class="chapter" id="ch5">
+  <div class="chapter-head"><div class="num">CHAPTER 05</div><h1>5. Interpret the results</h1><p class="lead">After grading, CorrecTest leaves a master Excel workbook, one report per sheet and, if there are doubts, the review page in the results folder. Learn to read the signals before treating a grade as final.</p></div>
+
+  <h2 id="s51">5.1 Log and grades by student</h2>
+  <p>At the bottom of the grading tab there are two tabs: <strong>“Log”</strong> and <strong>“Grades by student”</strong>. The log shows the reading counts:</p>
+  <figure><img class="shot w168" src="doc_assets/en/09_registro_incidencias.png" alt="Log of the first pass of the example with pending issues"><figcaption><b>Figure 14.</b> First-pass log of the example. The vertical bar shows there is more text below: scroll down to see the notes and the output path.</figcaption></figure>
+  <table>
+    <thead><tr><th style="width:43%">Log line</th><th>What it means</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Sheets read</strong></td><td>Pages or images processed correctly. In the example, 8.</td></tr>
+      <tr><td><strong>Graded with correct answers</strong></td><td>Sheets with a calculated numerical grade. In the example, 7 on the first pass.</td></tr>
+      <tr><td><strong>No correct answers (pending)</strong></td><td>Sheets read correctly but without correct answers for that exam. They wait for you to enter or load them and click “Recalculate grades”.</td></tr>
+      <tr><td><strong>Answers to review</strong></td><td>Questions with a doubtful mark on one or more sheets. In the example, question 4 of <code>03_A1.jpg</code>.</td></tr>
+      <tr><td><strong>DNI to complete</strong></td><td>Sheets whose DNI could not be read with certainty.</td></tr>
+      <tr><td><strong>Duplicate DNI</strong></td><td>DNIs appearing twice or more within the same block. In the example, <code>12345678Z</code> on sheets <code>05_A2.jpg</code> and <code>08_A2.jpg</code>. It must be “none” or be reviewed.</td></tr>
+      <tr><td><strong>Invalid manual values</strong></td><td>Saved corrections whose value is no longer valid for the exam or field. They remain pending and block grading until resolved on the review page.</td></tr>
+      <tr><td><strong>Sheets changed after preparation</strong></td><td>The scan content changed compared with the fingerprint saved in a previous grading. The previous manual correction is not applied and is flagged as an issue.</td></tr>
+      <tr><td><strong>Sheets with errors</strong></td><td>Files that could not be aligned or read. The log details file and reason; they are not editable on the review page.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout warn"><span class="ci">!</span><p><strong>Look at the counters, not only at the blue message.</strong> The bottom status may say grading has finished because the Excel files have been generated, but if “Answers to review”, “DNI to complete” or “Duplicate DNI” are greater than zero you are not done yet: click “Review issues…” and grade again after saving. On the first pass of the example, <code>34567890V</code> appears as “Pending” in its A1 column, <code>12345678Z</code> has A2 as “REPEATED” and <code>56789012B</code> does not appear yet because its DNI is not known.</p></div>
+  <figure><img class="shot w168" src="doc_assets/en/10_notas_pendientes.png" alt="Grades by student table after the first pass with pending and repeated states"><figcaption><b>Figure 15.</b> Real “Grades by student” detail after the first pass: 34567890V has the A1 grade pending, 12345678Z has A2 as REPEATED and its provisional final grade is only A1 (8.06).</figcaption></figure>
+
+  <h2 id="s52">5.2 Files and Excel workbooks</h2>
+  <p>Only the deliverables remain visible in the results folder. Technical files are kept in an internal subfolder. This is the real structure of the example after resolving the issues:</p>
+  <pre class="tree"><b>Resultados\</b>
+├─ Resultados_CorrecTest.xlsx    master Excel workbook
+├─ <b>examenes\</b>
+│  ├─ <b>bloque_1\</b>
+│  │  ├─ 12345678Z.xlsx
+│  │  ├─ 23456789D.xlsx
+│  │  ├─ 34567890V.xlsx
+│  │  └─ 45678901G.xlsx
+│  └─ <b>bloque_2\</b>
+│     ├─ 12345678Z.xlsx
+│     ├─ 23456789D.xlsx
+│     ├─ 56789012B.xlsx
+│     └─ X1234567L.xlsx
+├─ revision.html                doubts page (always regenerated)
+└─ <b>.correctest\</b>           internal working files</pre>
+  <table>
+    <thead><tr><th style="width:30%">File or folder</th><th>Content and use</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Resultados_CorrecTest.xlsx</strong></td><td>Master workbook with five sheets: <strong>Summary</strong> (one row per sheet with correct, wrong, blank, grade, status and individual report per sheet), <strong>Students</strong> (grades per exam and final grade per DNI), <strong>Answers</strong> (letters read; orange “?” if pending and “—” if blank), <strong>Item analysis</strong> (difficulty, discrimination, count per option and blanks, warnings and KR-20 reliability per exam) and <strong>Issues</strong> (doubts, duplicate DNIs, invalid manual corrections, changed documents, sheets without correct answers and errors).</td></tr>
+      <tr><td><strong>examenes\bloque_&lt;n&gt;\&lt;DNI&gt;.xlsx</strong></td><td>One individual report per graded sheet. It contains the <strong>Summary</strong>, <strong>Answers</strong> and <strong>Corrected image</strong> sheets (the original sheet with annotated boxes, embedded in the workbook itself). Models of the same block share a folder: A1 and B1 go together in <code>bloque_1</code>. If the template is “No block”, <code>sin_bloque</code> is used.</td></tr>
+      <tr><td><strong>revision.html</strong></td><td>Page showing the issues with the crop of the box or DNI. Open it from the “Review issues…” button so it can save directly. If there are no issues, you do not need to use it.</td></tr>
+      <tr><td><strong>.correctest\</strong></td><td>Internal folder with <code>datos.json</code> (full data for recalculating), <code>correccion.toml</code> (templates, correct answers, scoring and weighting), <code>resumen.json</code> (counters for scripts), <code>control\</code> (annotated copies of each sheet) and <code>correcciones.csv</code> (manual corrections, if any). Do not delete it while you need to recalculate or keep the batch.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout info"><span class="ci">i</span><p><strong>The same DNI in different blocks is normal:</strong> its report is in each block's folder. If a DNI is missing, the report is provisionally called <code>sin_dni_&lt;file&gt;.xlsx</code>. If the same DNI appears twice in the same block, reports are disambiguated with the exam code (<code>DNI_A1</code>, <code>DNI_A2</code>); if the same exam is also repeated, the Students sheet marks “REPEATED” in that cell. A duplicate DNI can be corrected on the review page if one of the sheets was marked wrongly.</p></div>
+  <div class="callout info"><span class="ci">i</span><p><strong>How to read the item analysis.</strong> Only exams with correct answers and without pending answers take part. Difficulty is the percentage of correct answers and discrimination is the correlation between answering the question correctly and answering the rest correctly. You will get a warning if discrimination is below 0.20 or if an incorrect option was chosen by nobody. KR-20 reliability per exam is shown with two decimals, or “Not calculable” if there are fewer than 2 items, fewer than 2 sheets or zero total variance.</p></div>
+
+  <h2 id="s53">5.3 Full grades example</h2>
+  <p>These are the fictitious data of the demo batch after resolving the issues. Scoring is the default: correct +1, wrong −1/3, blank 0, max grade 10 and simple average.</p>
+  <table>
+    <thead><tr><th>Fictitious DNI</th><th>Exam</th><th>Correct</th><th>Wrong</th><th>Blank</th><th>Grade</th><th>Final grade</th></tr></thead>
+    <tbody>
+      <tr><td rowspan="2"><strong>12345678Z</strong></td><td>A1</td><td>10</td><td>1</td><td>1</td><td>8.06</td><td rowspan="2"><strong>7.64</strong></td></tr>
+      <tr><td>A2</td><td>9</td><td>1</td><td>2</td><td>7.22</td></tr>
+      <tr><td rowspan="2"><strong>23456789D</strong></td><td>A1</td><td>7</td><td>3</td><td>2</td><td>5.00</td><td rowspan="2"><strong>6.67</strong></td></tr>
+      <tr><td>A2</td><td>10</td><td>0</td><td>2</td><td>8.33</td></tr>
+      <tr><td><strong>34567890V</strong></td><td>A1</td><td>11</td><td>1</td><td>0</td><td>8.89</td><td><strong>8.89</strong></td></tr>
+      <tr><td><strong>45678901G</strong></td><td>A1</td><td>6</td><td>4</td><td>2</td><td>3.89</td><td><strong>3.89</strong></td></tr>
+      <tr><td><strong>56789012B</strong></td><td>A2</td><td>8</td><td>2</td><td>2</td><td>6.11</td><td><strong>6.11</strong></td></tr>
+      <tr><td><strong>X1234567L</strong></td><td>A2</td><td>7</td><td>2</td><td>3</td><td>5.28</td><td><strong>5.28</strong></td></tr>
+    </tbody>
+  </table>
+  <p>For <strong>12345678Z</strong>, the A1 grade is 10×1 + 1×(−1/3) + 1×0 = 9.666… → <strong>8.06</strong>; the A2 grade is 9×1 + 1×(−1/3) + 2×0 = 8.666… → <strong>7.22</strong>; and the final grade, (8.06 + 7.22) ÷ 2 = <strong>7.64</strong>. For <strong>23456789D</strong>, A1 gives (7 − 3/3) × 10/12 = <strong>5.00</strong>, A2 gives 10 × 10/12 = <strong>8.33</strong> and their average, 6.665, is rounded to <strong>6.67</strong>.</p>
+  <p>On the first pass, <code>34567890V</code> was pending due to a double mark on question 4; on review option A was chosen and turned out correct (11 correct, <strong>8.89</strong>). <code>12345678Z</code> had A2 as REPEATED because sheets <code>05_A2.jpg</code> and <code>08_A2.jpg</code> carried the same DNI; after writing the correct DNI <code>56789012B</code> on the second sheet, it obtains <strong>6.11</strong> and <code>12345678Z</code> recovers its A2 grade (<strong>7.22</strong>) and final grade (<strong>7.64</strong>). Both cases are resolved in chapter 6.</p>
+</section>
+
+<section class="chapter" id="ch6">
+  <div class="chapter-head"><div class="num">CHAPTER 06</div><h1>6. Resolve issues in manual review</h1><p class="lead">CorrecTest does not guess. When a mark is doubtful or a DNI is unreliable, the sheet remains pending and the program shows you the exact crop so you can decide. This is the heart of responsible grading.</p></div>
+
+  <div class="grid2">
+    <div class="card soft"><h3>Issues resolved on the review page</h3>
+      <ul><li><strong>Answers to review:</strong> several options marked in the same row, incompatible marks, or a weak or partial mark.</li><li><strong>DNI to complete:</strong> missing letter, incomplete number, letter that does not match, weak marks or unreadable boxes.</li><li><strong>Duplicate DNI:</strong> the same DNI on two or more sheets in the same block, when one was marked wrongly.</li><li><strong>Invalid manual values</strong> and <strong>sheets changed after preparation</strong>: saved corrections that can no longer be applied.</li></ul>
+    </div>
+    <div class="card"><h3>Issues that require fixing the scan</h3>
+      <ul><li><strong>Sheets with errors:</strong> corner marks not visible, poor alignment, exam not configured, unsupported format or damaged file.</li><li>A duplicate DNI when one sheet is a duplicate copy or the original paper was marked wrongly: remove the copy or scan again.</li></ul>
+    </div>
+  </div>
+
+  <h2 id="s61">6.1 The review flow step by step</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div class="body"><strong>Detect that there are issues.</strong> The log shows counters above zero and the grades table may show “Pending” or “REPEATED” cells. The “Review issues…” button is enabled and the blue message invites you to resolve them.</div></div>
+    <div class="step"><div class="n">2</div><div class="body"><strong>Click “Review issues…”.</strong> The “Manual review” page opens in your browser, served by the application from <code>http://127.0.0.1:&lt;port&gt;/…/revision.html</code>. It is a local server: only accessible from that computer and no longer available when CorrecTest is closed.</div></div>
+    <div class="step"><div class="n">3</div><div class="body"><strong>Inspect each card.</strong> Each one shows the file, the affected field and the reason. Below it is the enlarged crop of what the program read. For a duplicate DNI there is one card per sheet involved: normally you only need to write the correct DNI on the wrongly marked sheet and leave the other untouched.</div></div>
+    <div class="step"><div class="n">4</div><div class="body"><strong>Complete what you can.</strong> For a question, choose in the list the valid letter matching the mark you want to accept, or “blank” if there is really no answer. For a DNI, type the full DNI/NIE with its letter or an agreed unique code. You may leave other cards empty; they will stay pending. Under “Saved manual corrections” you can tick “Remove” to cancel a previous correction.</div></div>
+    <div class="step"><div class="n">5</div><div class="body"><strong>Click “Save to results folder”.</strong> Wait for the confirmation message with the number of saved corrections. Do not close CorrecTest while saving. The program writes <code>.correctest\correcciones.csv</code> and notifies you in the status bar.</div></div>
+    <div class="step"><div class="n">6</div><div class="body"><strong>Return to CorrecTest and click “Grade exams”.</strong> Saving does not update the Excel files by itself: you must repeat grading to apply the saved answers and DNIs. Each correction is associated with the document, page, exam and sheet fingerprint; if the content changes, it is flagged as an issue instead of applied. A later correction for the same field replaces the previous one.</div></div>
+  </div>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Keep the original at hand during review.</strong> The page crop is the sheet already straightened by the program and helps locate the doubt; if the mark is ambiguous, compare it with the paper or original scan before deciding. You can save partial progress and come back later: corrections already saved are kept.</p></div>
+  <figure><img class="shot w162" src="doc_assets/en/11_revision_antes.png" alt="Manual review page with a doubtful answer and a duplicate DNI"><figcaption><b>Figure 16.</b> Real review page before completing it. Above, a double mark on question 4 of <code>03_A1.jpg</code>: boxes A and C are filled in the first row. Below, the two DNI cards for block 2 due to the duplicate DNI on <code>05_A2.jpg</code> and <code>08_A2.jpg</code>.</figcaption></figure>
+  <figure><img class="shot w162" src="doc_assets/en/12_revision_guardada.png" alt="Manual review page completed and save confirmation"><figcaption><b>Figure 17.</b> The same page after choosing A for question 4, writing the fictitious DNI <code>56789012B</code> on sheet <code>08_A2.jpg</code> and clicking the button. The blue message confirms that 2 corrections have been saved to the internal results files.</figcaption></figure>
+  <figure class="detail"><img class="w156" src="doc_assets/en/13_estado_guardado.png" alt="Status notice after saving correcciones.csv"><figcaption><b>Figure 18.</b> Notice shown by CorrecTest when it detects the saved file: the corrections are ready, but you must click “Grade exams” to apply them.</figcaption></figure>
+  <p>After clicking “Grade exams” a second time, the demo batch has no issues left. The grades table shows all six students with numerical grades and the review page is no longer needed:</p>
+  <figure><img class="shot w168" src="doc_assets/en/14_notas_finales.png" alt="Final grades by student table without issues"><figcaption><b>Figure 19.</b> Final result of the example after applying the corrections: 34567890V obtains 8.89 in A1, 56789012B appears with 6.11 in A2 and the final grade of 12345678Z is the average of A1 (8.06) and A2 (7.22) = 7.64.</figcaption></figure>
+
+  <h2 id="s62">6.2 Doubtful answers and DNI</h2>
+  <table>
+    <thead><tr><th style="width:24%">Reason shown</th><th style="width:34%">What the program saw</th><th>What to do</th></tr></thead>
+    <tbody>
+      <tr><td><strong>several options in the same row</strong></td><td>Two or more boxes in the governing row exceed the fill threshold.</td><td>Look at the crop and, if needed, the original paper. Choose the option you really meant to mark. If the double mark is a mistake with no clear answer, do not turn it into a correct answer: handle the case according to the agreed criteria.</td></tr>
+      <tr><td><strong>incompatible marks</strong></td><td>An X and an option are marked in the same governing row.</td><td>Check the original and choose the valid option or “blank” if the question was voided.</td></tr>
+      <tr><td><strong>weak or partial mark</strong></td><td>Some box lies between the empty and filled thresholds.</td><td>Check the original: if the mark is intentional and legible, select that letter; if there is no valid answer, choose “blank”. When in doubt, scan the sheet again with better quality.</td></tr>
+      <tr><td><strong>the check letter is missing</strong></td><td>No marked box is detected in the DNI/NIE letter column.</td><td>Type the full DNI or NIE, including the letter. If you cannot identify it with certainty, do not invent it: use an agreed unique code or scan again.</td></tr>
+      <tr><td><strong>incomplete number</strong></td><td>A digit is missing or two marks appear in the same column.</td><td>Find the DNI on the original and type it in full.</td></tr>
+      <tr><td><strong>the letter does not match the number</strong></td><td>The DNI/NIE was read, but its check letter is not the right one.</td><td>Check the original: a box may have been marked wrongly. Type the correct DNI with its letter.</td></tr>
+      <tr><td><strong>weak or multiple marks in one column</strong> / <strong>the boxes cannot be distinguished</strong></td><td>The identification area is ambiguous or does not align with enough quality.</td><td>If the DNI is legible on the original, type it on the review page. If nothing can be distinguished, scan the sheet again with better focus.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout warn"><span class="ci">!</span><p><strong>Golden rule: do not guess.</strong> Manual review exists so that a human decision is recorded. If you cannot determine an answer or a DNI even with the original, do not choose at random: scan again or request identification through the established channel.</p></div>
+
+  <h2 id="s63">6.3 Duplicate DNIs and sheets with errors</h2>
+  <h3>The same DNI appears twice in the same block</h3>
+  <p>The log shows “Duplicate DNI” with the affected identifier. In <code>examenes\bloque_n\</code>, individual reports are disambiguated with the exam code: for example <code>12345678Z_A1.xlsx</code> and <code>12345678Z_A2.xlsx</code>. If the repetition is for the same exam, the Students sheet marks REPEATED in that cell; if they are different models of the same block, both grades appear, but the warning tells you to check that it is not a duplicate sheet or a wrongly marked DNI. The same DNI in different blocks is not an error and is saved in separate folders.</p>
+  <ul>
+    <li><strong>Is a sheet's DNI marked wrongly?</strong> Open “Review issues…”, write the correct DNI on that sheet's card (for example <code>56789012B</code> on <code>08_A2.jpg</code>), save and click “Grade exams” again. In the example, the other sheet (<code>05_A2.jpg</code>) is left untouched.</li>
+    <li><strong>Is one of the sheets a duplicate copy?</strong> Remove it from the batch or move it to another folder and click “Grade exams” again.</li>
+    <li><strong>Is the original paper marked wrongly?</strong> Fix it by filling in or scanning the sheet again; it should not be resolved by guessing.</li>
+    <li><strong>Does the same student have exams in different blocks?</strong> Do nothing: it is not an issue and their grades will be combined in the final grade.</li>
+  </ul>
+  <h3>A sheet appears under “Sheets with errors”</h3>
+  <p>These errors appear in the log and in the Issues sheet of the master workbook, but they are not edited on the review page. Locate the file and act according to the message:</p>
+  <table>
+    <thead><tr><th style="width:39%">Message or situation</th><th>How to resolve it</th></tr></thead>
+    <tbody>
+      <tr><td><em>“no se ven las marcas de las esquinas: no sé qué modelo es”</em></td><td>One or more corner marks are missing or not visible due to cropping, shadow or poor quality. Scan the whole sheet again, flat.</td></tr>
+      <tr><td><em>“alineación deficiente (…); vuelve a escanear la hoja”</em>, <em>“no se parece a la plantilla”</em> or <em>“no se puede enderezar”</em></td><td>The photo is tilted, blurry, extremely rotated or does not match a valid template. Take the picture again with good light and focus; check that you are using the sheet generated for that exam.</td></tr>
+      <tr><td><em>“es el examen B1, que no está en la configuración”</em></td><td>The scan is from a model or block whose PDF template you have not added. Add the missing template and grade again.</td></tr>
+      <tr><td><em>“formato no admitido o archivo dañado (usa JPG, PNG o PDF)”</em></td><td>Convert HEIC or other formats to JPG/PNG, or regenerate the damaged PDF. It may also be due to an unrelated file in the folder.</td></tr>
+      <tr><td><em>“No hay imágenes ni PDF en …”</em></td><td>The scans folder is empty or contains only subfolders or unsupported files. Copy the images and PDFs directly into the chosen folder.</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="s64">6.4 If the corrections cannot be saved</h2>
+  <h3>Recommended use: open the review from CorrecTest</h3>
+  <p>When you click “Review issues…”, CorrecTest starts a local server and opens the page with the <span class="quote-ui">“Save to results folder”</span> button. It must remain open while you complete and save the review. If a message such as “Could not save: … Check that CorrecTest is still open.” appears, return to the application, click again to open an updated page and repeat saving. If the server does not start, the “Cannot open the review” dialog shows “Could not start the local server: …”: close and reopen CorrecTest, or use the alternative saving method. If the browser cannot be opened, “Cannot open the browser” appears with the full address to copy.</p>
+  <h3>Plan B: manual saving of the file</h3>
+  <p>If you opened <code>revision.html</code> with a double click (<code>file://</code> address) or the browser cannot write to disk, nothing is written directly to the folder. In that case the page offers the <span class="quote-ui">“Download correcciones.csv”</span> button and warns: “Downloaded. Move it to the .correctest subfolder inside the results folder.”. To apply it:</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div class="body"><strong>Complete the cards and click the download button.</strong> The browser will save a file called <code>correcciones.csv</code> (or <code>correcciones (1).csv</code> if one already existed in Downloads).</div></div>
+    <div class="step"><div class="n">2</div><div class="body"><strong>Locate the results folder of the batch</strong> and enter its internal <code>.correctest</code> subfolder. If you cannot see it in File Explorer, enable “Hidden items” or type the full path in the address bar.</div></div>
+    <div class="step"><div class="n">3</div><div class="body"><strong>Move or copy the downloaded file</strong> to <code>resultados\.correctest\</code> with the exact name <code>correcciones.csv</code>, replacing the previous one if it exists. Do not leave it in Downloads or in the root of <code>resultados\</code>.</div></div>
+    <div class="step"><div class="n">4</div><div class="body"><strong>Click “Grade exams” again.</strong> The program will read the corrections and regenerate the Excel files. You can check that they were applied because the corresponding pending items disappear from the log.</div></div>
+  </div>
+</section>
+
+<section class="chapter" id="ch7">
+  <div class="chapter-head"><div class="num">CHAPTER 07</div><h1>7. Recalculate and adjust grades without scanning again</h1><p class="lead">Once the answers have been read, CorrecTest keeps the necessary data in the results folder. You can add the correct answers later, fix a value or change the weighting and update all Excel files in seconds.</p></div>
+
+  <h2 id="s71">7.1 Grade without correct answers and add them later</h2>
+  <p>Correct answers are optional. Leave empty the fields you do not have yet (or tick “No correct answers” on the exams you want to discard explicitly) and click <span class="quote-ui">“Grade exams”</span>. The program will read the answers and DNIs and leave those sheets with status <strong>“No correct answers”</strong>; the log shows it on the line “No correct answers (pending)”. The Excel files are already created with the answers read, but there will be no numerical grades for those exams yet.</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div class="body">Write the correct answers in the corresponding exam field once you have them, or load them from an Excel/CSV file or from a filled sheet.</div></div>
+    <div class="step"><div class="n">2</div><div class="body">Click <span class="quote-ui">“Recalculate grades”</span>. There is no need to read the images again. Correct, wrong, blank and grades are recalculated, and the master workbook and individual reports are updated.</div></div>
+    <div class="step"><div class="n">3</div><div class="body">When finished, the “Final grades” notice and the “Grades by student” table appear. Check that no “No correct answers” remains in the log and that the grades match expectations.</div></div>
+  </div>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Useful when the correct answers arrive later.</strong> You can scan on exam day and calculate the grades when you have the answers. Doubtful answers remain pending until reviewed even if the correct answers already exist. If you grade again into the same results folder, saved answers are kept; use the “No correct answers” checkbox to discard any of them.</p></div>
+
+  <h2 id="s72">7.2 Change correct answers, scoring or weighting</h2>
+  <p>The <span class="quote-ui">“Recalculate grades”</span> button is enabled when there are results in the output folder. If you change an exam's correct answers, the scoring or the way the final grade is combined, edit the controls and click that button: the Excel files are regenerated with the new criteria without scanning again. If you reopen CorrecTest later and type or select an existing results folder, the program recognises the previous data and loads the saved grades and configuration, notifying “Previous results loaded from … You can change the correct answers or the scoring and click “Recalculate grades” without reading the scans again.”.</p>
+  <ul>
+    <li>If the new correct answers do not have the right length or letters, you will see the “Check the correct answers or the scoring” dialog and nothing will be recalculated.</li>
+    <li>Custom weights must be non-negative numbers and add up to more than zero; weight 0 excludes an exam from the final grade calculation.</li>
+    <li>Saved correct answers are kept when grading again into the same results folder. For different batches, always use a different output folder.</li>
+    <li>Answers read, confirmed DNIs and manual corrections are not lost when recalculating: only grades and Excel files are updated.</li>
+  </ul>
+
+  <h2 id="s73">7.3 Weighting and recovery examples</h2>
+  <p>Take the fictitious student <strong>12345678Z</strong> from the example, with A1 = <strong>8.06</strong> and A2 = <strong>7.22</strong>. Both exams have 12 items in the demo:</p>
+  <table>
+    <thead><tr><th style="width:35%">“Final grade” setting</th><th>Calculation</th><th>Final grade</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Simple average (default)</strong></td><td>(8.06 + 7.22) ÷ 2</td><td><strong>7.64</strong></td></tr>
+      <tr><td><strong>By total number of questions</strong></td><td>Both weigh 12: (8.06×12 + 7.22×12) ÷ 24</td><td><strong>7.64</strong></td></tr>
+      <tr><td><strong>Custom weights</strong> A1: 2, A2: 1</td><td>(8.06×2 + 7.22×1) ÷ (2+1)</td><td><strong>7.78</strong></td></tr>
+      <tr><td><strong>Custom weights</strong> A1: 0, A2: 1</td><td>A1 is excluded; only A2 counts</td><td><strong>7.22</strong></td></tr>
+    </tbody>
+  </table>
+  <p>If the A2 template had 24 items instead of 12, the “By total number of questions” mode would apply weights 12 and 24 and give more importance to A2: (8.06×12 + 7.22×24) ÷ 36 = 7.50. Figure 10 shows weights A1: 2 and A2: 1 entered on screen; after clicking “Recalculate grades” with that configuration, the final grade of 12345678Z goes from 7.64 to 7.78.</p>
+  <div class="callout info"><span class="ci">i</span><p><strong>Statuses that are not weighted.</strong> “Pending”, “No correct answers” and “REPEATED” are not numerical grades and do not take part in the average. If 34567890V is still pending before review, its final grade is empty. If a student has A1 available and A2 pending, the provisional final grade is only A1 until A2 is resolved; that is what happens to 12345678Z with A2 marked as REPEATED on the first pass (provisional final grade 8.06).</p></div>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Did you get the correct answers wrong?</strong> Fix them in the corresponding field and click “Recalculate grades”. Answers read, manual corrections and DNIs are kept; grades and Excel files are updated. You do not need to scan the batch again.</p></div>
+</section>
+
+<section class="chapter" id="ch8">
+  <div class="chapter-head"><div class="num">CHAPTER 08</div><h1>8. Troubleshooting and final checks</h1><p class="lead">Most issues are explained by an incorrect path, correct answers that do not fit or a scan that needs to be repeated. This table relates the most frequent messages and situations to their solution.</p></div>
+
+  <h2 id="s81">8.1 Frequent messages and what to do</h2>
+  <div class="figrow">
+    <figure><img class="dialog w72" src="doc_assets/en/18_falta_plantilla.png" alt="Template missing warning"><figcaption><b>Figure 20.</b> Warning shown if “Grade exams” is clicked without templates added.</figcaption></figure>
+    <figure><img class="dialog w76" src="doc_assets/en/19_error_respuestas.png" alt="Real error when typing incomplete correct answers"><figcaption><b>Figure 21.</b> Real error when typing “ABC” while template A1 has 12 items.</figcaption></figure>
+  </div>
+  <table>
+    <thead><tr><th style="width:27%">Message or situation</th><th style="width:29%">Why it happens</th><th>How to resolve it</th></tr></thead>
+    <tbody>
+      <tr><td><strong>“Template missing”</strong></td><td>“Grade exams” is clicked with no PDF template in the list.</td><td>Click “Add PDF template(s)…” and choose the templates generated for the models in the batch.</td></tr>
+      <tr><td><strong>“Scans missing”</strong></td><td>The scans folder path is empty.</td><td>Type the path or click “Choose folder…” and select the folder containing the photos or PDFs.</td></tr>
+      <tr><td><strong>“Folder not found”</strong></td><td>The scans path does not exist or the drive is not available.</td><td>Check the path, the removable drive or the network connection and try again.</td></tr>
+      <tr><td><strong>“Missing output folder”</strong> / <strong>“Invalid output folder”</strong></td><td>No destination was given or the results folder is inside the scans folder.</td><td>Choose a separate results folder, for example <code>Lote_Enero\Resultados</code>.</td></tr>
+      <tr><td><strong>“Invalid template”</strong></td><td>The PDF is not a template generated by CorrecTest, is damaged, its content was modified or the sheet is not prepared.</td><td>Use the original PDF generated with tab 1. If it was lost, generate it again with the same data.</td></tr>
+      <tr><td><strong>“Duplicate template”</strong> / <strong>“Invalid combination”</strong></td><td>Two PDFs have the same code or an unprepared sheet was mixed with other templates.</td><td>Keep a single template per code and add only generated, prepared templates.</td></tr>
+      <tr><td><strong>“Check the correct answers or the scoring”</strong></td><td>Correct answers with wrong length or unsupported letter; all questions voided; non-numeric scoring; correct or max grade not greater than zero; negative, non-numeric weights or weights adding up to zero.</td><td>Read the dialog detail: it shows the exam and the reason. Fix the value and click the button again. In the example, A1 accepts 12 characters among A, B, C, D and “-” (Figure 21).</td></tr>
+      <tr><td><strong>“Could not load the correct answers”</strong></td><td>The file or sheet has no recognisable format, uses a code not loaded, the number of answers does not match or includes options that do not exist in the template.</td><td>Check the format with “What format should the file or sheet have?”. Add the necessary templates. An error does not modify the fields.</td></tr>
+      <tr><td><strong>“No images or PDFs in …”</strong></td><td>The folder is empty or contains only subfolders or ignored files such as <code>desktop.ini</code> and <code>Thumbs.db</code>.</td><td>Place the images or PDFs directly in the folder, not in subfolders. HEIC or other unsupported files will appear as “Sheets with errors”: convert them to JPG/PNG or PDF.</td></tr>
+      <tr><td><strong>“Sheets with errors: n”</strong></td><td>Sheets that cannot be aligned, from a model without a loaded template, unreadable or with an unsupported format.</td><td>Check the detail in the Log and in the Issues sheet. Scan again, convert or add the missing template; then repeat grading (section 6.3).</td></tr>
+      <tr><td><strong>“Answers to review”</strong>, <strong>“DNI to complete”</strong> or <strong>“Duplicate DNI”</strong> greater than zero</td><td>It is not a failure: they are marks or identifications requiring a human decision.</td><td>Click “Review issues…”, complete and save; return to “Grade exams”. If doubts remain, repeat the process (chapter 6).</td></tr>
+      <tr><td><strong>“Invalid manual values: n”</strong></td><td>A saved correction has a value that is no longer valid for that exam or field.</td><td>Open “Review issues…”: the card shows “Invalid saved value: …”. Fix the value or remove the correction under “Saved manual corrections” and grade again.</td></tr>
+      <tr><td><strong>“Sheets changed after preparation: n”</strong></td><td>The scan changed compared with the fingerprint of a previous correction.</td><td>The saved correction is not applied to the new sheet. Open the review to resolve the issue, restore the original file or grade again from scratch if the change is intentional.</td></tr>
+      <tr><td><strong>Sheets with status “No correct answers”</strong></td><td>The correct answers for that exam are missing or its “No correct answers” checkbox was ticked; the answers have already been read.</td><td>Write or load the correct answers and click “Recalculate grades”. Do not scan again.</td></tr>
+      <tr><td><strong>A grade does not match expectations</strong></td><td>Wrong correct answers, a question voided with “-”, a positive “Wrong” value or different weighting.</td><td>Check the correct answers, the sign of “Wrong”, the template options and the final grade mode; fix and click “Recalculate grades”. Calculations and rounding are explained in 4.2 and 4.3.</td></tr>
+      <tr><td><strong>“Could not save: … Check that CorrecTest is still open.”</strong></td><td>The application was closed or the local review server was lost.</td><td>Reopen the page from “Review issues…” and save. Alternatively, use the download and move <code>correcciones.csv</code> to <code>.correctest\</code> (section 6.4).</td></tr>
+      <tr><td><strong>“Cannot open the review”</strong></td><td>The local server could not start.</td><td>Check that CorrecTest is still open, close other processes of the program and try again. If it persists, restart the computer or use the manual flow in 6.4.</td></tr>
+      <tr><td><strong>“Cannot open the browser”</strong></td><td>The default browser did not respond or is not configured.</td><td>Use the full address shown in the notice in any browser or use the manual flow in 6.4.</td></tr>
+      <tr><td><strong>The Windows file or folder dialog fails</strong></td><td>A problem on the computer with the native Windows picker.</td><td>On tab 1, tick “Use the application's own file picker…” and click the button again. You can also type or paste the path directly into the fields.</td></tr>
+      <tr><td><strong>Permission error updating an Excel file</strong></td><td>The file is open in Excel or locked by another program.</td><td>Close the workbook in Excel and click “Recalculate grades” or “Grade exams” again.</td></tr>
+      <tr><td><strong>Review does not change the Excel files</strong></td><td><code>correcciones.csv</code> was saved but grading was not repeated.</td><td>Click “Grade exams” in CorrecTest. Check that the results folder is the same and that the file is in <code>.correctest\correcciones.csv</code>.</td></tr>
+      <tr><td><strong>“Review issues…” is not enabled</strong></td><td>There are no pending answers, DNIs or blocking issues, or there is no reading yet in the results folder.</td><td>If there are no issues, there is nothing to review. If you expected some, first run “Grade exams” and check the log counters.</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="s82">8.2 Final checklist</h2>
+  <div class="grid2" style="margin-bottom:0">
+    <div class="card soft"><h3>Before grading</h3>
+      <ul class="checklist">
+        <li>I have generated one template per model and block and printed it at 100%, without cropping.</li>
+        <li>The scans are flat, sharp, in JPG/PNG/PDF and with the four corner marks visible.</li>
+        <li>I have added all the necessary templates; each one shows the correct code and number of items.</li>
+        <li>I have checked the correct answers with the teaching team: length, letters, options and voided questions.</li>
+        <li>The correct, wrong, blank and max grade values are the exam criteria; the weighting is the agreed one.</li>
+        <li>The results folder is outside the scans folder and does not mix different batches.</li>
+      </ul>
+    </div>
+    <div class="card soft"><h3>After grading</h3>
+      <ul class="checklist">
+        <li>I have read the Log: there are no “No correct answers”, answers to review, DNI to complete, duplicate DNIs, invalid manual values, changed sheets or sheets with errors left.</li>
+        <li>If there were issues, I resolved them by checking the original, saved the corrections from the review page and clicked “Grade exams” again.</li>
+        <li>I have opened the master workbook and checked the Summary, Students, Answers, Item analysis and Issues sheets.</li>
+        <li>The individual reports are as expected in <code>examenes\bloque_n\</code> and contain the corrected image.</li>
+        <li>The final grade matches the chosen criterion and rounding to two decimals.</li>
+        <li>I keep the results in an authorised place and do not share scans, DNIs or grades outside the computer.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout tip" style="margin:0"><span class="ci">✓</span><p><strong>Recommendation for real exams.</strong> Run a pilot with a small batch and review the annotated copies before using it on an official exam; check the corner marks, reading and grades against manual calculation.</p></div>
+</section>
+
+<section class="chapter" id="ch9">
+  <div class="chapter-head"><div class="num">CHAPTER 09</div><h1>9. Citing, licences and dissemination</h1><p class="lead">CorrecTest is free software and open documentation. This chapter gathers authorship, institutional affiliation, references for citing the program and the manual, licences and dissemination QR codes.</p></div>
+
+  <h2 id="s91">9.1 Authorship and affiliation</h2>
+  <div class="grid2">
+    <div class="card soft"><h3>Author</h3>
+      <p><strong>{{author}}</strong><br>ORCID: <a href="{{orcid_url}}">{{orcid}}</a></p>
+      <p style="margin-bottom:0">The code is distributed under the MIT licence © 2026 {{author}}. The application shows authorship in the bottom strip of the window and in the “About” window, and the Windows executables include author, copyright and version in their properties.</p>
+    </div>
+    <div class="card"><h3>Institutional affiliation</h3>
+      <p><strong>{{univ}}</strong><br>{{faculty}}<br>{{department}}</p>
+      <p style="margin-bottom:0">This mention is the institutional affiliation of the author: it does not imply endorsement, funding or unconfirmed ownership. The EHU logo identifies the institution on the templates, in the interface and in this manual.</p>
+    </div>
+  </div>
+
+  <h2 id="s92">9.2 How to cite CorrecTest and this manual</h2>
+  <p>If you use CorrecTest in teaching, research or training materials, cite the software with its version data. If you distribute or adapt this manual, cite the guide as well. References follow APA style, 7th edition.</p>
+  <h3>Software</h3>
+  <div class="cite"><p class="ref">Olveira-Araujo, R. (2026). <em>CorrecTest</em> (Versión {{version}}) [Software]. GitHub. <span class="url">{{apa_software_url}}</span></p></div>
+  <h3>Manual</h3>
+  <div class="cite"><p class="ref">Olveira-Araujo, R. (2026). <em>Manual de uso y resolución de incidencias de CorrecTest</em> (Versión {{version}}) [Guía práctica]. GitHub. <span class="url">{{releases_url}}</span></p></div>
+  <div class="callout info"><span class="ci">i</span><p><strong>Metadata and DOI.</strong> Citation metadata is in <code>CITATION.cff</code>, <code>codemeta.json</code> and <code>.zenodo.json</code> in the repository; you can import <code>CITATION.cff</code> into your reference manager. In this version, the Zenodo DOI is {{doi_text}}; once published, it will also be added to the metadata, the releases page and the documentation. To cite the whole project use the concept DOI; for a specific version, use that version's DOI. The official bibliographic data of the references remain in Spanish, as given above.</p></div>
+
+  <h2 id="s93">9.3 Licences and QR codes</h2>
+  <div class="license-grid">
+    <div class="license-card"><span class="lic">MIT</span><h3>Code</h3><p>Free and local software. You may use, copy, modify and distribute the code keeping the copyright notice. See <code>LICENSE</code>.</p></div>
+    <div class="license-card"><span class="lic">CC BY 4.0</span><h3>Manual and documentation</h3><p>You may share and adapt the manual and documentation giving credit to the author and the licence. See <code>LICENSE-DOCS</code>.</p></div>
+    <div class="license-card"><span class="lic">CC0 1.0</span><h3>Example data</h3><p>Example sheets and data are fictitious and dedicated to the public domain. See <code>ejemplo/LICENSE</code>.</p></div>
+  </div>
+  <p>This manual is distributed under <strong>Creative Commons Attribution 4.0 International (CC BY 4.0)</strong>: you may share and adapt it giving credit to the author and the licence. © 2026 {{author}}. The following QR codes link to the repository, the published releases and the DOI:</p>
+  <div class="qr-grid">
+    <div class="qr-card"><img src="doc_assets/comun/qr_repo.png" alt="QR code of the CorrecTest repository"><b>Source code</b><span>{{repo_label}}</span></div>
+    <div class="qr-card"><img src="doc_assets/comun/qr_releases.png" alt="QR code of the published CorrecTest releases"><b>Downloads and manual</b><span>{{releases_label}}</span></div>
+    <div class="qr-card">{{doi_qr}}<b>DOI</b><span>{{doi_text}}</span></div>
+  </div>
+  <p class="small">The repository and the releases page can also be reached by typing the addresses above in a browser. Screenshots and data of the demo batch are synthetic; they contain no real personal information.</p>
+  <div class="endnote"><strong>CorrecTest {{version}}</strong> · User manual and troubleshooting · {{date_label}}. Screenshots come from the real application run with fictitious data. It works locally, with no AI or external services. Manual licensed under CC BY 4.0 © 2026 {{author}}. Code under MIT licence.</div>
+</section>
+
+</body>
+</html>

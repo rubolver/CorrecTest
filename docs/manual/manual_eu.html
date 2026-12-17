@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="eu">
+<head>
+<meta charset="utf-8">
+<title>CorrecTest — Erabilera-eskuliburua eta gorabeheren ebazpena</title>
+<link rel="stylesheet" href="manual.css">
+</head>
+<body>
+
+<section class="cover">
+  <div class="cover-top">
+    <div class="brandmark">CT</div>
+    <div class="cover-brand">CorrecTest</div>
+    <div class="cover-edition">ERABILTZAILEAREN ESKULIBURUA · {{version}}</div>
+    <div class="cover-logo"><img src="doc_assets/comun/logo_EHU.png" alt="EHUko logotipoa"></div>
+  </div>
+  <div class="cover-kicker">GIDA PRAKTIKOA · {{date_label}}</div>
+  <h1>Erabilera-eskuliburua<span>eta gorabeheren ebazpena</span></h1>
+  <p class="cover-desc">Erantzun-orriak sortzeko, test motako azterketak zuzentzeko eta irakurketako zalantzak modu seguruan ebazteko urratsez urratseko gida.</p>
+  <div class="cover-pills">
+    <span class="pill"><b>%100 lokala</b> · adimen artifizialik eta kanpoko zerbitzurik gabe</span>
+    <span class="pill">Windows · Mahaigaina</span>
+    <span class="pill">Gaztelania · Euskara · Ingelesa</span>
+  </div>
+  <div class="cover-author">
+    <div class="ca-name">{{author}} <span>ORCID {{orcid}}</span></div>
+    <div class="ca-aff">{{univ}}</div>
+    <div class="ca-dept">{{faculty}} · {{department}}</div>
+  </div>
+  <div class="cover-visual"><img src="doc_assets/eu/14_notas_finales.png" alt="Zuzendu azterketak fitxa demostrazio-sortaren azken notekin"></div>
+  <div class="cover-stamp">Benetako pantailak · datu fikziozkoak</div>
+</section>
+
+<section id="intro">
+  <div class="eyebrow">ONGI ETORRI</div>
+  <h1 class="plain-h1">Nola erabili eskuliburu hau</h1>
+  <p class="lead"><strong>CorrecTest</strong> Windows-erako mahaigaineko aplikazioa da; inprimatzeko prest dauden erantzun-orriak sortzen ditu eta paperezko test motako azterketak zuzentzen ditu eskaneatuetatik edo argazkietatik abiatuta. Prozesu osoa zure ordenagailuan gertatzen da: ez dago adimen artifizialik, ez da irudirik bidaltzen zerbitzari batera eta ez da Interneteko konexiorik behar.</p>
+  <div class="overview">
+    <div class="ov-card"><div class="ov-ico">1</div><h3>Sortu</h3><p>Sortu A4 txantiloiak ereduarekin, blokearekin, erantzun-sarearekin, DNI/NIE kaxekin eta izkinetako markekin.</p></div>
+    <div class="ov-card"><div class="ov-ico">2</div><h3>Zuzendu</h3><p>Irakurri argazki edo PDF sorta bat, erkatu erantzun zuzenekin eta kalkulatu nota indibidualak eta azken nota.</p></div>
+    <div class="ov-card"><div class="ov-ico">✓</div><h3>Berrikusi</h3><p>Marka zalantzagarriak eta DNI irakurtezinak edo bikoiztuak pertsona batek ebazteko zain geratzen dira.</p></div>
+  </div>
+  <h2>Bide osoa bost urratsetan</h2>
+  <ol class="flow">
+    <li><i>1</i><b>SORTU TXANTILOIAK</b><span>Erabiliko duzun eredu eta blokeko bana.</span></li>
+    <li><i>2</i><b>ESKANEATU EDO ARGAZKIA ATERA</b><span>Orri lauak, argi uniformea eta lau izkinetako markak ikusgai.</span></li>
+    <li><i>3</i><b>ZUZENDU SORTA</b><span>Gehitu txantiloiak, erantzun zuzenak, puntuazioa eta karpetak 2. fitxan.</span></li>
+    <li><i>4</i><b>BERRIKUSI GORABEHERAK</b><span>Badaude: osatu berrikuspen-orria eta zuzendu berriro.</span></li>
+    <li><i>5</i><b>KONTSULTATU ETA GORDE</b><span>Excel maisua, txosten indibidualak eta azken nota DNIaren arabera.</span></li>
+  </ol>
+  <div class="grid2">
+    <div class="card soft"><h3>Kapitulu bakoitzean aurkituko duzuna</h3>
+      <p style="margin-bottom:1.4mm">1. eta 5. kapituluek eguneroko erabilera osorik azaltzen dute. 6. eta 7. kapituluek zalantzak nola ebazten diren, kalkuluak berriro egiten diren eskaneatu gabe eta ohikoenak diren erroretan nola jokatu behar den azaltzen dute. 8. kapituluak arazoen mezuak eta egiaztapen-zerrendak biltzen ditu; 9. kapituluak egiletza, lizentziak eta programa nola aipatu azaltzen ditu.</p>
+      <p style="margin:0">Pantaila-argazkiak euskarazko interfazekoak dira. Botoiak eta etiketak «komatxo artean» idatzita daude, pantailan agertzen diren bezala.</p>
+    </div>
+    <div class="card"><h3>Orrietan ikusiko dituzun zeinuak</h3>
+      <div class="callout tip" style="margin:1.3mm 0 .9mm;padding:2.1mm 2.6mm"><span class="ci">✓</span><p><strong>Ohola:</strong> denbora aurrezten duen edo erroreak saihesten dituen gomendio ona.</p></div>
+      <div class="callout warn" style="margin:0 0 .9mm;padding:2.1mm 2.6mm"><span class="ci">!</span><p><strong>Garrantzitsua:</strong> aurrera egin aurretik egin beharreko egiaztapena.</p></div>
+      <div class="callout info" style="margin:0;padding:2.1mm 2.6mm"><span class="ci">i</span><p><strong>Oharra:</strong> programaren funtzionamenduari buruzko argibidea.</p></div>
+    </div>
+  </div>
+  <div class="callout info" style="margin-top:3.2mm"><span class="ci">i</span><p><strong>Adibideei eta edizioei buruz.</strong> Eskuliburu hau CorrecTest {{version}} bertsioarekin egin da. Datu, DNI eta notak fikziozkoak dira; adibide-karpeta <code>C:\Users\Public\CorrecTest_Demo</code> da. Eskuliburu honekin batera <code>Guia_Rapida_CorrecTest.pdf</code> eta gaztelaniazko (<code>Manual_CorrecTest.pdf</code>) zein ingelesezko (<code>Manual_CorrecTest_en.pdf</code>) edizioak daude.</p></div>
+</section>
+
+<section class="toc-page">
+  <div class="eyebrow">GIDA AZKARRA</div>
+  <h1 class="plain-h1">Aurkibidea</h1>
+  <p class="lead toc-lead">Bilatu behar duzun atala segundos pare batzuetan. Lehenik bide osoa duzu; ondoren, gorabehera guztiak eta nola ebatziko diren.</p>
+  <div class="toc">
+    <a class="chapter-row" href="#intro"><span class="tnum">00</span><span class="ttl">Nola erabili eskuliburu hau</span><span class="dots"></span><span class="pg">{{intro}}</span></a>
+    <a class="chapter-row" href="#ch1"><span class="tnum">01</span><span class="ttl">Instalazioa eta lehen hasiera</span><span class="dots"></span><span class="pg">{{ch1}}</span></a>
+    <a class="sub-row" href="#s11"><span class="tnum">1.1</span><span class="ttl">Bi lan egiteko modu</span><span class="dots"></span><span class="pg">{{s11}}</span></a>
+    <a class="sub-row" href="#s12"><span class="tnum">1.2</span><span class="ttl">Hasierako pantaila</span><span class="dots"></span><span class="pg">{{s12}}</span></a>
+    <a class="sub-row" href="#s13"><span class="tnum">1.3</span><span class="ttl">Interfazaren hizkuntza</span><span class="dots"></span><span class="pg">{{s13}}</span></a>
+    <a class="sub-row" href="#s14"><span class="tnum">1.4</span><span class="ttl">Laguntza, iritziak eta bertsio-abisuak</span><span class="dots"></span><span class="pg">{{s14}}</span></a>
+    <a class="chapter-row" href="#ch2"><span class="tnum">02</span><span class="ttl">Erantzun-orriak sortzea</span><span class="dots"></span><span class="pg">{{ch2}}</span></a>
+    <a class="sub-row" href="#s21"><span class="tnum">2.1</span><span class="ttl">Txantiloia konfiguratzea</span><span class="dots"></span><span class="pg">{{s21}}</span></a>
+    <a class="sub-row" href="#s22"><span class="tnum">2.2</span><span class="ttl">PDFa gorde eta gainbegiratzea</span><span class="dots"></span><span class="pg">{{s22}}</span></a>
+    <a class="sub-row" href="#s23"><span class="tnum">2.3</span><span class="ttl">Sortutako orriaren anatomia</span><span class="dots"></span><span class="pg">{{s23}}</span></a>
+    <a class="chapter-row" href="#ch3"><span class="tnum">03</span><span class="ttl">Eskaneatuak prestatzea</span><span class="dots"></span><span class="pg">{{ch3}}</span></a>
+    <a class="sub-row" href="#s31"><span class="tnum">3.1</span><span class="ttl">Nola eskaneatu edo argazkia atera</span><span class="dots"></span><span class="pg">{{s31}}</span></a>
+    <a class="sub-row" href="#s32"><span class="tnum">3.2</span><span class="ttl">Formatuek eta antolamendua</span><span class="dots"></span><span class="pg">{{s32}}</span></a>
+    <a class="chapter-row" href="#ch4"><span class="tnum">04</span><span class="ttl">Azterketak urratsez urrats zuzentzea</span><span class="dots"></span><span class="pg">{{ch4}}</span></a>
+    <a class="sub-row" href="#s41"><span class="tnum">4.1</span><span class="ttl">Txantiloiak gehitzea</span><span class="dots"></span><span class="pg">{{s41}}</span></a>
+    <a class="sub-row" href="#s42"><span class="tnum">4.2</span><span class="ttl">Erantzun zuzenak eta puntuazioa</span><span class="dots"></span><span class="pg">{{s42}}</span></a>
+    <a class="sub-row" href="#s43"><span class="tnum">4.3</span><span class="ttl">Azken nota nola kalkulatzen den</span><span class="dots"></span><span class="pg">{{s43}}</span></a>
+    <a class="sub-row" href="#s44"><span class="tnum">4.4</span><span class="ttl">Erantzun zuzenak kargatzea Excel, CSV edo orri batetik</span><span class="dots"></span><span class="pg">{{s44}}</span></a>
+    <a class="sub-row" href="#s45"><span class="tnum">4.5</span><span class="ttl">Karpetak eta zuzenketaren exekuzioa</span><span class="dots"></span><span class="pg">{{s45}}</span></a>
+    <a class="chapter-row" href="#ch5"><span class="tnum">05</span><span class="ttl">Emaitzak interpretatzea</span><span class="dots"></span><span class="pg">{{ch5}}</span></a>
+    <a class="sub-row" href="#s51"><span class="tnum">5.1</span><span class="ttl">Erregistroa eta notak ikasleka</span><span class="dots"></span><span class="pg">{{s51}}</span></a>
+    <a class="sub-row" href="#s52"><span class="tnum">5.2</span><span class="ttl">Fitxategiak eta Excel koadernoak</span><span class="dots"></span><span class="pg">{{s52}}</span></a>
+    <a class="sub-row" href="#s53"><span class="tnum">5.3</span><span class="ttl">Noten adibide osoa</span><span class="dots"></span><span class="pg">{{s53}}</span></a>
+    <a class="chapter-row" href="#ch6"><span class="tnum">06</span><span class="ttl">Gorabeherak ebaztea eskuzko berrikuspenean</span><span class="dots"></span><span class="pg">{{ch6}}</span></a>
+    <a class="sub-row" href="#s61"><span class="tnum">6.1</span><span class="ttl">Berrikuspen-fluxua urratsez urrats</span><span class="dots"></span><span class="pg">{{s61}}</span></a>
+    <a class="sub-row" href="#s62"><span class="tnum">6.2</span><span class="ttl">Erantzun zalantzagarriak eta DNIA</span><span class="dots"></span><span class="pg">{{s62}}</span></a>
+    <a class="sub-row" href="#s63"><span class="tnum">6.3</span><span class="ttl">DNI bikoiztuak eta errorea duten orriak</span><span class="dots"></span><span class="pg">{{s63}}</span></a>
+    <a class="sub-row" href="#s64"><span class="tnum">6.4</span><span class="ttl">Zuzenketak ezin badira gorde</span><span class="dots"></span><span class="pg">{{s64}}</span></a>
+    <a class="chapter-row" href="#ch7"><span class="tnum">07</span><span class="ttl">Notak berriz kalkulatzea eta doitzea eskaneatu gabe</span><span class="dots"></span><span class="pg">{{ch7}}</span></a>
+    <a class="sub-row" href="#s71"><span class="tnum">7.1</span><span class="ttl">Erantzun zuzenik gabe zuzendu eta gero gehitu</span><span class="dots"></span><span class="pg">{{s71}}</span></a>
+    <a class="sub-row" href="#s72"><span class="tnum">7.2</span><span class="ttl">Erantzun zuzenak, puntuazioa edo haztatzea aldatzea</span><span class="dots"></span><span class="pg">{{s72}}</span></a>
+    <a class="sub-row" href="#s73"><span class="tnum">7.3</span><span class="ttl">Haztatzearen eta berreskurapenaren adibideak</span><span class="dots"></span><span class="pg">{{s73}}</span></a>
+    <a class="chapter-row" href="#ch8"><span class="tnum">08</span><span class="ttl">Arazoak konpontzea eta azken egiaztapenak</span><span class="dots"></span><span class="pg">{{ch8}}</span></a>
+    <a class="sub-row" href="#s81"><span class="tnum">8.1</span><span class="ttl">Mezu ohikoak eta zer egin</span><span class="dots"></span><span class="pg">{{s81}}</span></a>
+    <a class="sub-row" href="#s82"><span class="tnum">8.2</span><span class="ttl">Azken egiaztapen-zerrenda</span><span class="dots"></span><span class="pg">{{s82}}</span></a>
+    <a class="chapter-row" href="#ch9"><span class="tnum">09</span><span class="ttl">Nola aipatu, lizentziak eta hedapena</span><span class="dots"></span><span class="pg">{{ch9}}</span></a>
+    <a class="sub-row" href="#s91"><span class="tnum">9.1</span><span class="ttl">Egiletza eta afiliazioa</span><span class="dots"></span><span class="pg">{{s91}}</span></a>
+    <a class="sub-row" href="#s92"><span class="tnum">9.2</span><span class="ttl">Nola aipatu CorrecTest eta eskuliburu hau</span><span class="dots"></span><span class="pg">{{s92}}</span></a>
+    <a class="sub-row" href="#s93"><span class="tnum">9.3</span><span class="ttl">Lizentziak eta QR kodeak</span><span class="dots"></span><span class="pg">{{s93}}</span></a>
+  </div>
+</section>
+
+<section class="chapter" id="ch1">
+  <div class="chapter-head"><div class="num">1. KAPITULUA</div><h1>1. Instalazioa eta lehen hasiera</h1><p class="lead">Aukeratu CorrecTest nola erabili nahi duzun eta ezagutu prozesu osoa kontrolatzen duen pantaila.</p></div>
+
+  <h2 id="s11">1.1 Bi lan egiteko modu</h2>
+  <p>Proiektuaren bertsioen orrian argitaratutako bertsioek bi exekutagarri dituzte Windows-erako. Proiektua lokalean <code>construir_ejecutables.ps1</code> scriptarekin konpilatzen baduzu, <code>dist\</code> karpetan sortzen dira. Bi kasuetan ez duzu Python instalatu behar ezta Interneteko konexiorik ere erabiltzeko.</p>
+  <table>
+    <thead><tr><th style="width:25%">Exekutagarria</th><th style="width:15%">Mota</th><th>Nola erabiltzen da</th></tr></thead>
+    <tbody>
+      <tr><td><strong>CorrecTest.exe</strong></td><td>Eramangarria</td><td>Zuzen-zuzenean exekutatzen da klik bikoitzarekin; ez du instalaziorik behar. Kopiatu idazbaimena duen karpeta lokal batera.</td></tr>
+      <tr><td><strong>CorrecTest_Instalador.exe</strong></td><td>Instalatzailea</td><td>CorrecTest uneko erabiltzailearentzat instalatzen du eta lasterbideak sortzen ditu beste edozein aplikazio bezala ireki ahal izateko.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout info"><span class="ci">i</span><p><strong>Eta Windows-ek abisua erakusten badu?</strong> Bertsio honetako exekutagarriek ez dute editorearen sinadura digitalik. Windows-ek SmartScreen abisua erakutsi dezake: «Windows ha protegido tu equipo». Egiaztatu fitxategia iturri fidagarri batetik datorrela eta bere SHA-256 hash-a bertsioen orrian argitaratutakoarekin bat datorrela; horrela bada eta zure erakundeak onartzen badu, sakatu «Más información» eta «Ejecutar de todas formas».</p></div>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Dena ordenagailuan geratzen da.</strong> CorrecTest ek ez du adimen artifizialik erabiltzen, ez ditu irudiak zerbitzari batera bidaltzen eta ez du Internet behar. Eskuzko berrikuspena <code>127.0.0.1</code> helbidean bakarrik entzuten duen zerbitzari lokal batek eskaintzen du. Aplikazioak ez du telemetriarik, analitikarik ezta jarraipenik ere.</p></div>
+
+  <h2 id="s12">1.2 Hasierako pantaila</h2>
+  <p>Aplikazioa irekitzean goiburu urdin bat ikusiko duzu: <strong>CorrecTest</strong> izena, ingelesezko lelo ofiziala, <span class="quote-ui">«Hizkuntza: Euskara»</span> botoia eta <span class="quote-ui">«Honi buruz»</span> esteka; eta hiru lan-fitxa: <strong>«1. Sortu txantiloia»</strong>, <strong>«2. Zuzendu azterketak»</strong> eta <strong>«3. Laguntza eta iritziak»</strong>. Lehenengoa irekitzen da lehenespenez. Leihoa pantailaren espazio erabilgarrira egokitzen da eta fitxa guztiek barra bertikal bat dute.</p>
+  <p>Beheko zerrendan EHUren logotipoa eta izena, copyrighta <strong>© 2026 Rubén Olveira-Araujo</strong>, bertsioa eta MIT lizentzia agertzen dira. «Honi buruz» leihoak egiletza osoa biltzen du: izena, unibertsitatea, fakultatea, saila, ORCID esteka gisa eta MIT lizentziaren testua.</p>
+  <figure><img class="shot w168" src="doc_assets/eu/01_inicio.png" alt="CorrecTest-en hasierako pantaila, Sortu txantiloia fitxan"><figcaption><b>1. irudia.</b> CorrecTest-en hasierako pantaila lehenetsitako balioekin. Argazkian irteera-bideak demostrazio-karpeta publikoa aipatzen du; ohiko ordenagailuan mahaigainera jotzen du.</figcaption></figure>
+  <p>Hasierako fitxan txantiloiaren konfigurazio osoa, orrian inprimatuko diren jarraibideak, logotipoa eta gordetzeko bidea aurkituko dituzu. <span class="quote-ui">«Sortu PDF txantiloia»</span> eta <span class="quote-ui">«Ireki sortutako PDFa»</span> botoiek 2. kapituluko abiapuntua markatzen dute.</p>
+  <figure><img class="shot w126" src="doc_assets/eu/15_acerca_de.png" alt="CorrecTesti buruz leihoa egiletza eta erakundea txartelarekin"><figcaption><b>2. irudia.</b> «Honi buruz» leihoa: egiletza, unibertsitatea, fakultatea, saila, ORCID esteka gisa eta MIT lizentzia. ORCID botoiak nabigatzailea bakarrik irekitzen du sakatzean.</figcaption></figure>
+
+  <h2 id="s13">1.3 Interfazaren hizkuntza</h2>
+  <p>Hizkuntza-botoiak txandakatzen ditu klik bakoitzean <strong>Gaztelania</strong> (lehenetsitako hizkuntza), <strong>Euskara</strong> eta <strong>Ingelesa</strong>. Aldaketa berehala aplikatzen zaio interfaz osoari, elkarrizketei, lehenetsitako jarraibideei, txantiloiei, Excel txostenei eta berrikuspen-orriari; sartutako datuak gordetzen dira. Programa berriro irekitzean gaztelaniaz hasten da beti.</p>
+  <p>Eskuliburu honek euskarazko interfazeko pantaila-argazkiak erabiltzen ditu. Gaztelaniazko eta ingelesezko edizioek atal berak dituzte, interfaza bakoitzaren hizkuntzako argazkiekin.</p>
+
+  <h2 id="s14">1.4 Laguntza, iritziak eta bertsio-abisuak</h2>
+  <p><strong>«3. Laguntza eta iritziak»</strong> fitxak bertsioan sartutako berritasunak eta arazo bat jakinarazteko edo hobekuntza bat proposatzeko bideak biltzen ditu. <span class="quote-ui">«Arazo bat jakinarazi»</span> eta <span class="quote-ui">«Hobekuntza bat proposatu»</span> botoiek proiektuaren inprimaki publikoak nabigatzaile lehenetsian irekitzen dituzte, sakatutakoan bakarrik; aplikazioak ez du erantzunik ez diagnostikorik bere kabuz bidaltzen. Inprimaki bakoitzak bere esteka ikusgai eta <span class="quote-ui">«Esteka kopiatu»</span> botoia erakusten ditu, nabigatzailea ireki ez bada.</p>
+  <figure><img class="shot w168" src="doc_assets/eu/16_ayuda.png" alt="Laguntza eta iritziak fitxa berritasunekin eta inprimakiekin"><figcaption><b>3. irudia.</b> «3. Laguntza eta iritziak» fitxa: berritasun lokalak, bertsioen orrirako sarbidea eta kanpoko gorabehera- eta iradokizun-inprimakiak.</figcaption></figure>
+  <p>Fitxak datuak babesteko abisua, erantzuteko konpromisoa eta <strong>diagnostiko lokala</strong> (sei lerro: CorrecTest bertsioa, sistema eragilea, Python bertsioa, hizkuntza, exekutatutako agindua eta errore-mezua) biltzen ditu, DNI/NIEak, erabiltzailearen bidea eta fitxategi-izenak ezkutatzen dituena. Diagnostikoa <span class="quote-ui">«Diagnostikoa kopiatu»</span> botoiarekin kopiatu aurretik erakusten da eta ez da inoiz automatikoki gorde edo bidaltzen.</p>
+  <figure><img class="shot w168" src="doc_assets/eu/17_ayuda_diagnostico.png" alt="Laguntza eta iritziak fitxaren behealdea diagnostiko lokalarekin"><figcaption><b>4. irudia.</b> Fitxaren behealdea: datu pertsonalen abisua, erantzuteko konpromisoa eta kopiatzeko prest dagoen diagnostiko lokala.</figcaption></figure>
+  <div class="callout info"><span class="ci">i</span><p><strong>Bertsio-abisuak.</strong> CorrecTestek ez ditu eguneratzeak bere kabuz egiaztatzen ez du edukirik deskargatzen. Erreferentzia bakarra GitHub-en argitaratutako bertsioen orria da; <span class="quote-ui">«Ikusi argitaratutako bertsioak GitHub-en»</span> botoiarekin ireki dezakezu eskatzen duzunean. Abisuak jasotzeko, jarraitu bertsioen orri hori edo bere RSS/Atom kanala.</p></div>
+</section>
+
+<section class="chapter" id="ch2">
+  <div class="chapter-head"><div class="num">2. KAPITULUA</div><h1>2. Erantzun-orriak sortzea</h1><p class="lead">Sortu A4 PDF txantiloi bat erabiliko duzun eredu eta bloke konbinazio bakoitzeko. Txantiloi bera izango da inprimatzeko eta zuzentzeko erreferentzia.</p></div>
+
+  <h2 id="s21">2.1 Txantiloia konfiguratzea</h2>
+  <p>Lan egin <strong>«1. Sortu txantiloia»</strong> fitxan. Bete eremuak ordena honetan:</p>
+  <table>
+    <thead><tr><th style="width:25%">Eremua</th><th style="width:29%">Onartutako balioak</th><th>Zer jakin behar duzu</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Azterketaren eredua</strong></td><td>A, B, C, D, E edo F</td><td>Azterketaren bertsioa identifikatzen du. Eredua goiburuan agertzen da eta izkinetako marketan kodetuta geratzen da.</td></tr>
+      <tr><td><strong>Blokea</strong></td><td>1, 2, 3, 4 edo «Blokerik gabe»</td><td>Aukeratu «Blokerik gabe» zure azterketak blokerik erabiltzen ez badu. Kasu horretan goiburuak ez du blokerik erakusten.</td></tr>
+      <tr><td><strong>Item kopurua</strong></td><td>1etik 50era (30 lehenespenez)</td><td>Orriko galdera-kopurua. 10 baino gehiago badira, zutabe bakoitzean gehienez 10eko multzotan banatzen dira.</td></tr>
+      <tr><td><strong>Erantzun-aukerak</strong></td><td>2 = A-B · 3 = A-C · 4 = A-D · 5 = A-E</td><td>Erantzun bat baliogabetzeko X zutabea gehitzen da beti, aukera-kopurua edozein dela ere.</td></tr>
+      <tr><td><strong>Ikasgaia (aukerakoa)</strong></td><td>Testu librea</td><td>Ereduaren azpian inprimatzen da, letra larriz. Hutsik uzten baduzu, ez da agertzen.</td></tr>
+      <tr><td><strong>Data edo deialdia (aukerakoa)</strong></td><td>Testu librea</td><td>Ikasgaiaren azpian inprimatzen da, letra larriz ere.</td></tr>
+      <tr><td><strong>Erantzuteko jarraibideak</strong></td><td>Jarraibide bat lerroko</td><td>Hiru jarraibide lehenetsi daude. Inprimatzean gehienez 4 lerro onartzen dira; gehiegi badira, programak abisatuko du. «Leheneratu jarraibide lehenetsiak» botoiak jatorrizkoak berreskuratzen ditu.</td></tr>
+      <tr><td><strong>Unibertsitatearen logoa</strong></td><td>Hutsik edo PNG, JPG edo JPEG bidea</td><td>Lehenespenez EHUko logoa erabiltzen da. «Aukeratu logoa…» botoiarekin beste bat hauta daiteke; «Erabili EHUko logoa» botoiak lehenetsia berreskuratzen du.</td></tr>
+      <tr><td><strong>Gorde PDF txantiloia hemen</strong></td><td>.pdf amaieran duen bidea</td><td>Lehenespenez mahaigaina proposatzen da. Bidea idatz dezakezu edo «Arakatu…» sakatu. «Erabili aplikazioaren hautatzaile propioa…» markatzen baduzu, hautatzaile alternatiboa erabiltzen da Windowsen elkarrizketaren ordez.</td></tr>
+    </tbody>
+  </table>
+  <figure><img class="shot w168" src="doc_assets/eu/02_generar_configurada.png" alt="Sortu txantiloia fitxa eskuliburuaren adibidearekin konfiguratuta"><figcaption><b>5. irudia.</b> Adibidea konfiguratuta: A eredua, 1. blokea, 12 item, 4 aukera, «Komunikazioaren Teoria» ikasgaia eta deialdi arrunta. Fitxategia A1.pdf gisa gordeko da.</figcaption></figure>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Sortu txantiloi bat eredu eta bloke bakoitzeko.</strong> Azterketa batek bloke bereko bi eredu baditu, adibidez A1 eta B1, bi PDFak beharko dituzu. Eskuliburu honen adibiderako A1 (A eredua, 1. blokea, 12 item) eta A2 (A eredua, 2. blokea, 12 item) sortzen dira.</p></div>
+
+  <h2 id="s22">2.2 PDFa gorde eta gainbegiratzea</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div class="body"><strong>Egiaztatu eremuak</strong> eta sakatu «Sortu PDF txantiloia». Bidea .pdf-rekin amaitzen ez bada, luzapena automatikoki gehitzen da.</div></div>
+    <div class="step"><div class="n">2</div><div class="body"><strong>«Txantiloia sortu da» abisua agertuko da</strong> fitxategiaren bidearekin. Itxi elkarrizketa.</div></div>
+    <div class="step"><div class="n">3</div><div class="body"><strong>«Ireki sortutako PDFa» gaituko da</strong> eta, botoien azpian, laburpen bat ikusiko duzu: «Txantiloia sortu da: … (Eredua A · Blokea 1 · 12 item · 4 aukera (A-D))».</div></div>
+    <div class="step"><div class="n">4</div><div class="body"><strong>Ireki PDFa eta egiaztatu</strong> inprimatu aurretik: eredua eta blokea zuzenak, ikasgaia eta deialdia adierazi badituzu, item- eta aukera-kopurua, logoa eta lau izkinetako markak ikusgai.</div></div>
+  </div>
+  <figure><img class="dialog w100" src="doc_assets/eu/03_plantilla_generada.png" alt="Txantiloia sortu da elkarrizketa"><figcaption><b>6. irudia.</b> Txantiloia sortu ondorengo benetako berrespena. Fitxategia inprimatzeko eta gero zuzenketa-fitxan gehitzeko prest dago.</figcaption></figure>
+  <div class="callout warn"><span class="ci">!</span><p><strong>Ez nahastu txantiloia azterketaren enuntziatuarekin.</strong> Zuzenketa-fitxan CorrecTestek sortutako erantzun-orriaren PDFa gehitu behar duzu, ez azterketaren PDFa ezta betetako eskaneatu bat ere. Gorde jatorrizko PDFak ebakirik eta oharrik gabe.</p></div>
+
+  <h2 id="s23">2.3 Sortutako orriaren anatomia</h2>
+  <p>Txantiloia A4 orri bakar bat da, %100ean inprimatzeko eta arkatz edo boligrafo ilunez betetzeko pentsatuta. Hona hemen bere elementuak:</p>
+  <div class="anatomy">
+    <figure class="preview"><img src="doc_assets/eu/04_plantilla_A1.png" alt="CorrecTestek sortutako A1 erantzun-orria"><figcaption><b>7. irudia.</b> A1 txantiloi erreala, 12 item, 4 aukera, «Komunikazioaren Teoria» ikasgaia eta adibideko datuekin sortua.</figcaption></figure>
+    <div class="anatomy-list">
+      <div class="an"><div class="k">1</div><div><h3>Goiburua eta identifikazioa</h3><p>Ezkerreko goialdean EHUren logoa (edo aukeratutako logoa) dago. Eskuineko goialdean «MODELO A – BLOQUE 1», ikasgaia eta deialdia inprimatzen dira. Lau izkinetan erreferentzia-marka beltzak daude.</p></div></div>
+      <div class="an"><div class="k">2</div><div><h3>Jarraibideak</h3><p>Kaxak nola bete, erantzun bat bigarren errenkada markatuz nola aldatu eta X zutabea markatuz nola baliogabetu azaltzen dute. Gehienez 4 lerro inprimatzen dira.</p></div></div>
+      <div class="an"><div class="k">3</div><div><h3>Erantzun-sarea</h3><p>Galdera bakoitzak bi kaxa-errenkada ditu. Zutabeak aukeratutako aukerak (A-B, A-C, A-D edo A-E) gehi baliogabetzeko X zutabea dira. 10 galdera baino gehiago badira, sarea hurrengo zutabean jarraitzen du.</p></div></div>
+      <div class="an"><div class="k">4</div><div><h3>DNI / NIE gunea</h3><p>Zutabe bakoitza digitu bati edo kontrol-letrari dagokio; NIEek X, Y eta Z kaxak ere badituzte. Programak gune hau irakurtzen du eta letrak zenbakiarekin bat egiten duela egiaztatzen du.</p></div></div>
+      <div class="an"><div class="k">5</div><div><h3>Inprimatzeko eta zuzentzeko prest</h3><p>Inprimatu A4n %100ean, doitze edo ebakitzeke. Inprimatu orri bat ikasle eta azterketa bakoitzeko eta erabili beti jatorrizko txantiloi hau zuzentzeko. Ez idatzi eta ez egin markarik kaxetatik kanpo: izkinak eta goiburua dira zuzentzailearen erreferentzia.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="ch3">
+  <div class="chapter-head"><div class="num">3. KAPITULUA</div><h1>3. Eskaneatuak prestatzea</h1><p class="lead">Irakurketaren kalitatea irudiaren mende dago zuzenean. Eskaneatzean segundo batzuk zaintzeak berrikuspenak eta errepikapenak aurrezten ditu.</p></div>
+
+  <h2 id="s31">3.1 Nola eskaneatu edo argazkia atera</h2>
+  <div class="grid2">
+    <div class="card"><h3>Egin horrela</h3>
+      <ul class="checklist">
+        <li>Erabili ahal bada mugikorreko <strong>eskaneatze-modua</strong> (Google Drive Androiden; Notas edo Archivos iPhonean) eta sortu PDF bat sortako edo irudi bat orriko.</li>
+        <li>Aukeratu <strong>kolorea edo eskala grisa</strong>. Saihestu kontraste handiko zuri-beltzeko iragazkiak.</li>
+        <li>Jarri orria gainazal lau batean, argi uniformearekin eta flashik gabe.</li>
+        <li>Egiaztatu <strong>lau izkinetako markak</strong>, goiburua, kaxa guztiak eta DNI/NIEa ikusgai daudela.</li>
+        <li>Egiaztatu markak ilunak eta garbiak direla. Kaxa bat erdizka geratzen bada, hobe da argazkia errepikatzea.</li>
+      </ul>
+    </div>
+    <div class="card soft"><h3>Saihestu arazo hauek</h3>
+      <ul class="checklist">
+        <li>Mugikorraren edo eskuaren itzalak sarean, distirak edo paper tolestua.</li>
+        <li>Argazki okertuak, lausotuak edo izkinak markotik kanpo.</li>
+        <li>Irudiak kalitatea murrizten duten mezularitza-aplikazioekin konprimatzea.</li>
+        <li>Onartzen ez diren formatuak, hala nola <strong>HEIC</strong>. Bihurtu JPG/PNGra edo eskaneatu PDF gisa.</li>
+        <li>Fitxategiak berrizendatu edo mugitzea zuzenketaren eta berrikuspenaren artean.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout info"><span class="ci">i</span><p><strong>Eredu bat baino gehiago karpeta berean.</strong> Eredu edo bloke ezberdinetako eskaneatuak karpeta berean nahas daitezke baldin eta dagozkien txantiloi guztiak CorrecTesten gehitu badituzu. Programak orri bakoitza bere marken eta goiburuaren bidez identifikatzen du. <code>#</code> karakterea duten fitxategi-izenak eta tamaina edo orientazio ezberdinetako orriak dituzten PDFak onartzen dira.</p></div>
+
+  <h2 id="s32">3.2 Formatuek eta antolamendua</h2>
+  <p><strong>Eskaneen karpetak</strong> fitxategiak zuzenean lehen mailan eduki behar ditu; azpikarpetak ez dira zeharkatzen. Formatu hauek onartzen dira:</p>
+  <table>
+    <thead><tr><th style="width:33%">Formatua</th><th>Nola prozesatzen den</th></tr></thead>
+    <tbody>
+      <tr><td><strong>PDF</strong> (<code>.pdf</code>)</td><td>Orri guztiak ordenan irakurtzen dira. Orri bakoitza barnean <code>fitxategia.pdf#1</code>, <code>fitxategia.pdf#2</code>, etab. gisa identifikatzen da.</td></tr>
+      <tr><td><strong>Irudiak</strong> (<code>.jpg</code>, <code>.jpeg</code>, <code>.png</code>, <code>.tif</code>, <code>.tiff</code>, <code>.bmp</code>)</td><td>Fitxategi bakoitza orri bat da. Identifikatzailea fitxategi-izena da.</td></tr>
+      <tr><td><strong>Beste fitxategi batzuk</strong></td><td>Ez dira isilik alde batera uzten: onartu gabeko fitxategi bat badago (adibidez <code>.heic</code>), errorea duen orri gisa agertuko da bihurtu edo kendu ahal izateko. <code>desktop.ini</code> eta <code>Thumbs.db</code> bezalako sistema-fitxategiak alde batera uzten dira.</td></tr>
+    </tbody>
+  </table>
+  <p>Egitura sinple eta sortaka bereizia gomendatzen da. Adibidez:</p>
+  <pre class="tree"><b>CorrecTest_Demo\</b>
+├─ <b>Plantillas\</b>     A1.pdf, A2.pdf, … (jatorrizko txantiloiak)
+├─ <b>Escaneos\</b>      sortako JPG, PNG edo PDFak zuzenean
+├─ Respuestas_correctas.csv
+└─ <b>Resultados\</b>    irteera-karpeta, Escaneos karpetatik kanpo</pre>
+  <figure class="scan-pair">
+    <figure><img src="doc_assets/eu/escaneo_limpio.jpg" alt="A1 orriaren eskaneatu sintetiko garbia"><figcaption><b>01_A1.jpg.</b> Ongi markoztutako orria. Lau izkinetako markak, goiburua eta DNI osoa irudiaren barruan daude.</figcaption></figure>
+    <figure><img src="doc_assets/eu/escaneo_dudoso.jpg" alt="A1 orriaren eskaneatu sintetikoa, 4. galderan marka bikoitzarekin"><figcaption><b>03_A1.jpg.</b> Berrikustera joango den orria. 4. galderak bi aukera markatuta ditu errenkada berean; DNIA bai da irakurgarria.</figcaption></figure>
+  </figure>
+  <p class="small" style="text-align:center;margin-top:-2mm">Irudiak <b>8. irudia.</b> Demostrazio-sortaren adibide sintetikoak: eskuliburu honetako pantaila-argazkietan erabilitako benetako sarrera-irudiak dira.</p>
+  <div class="callout warn"><span class="ci">!</span><p><strong>Emaitzen karpeta bat sorta bakoitzeko.</strong> Eskuzko zuzenketak dokumentu, orri, azterketa eta orriaren hatz-markarekin lotzen dira. Ez nahastu eskaneatuak eta ez erabili irteera bera sorta ezberdinetarako. Programak ukatzen du emaitzen karpeta eskaneen karpetaren barruan egotea.</p></div>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Babestu datu pertsonalak.</strong> Eskaneatuek DNIak eta kalifikazioak dituzte. Lan egin lokalean, ez bidali kanpoko zerbitzuen bidez eta ez igo biltegitara. Gorde kopiak baimendutako gailu eta lekuetan bakarrik.</p></div>
+</section>
+
+<section class="chapter" id="ch4">
+  <div class="chapter-head"><div class="num">4. KAPITULUA</div><h1>4. Azterketak urratsez urrats zuzentzea</h1><p class="lead">«2. Zuzendu azterketak» fitxan txantiloiak, erantzun zuzenak, puntuazioa eta karpetak biltzen dira. Erantzun zuzenak aukerakoak dira: haiek gabe zuzendu dezakezu, orriak «Erantzun zuzenik gabe» utzi eta geroago kalkulatu notak.</p></div>
+
+  <h2 id="s41">4.1 Txantiloiak gehitzea</h2>
+  <p>Sakatu <span class="quote-ui">«Gehitu PDF txantiloi(ak)…»</span> eta hautatu CorrecTestekin sortutako txantiloi bat edo gehiago. Zerrendako lerro bakoitzak fitxategi-izena, detektatutako kodea, item-kopurua eta aukerak erakusten ditu; adibidez <code>A1.pdf — A1 (12 item, 4 aukera)</code>.</p>
+  <p><strong>Eskaneatuetan dauden txantiloi guztiak</strong> gehitu behar dituzu. Orri bat zerrendan ez dagoen azterketa batekoa bada, errore- orri gisa erregistratuko da. Txantiloi bat kentzeko, hautatu zerrendan eta sakatu <span class="quote-ui">«Kendu hautatua»</span>.</p>
+  <div class="callout warn"><span class="ci">!</span><p><strong>Txantiloi bikoiztuak edo prestatu gabeak.</strong> Ezin da kode bera bi aldiz gehitu, ezta sortutako txantiloiak prestatu gabeko orriekin nahastu ere. Programak «Txantiloia errepikatuta» edo «Txantiloia ez dago prestatuta. Erabili prest dagoen orri bat edo sortu berri bat.» abisua ematen du.</p></div>
+
+  <h2 id="s42">4.2 Erantzun zuzenak eta puntuazioa</h2>
+  <p>Txantiloiak gehitzean, <strong>erantzun zuzenen</strong> eremu bat agertzen da azterketa bakoitzeko. Idatzi letra bat galdera bakoitzeko, txantiloi horren aukerak erabiliz, edo gidoi bat <code>-</code> galdera bat baliogabetzeko. Zuriegiak alde batera uzten dira eta letra xeheak maiuskul bihurtzen dira. Segidak item kopurua adinako posizio kopurua izan behar du eta ezin ditu galdera guztiak baliogabetu.</p>
+  <figure><img class="shot w168" src="doc_assets/eu/06_panel_respuestas.png" alt="Erantzun zuzenen, puntuazioaren eta azken notaren panela"><figcaption><b>9. irudia.</b> Adibidearen panela: A1 = BCAADACBBDAC eta A2 = ACBBCDABDCAB. Azterketa bakoitzaren eskuinean «Erantzun zuzenik gabe» kontrol-laukia dago; azpian puntuazioa eta azken nota konfiguratzen dira.</figcaption></figure>
+  <p>Azterketa batean <span class="quote-ui">«Erantzun zuzenik gabe»</span> laukia markatzen baduzu, eremua desgaituta geratzen da eta ez da kontuan hartzen testua eduki arren: azterketa hori erantzun zuzenen zain geratzen da. Laukia desmarkatzean, eremua berriro erabilgarri dago. Laukia honek emaitzen karpeta berean zuzenketa errepikatzean gordetako erantzun zuzenak berariaz baztertzeko balio du.</p>
+  <table>
+    <thead><tr><th style="width:24%">Eremua</th><th style="width:24%">Lehenetsitako balioa</th><th>Esanahia</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Asmatua</strong></td><td>1.0</td><td>Erantzun zuzen bakoitzak gehitzen duen puntuazioa. Zero baino handiagoa izan behar da.</td></tr>
+      <tr><td><strong>Okerra</strong></td><td>-0.333333… (−1/3)</td><td>Errore bakoitzak gehitzen duen puntuazioa. Penagarria izateko zenbaki negatiboa izan behar da. Eremuak puntu edo komako hamartarrak onartzen ditu.</td></tr>
+      <tr><td><strong>Zuria</strong></td><td>0.0</td><td>Galdera zuri batek gehitzen duen puntuazioa.</td></tr>
+      <tr><td><strong>Gehienezko nota</strong></td><td>10.0</td><td>Gehienezko kalifikazioa. Zero baino handiagoa izan behar da.</td></tr>
+    </tbody>
+  </table>
+  <div class="formula"><span class="fr">Nota = max(0, puntuak) ÷ (galdera baliodunak × asmatua) × gehienezko nota</span><br><span class="fr">puntuak = asmatuak × asmatua + okerrak × okerra + zuriak × zuria</span><small>«-» bidez baliogabetutako galderak ez dira baliodunak. Nota bi hamartarrera biribiltzen da eta ez da inoiz zerotik jaisten.</small></div>
+  <div class="callout warn"><span class="ci">!</span><p><strong>Egiaztatu erantzun zuzenak zuzendu aurretik.</strong> Karaktere bat gehiegi, bat gutxi edo txantiloian existitzen ez den aukera batek aurrera egitea eragozten du. Programak zein azterketak eta zein arrazoik huts egiten duen erakusten du (adibidez, «A1 azterketa: Erantzun zuzenek 12 karaktere izan behar dituzte (ABCD edo - baliogabetutako galderarako); orain 'ABC' da.») eta ez ditu eremuak aldatzen.</p></div>
+
+  <h2 id="s43">4.3 Azken nota nola kalkulatzen den</h2>
+  <p><span class="quote-ui">«Azken nota»</span> errenkadak erabakitzen du nola konbinatzen diren DNI bereko notak azterketa edo bloke bat baino gehiago daudenean. Hiru modu baztertzaile daude:</p>
+  <table>
+    <thead><tr><th style="width:31%">Modua</th><th>Nola haztatzen du</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Batez besteko arrunta (lehenetsia)</strong></td><td>Ikaslearen nota numerikoa duten azterketa guztiek pisu bera dute.</td></tr>
+      <tr><td><strong>Galdera-kopuru osoaren arabera</strong></td><td>Nota bakoitzak bere txantiloiak duen item kopuruaren arabera pisatzen du: 24 galderako azterketa batek 12 galderako batek baino pisu bikoitza du.</td></tr>
+      <tr><td><strong>Pisu pertsonalizatuak</strong></td><td>Pisu bat esleitzen zaio azterketa-kode bakoitzari (A1, A2, B1…). Pisuak zenbaki ez-negatiboak izan behar dira eta zero baino gehiago batzen dute. 0 pisuak azterketa hori baztertzen du. Eremuak modu honetan bakarrik gaitzen dira.</td></tr>
+    </tbody>
+  </table>
+  <figure><img class="shot w168" src="doc_assets/eu/20_pesos_personalizados.png" alt="Puntuazioaren eta azken notaren kontrolak pisu pertsonalizatuekin"><figcaption><b>10. irudia.</b> Benetako kontrolak «Pisu pertsonalizatuak» hautatuta (A1: 2, A2: 1). Argazkia «Birkalkulatu notak» sakatu aurretik egin zen; emaitza 7. kapituluan kalkulatzen da.</figcaption></figure>
+  <p><strong>Nota numeriko eskuragarriak</strong> bakarrik hartzen dute parte. «Zain», «Erantzun zuzenik gabe» edo «ERREPIKATUA» egoerak ez dira kontuan hartzen konpondu arte. Ikasleak nota numeriko bakarra badu, azken nota bera da; bat ere ez badu, hutsik geratzen da. Haztatzea zuzenketarekin gordetzen da eta geroago alda daiteke eta berriro kalkulatu eskaneatuak berriro irakurri gabe.</p>
+
+  <h2 id="s44">4.4 Erantzun zuzenak kargatzea Excel, CSV edo orri batetik</h2>
+  <p>Erantzun zuzenak fitxategi batean badaude, sakatu <span class="quote-ui">«Kargatu erantzun zuzenak Excel/CSV fitxategitik…»</span>. Lehenik txantiloiak gehitu behar dira, programak kodeak, item-kopurua eta aukerak ezagutu behar baititu. <code>.xlsx</code>, <code>.xlsm</code>, <code>.csv</code> eta <code>.txt</code> onartzen dira (<code>.xls</code> zaharra ez). <span class="quote-ui">«Zer formatua izan behar du fitxategiak edo foliak?»</span> estekan sartutako laguntza irekitzen du:</p>
+  <figure><img class="shot w120" src="doc_assets/eu/07_formato_respuestas.png" alt="Erantzun zuzenen formatuaren laguntza-leihoa"><figcaption><b>11. irudia.</b> Onartutako formatuei buruzko sartutako laguntza. Leihoak kontrako barra du gainerako arau eta adibideekin.</figcaption></figure>
+  <pre class="code"><span class="c"># 1. formatua · zutabe bat azterketa bakoitzeko («;» duten CSVan gomendatua)</span>
+Pregunta;A1;A2
+1;B;A
+2;C;C
+3;A;B
+…
+<span class="c"># 3. formatua · errenkada bat azterketa bakoitzeko, segida osoarekin</span>
+Examen;Respuestas correctas
+A1;BCAADACBBDAC
+A2;ACBBCDABDCAB</pre>
+  <p>Hauek ere onartzen dira: <em>Examen | Pregunta | Respuesta correcta</em> zutabeak dituen taula bat (azterketa-zelula hutsik badago, aurreko azterketak jarraitzen du); erantzunen zutabe edo errenkada bakarra, txantiloi bakarra kargatuta dagoenean (adibidez, <code>Respuesta</code> edo <code>Correcta</code> goiburuarekin); eta azterketa bakoitzeko orri bat duen Excel koaderno bat, kodea orriaren izena duena. CSVan bereizlea <code>;</code>, koma, tabuladorea edo <code>|</code> izan daiteke.</p>
+  <figure><img class="dialog w112" src="doc_assets/eu/08_respuestas_cargadas.png" alt="CSV batetik erantzun zuzenak kargatu direlako berrespena"><figcaption><b>12. irudia.</b> <code>Respuestas_correctas.csv</code> kargatu ondorengo benetako berrespena: A1 eta A2 eremuak betetzen dira eta oraindik gainbegiratu eta «Zuzendu azterketak» edo «Birkalkulatu notak» sakatu behar da.</figcaption></figure>
+  <p><span class="quote-ui">«Irakurri erantzun zuzenak folia batetik…»</span> botoiak erantzun-orri bete bat eskaneatuz lortzen ditu erantzun zuzenak. Orri bakarreko <code>.pdf</code> fitxategia edo <code>.png</code>, <code>.jpg</code>, <code>.jpeg</code>, <code>.tif</code>, <code>.tiff</code> edo <code>.bmp</code> irudia onartzen du. Orria aplikazioan kargatutako txantiloi batekin sortua izan behar da, <code>00000000</code> DNIA letrarik gabe eraman eta galdera bakoitzean aukera bakarra markatuta izan. Galdera bat hutsik, X markatuta, hainbat aukerarekin edo zalantzazko markarekin geratzen bada, eragindako galderen gorabehera bat erakusten da eta ez da erantzunik kargatzen zuzen arte.</p>
+  <div class="callout info"><span class="ci">i</span><p><strong>Fitxategia edo orria baliozkoa ez bada, ez da ezer ukitzen.</strong> Egiaztatu kodeak kargatutako txantiloiekin bat datozela, erantzun-kopurua item kopuruaren berdina dela, letrak txantiloi horren aukeretakoak direla eta gidoiak galdera bat baliogabetu nahi duzun lekuan bakarrik agertzen direla. «Ezin izan dira erantzun zuzenak kargatu» elkarrizketak fitxategia eta arrazoia adierazten ditu.</p></div>
+
+  <h2 id="s45">4.5 Karpetak eta zuzenketaren exekuzioa</h2>
+  <figure><img class="shot w168" src="doc_assets/eu/05_corregir_configurada.png" alt="Zuzendu azterketak fitxa adibide-sortarako prest"><figcaption><b>13. irudia.</b> «2. Zuzendu azterketak» fitxa adibide-sortarako prest: A1 eta A2 txantiloiak gehituta, erantzun zuzenak kargatuta eta eskaneen eta emaitzen karpetak hautatuta.</figcaption></figure>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div class="body"><strong>Aukeratu eskaneen karpeta.</strong> Sakatu «Aukeratu karpeta…» lehen errenkadan edo idatzi bidea. Existitu behar du eta sortako irudiak edo PDFak zuzenean eduki.</div></div>
+    <div class="step"><div class="n">2</div><div class="body"><strong>Aukeratu emaitzen karpeta.</strong> Lehenespenez <code>Documentos\CorrecTest_resultados</code> proposatzen da. Erabili karpeta berri edo huts bat, eskaneen karpetatik kanpo. «Amaitzean ireki emaitzen karpeta» markatzen baduzu, Exploratzailea irekiko da amaieran.</div></div>
+    <div class="step"><div class="n">3</div><div class="body"><strong>Sakatu «Zuzendu azterketak».</strong> Botoiak blokeatzen dira eta aurrerapen-barrak prozesua martxan dagoela adierazten du. Programak orriak irakurtzen ditu, gordetako eskuzko zuzenketak aplikatzen ditu eta Excelak sortzen ditu.</div></div>
+    <div class="step"><div class="n">4</div><div class="body"><strong>Irakurri emaitza.</strong> «Birkalkulatu notak» eta «Ireki emaitzen karpeta» gaitzen dira; «Berrikusi gorabeherak…» erantzun zalantzagarriak, DNI bikoiztuak edo osatzeko dauden DNIak, eskuzko balio baliogabeak edo gorabehera blokeatzaileak badaude bakarrik gaitzen da. Beheko fitxetan erregistroa eta, badagokio, noten taula izango dituzu. 5. kapituluak irteera bakoitza azaltzen du.</div></div>
+  </div>
+</section>
+
+<section class="chapter" id="ch5">
+  <div class="chapter-head"><div class="num">5. KAPITULUA</div><h1>5. Emaitzak interpretatzea</h1><p class="lead">Zuzenketa amaitzean, CorrecTestek Excel maisu bat, orri bakoitzeko txosten bat eta, zalantzak badaude, berrikuspen-orria uzten ditu emaitzen karpetan. Ikasi seinaleak irakurtzen nota behin betikotzat eman aurretik.</p></div>
+
+  <h2 id="s51">5.1 Erregistroa eta notak ikasleka</h2>
+  <p>Zuzenketa-fitxaren behealdean bi fitxa daude: <strong>«Erregistroa»</strong> eta <strong>«Notak ikasleka»</strong>. Erregistroak irakurketaren kontua erakusten du:</p>
+  <figure><img class="shot w168" src="doc_assets/eu/09_registro_incidencias.png" alt="Adibidearen lehen pasadako erregistroa gorabehera zainekin"><figcaption><b>14. irudia.</b> Adibidearen lehen pasadako erregistroa. Barra bertikalak behean testu gehiago dagoela adierazten du: korritu behera oharrak eta irteera-bidea ikusteko.</figcaption></figure>
+  <table>
+    <thead><tr><th style="width:43%">Erregistro-lerroa</th><th>Zer esan nahi du</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Irakurritako orriak</strong></td><td>Behar bezala prozesatutako orri edo irudiak. Adibidean, 8.</td></tr>
+      <tr><td><strong>Erantzun zuzenekin zuzenduak</strong></td><td>Nota numerikoa kalkulatuta duten orriak. Adibidean, 7 lehen pasadan.</td></tr>
+      <tr><td><strong>Erantzun zuzenik gabe (osatzeko zain)</strong></td><td>Behar bezala irakurritako orriak, baina azterketa horretako erantzun zuzenik gabe. Idatzi edo kargatu eta «Birkalkulatu notak» sakatu zain.</td></tr>
+      <tr><td><strong>Berrikusteko erantzunak</strong></td><td>Marka zalantzagarria duten galderak orri batean edo gehiagotan. Adibidean, <code>03_A1.jpg</code> orriko 4. galdera.</td></tr>
+      <tr><td><strong>Osatu beharreko DNIak</strong></td><td>DNIa ziurtasunez irakurri ez den orriak.</td></tr>
+      <tr><td><strong>Errepikatutako DNIak</strong></td><td>Bloke berean bi aldiz edo gehiagotan agertzen diren DNIak. Adibidean, <code>12345678Z</code>, <code>05_A2.jpg</code> eta <code>08_A2.jpg</code> orrietan. «Bat ere ez» izan behar du edo berrikusi.</td></tr>
+      <tr><td><strong>Eskuzko balio baliogabeak</strong></td><td>Gordetako zuzenketak, balioa jada ez baita baliozkoa azterketa edo eremu horretarako. Zain geratzen dira eta zuzenketa blokeatzen dute berrikuspen-orrian konpondu arte.</td></tr>
+      <tr><td><strong>Prestatu ondoren aldatu diren orriak</strong></td><td>Eskaneatuaren edukia aurreko zuzenketa batean gordetako hatz-markaren aldean aldatu da. Aurreko eskuzko zuzenketa ez da aplikatzen eta gorabehera gisa markatzen da.</td></tr>
+      <tr><td><strong>Errorea duten orriak</strong></td><td>Lerrokatu edo irakurri ezin izan diren fitxategiak. Erregistroak fitxategia eta arrazoia zehazten ditu; ez dira berrikuspen-orrian editagarriak.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout warn"><span class="ci">!</span><p><strong>Begiratu kontagailuei, ez mezu urdinari bakarrik.</strong> Beheko egoerak zuzenketa amaitu dela adieraz dezake Excelak sortu direlako, baina «Berrikusteko erantzunak», «Osatu beharreko DNIak» edo «Errepikatutako DNIak» zero baino handiagoak badira oraindik ez duzu amaitu: sakatu «Berrikusi gorabeherak…» eta errepikatu zuzenketa gorde ondoren. Adibidearen lehen pasadan, <code>34567890V</code> «Zain» agertzen da bere A1 zutabean, <code>12345678Z</code> orriak A2 «ERREPIKATUA» du eta <code>56789012B</code> ez da oraindik agertzen, bere DNIA oraindik ez baita ezagutzen.</p></div>
+  <figure><img class="shot w168" src="doc_assets/eu/10_notas_pendientes.png" alt="Notak ikasleka taula, lehen pasadaren ondoren, zain eta errepikatu egoerekin"><figcaption><b>15. irudia.</b> «Notak ikasleka» taularen xehetasun erreala lehen pasadaren ondoren: 34567890V-k A1 nota zain du, 12345678Z-k A2 ERREPIKATUA du eta bere behin-behineko azken nota A1-ena bakarrik da (8.06).</figcaption></figure>
+
+  <h2 id="s52">5.2 Fitxategiak eta Excel koadernoak</h2>
+  <p>Emaitzen karpetan entregagarriak bakarrik geratzen dira ikusgai. Fitxategi teknikoak barneko azpikarpeta batean gordetzen dira. Hauxe da adibidearen egitura erreala gorabeherak konpondu ondoren:</p>
+  <pre class="tree"><b>Resultados\</b>
+├─ Resultados_CorrecTest.xlsx    Excel maisua
+├─ <b>examenes\</b>
+│  ├─ <b>bloque_1\</b>
+│  │  ├─ 12345678Z.xlsx
+│  │  ├─ 23456789D.xlsx
+│  │  ├─ 34567890V.xlsx
+│  │  └─ 45678901G.xlsx
+│  └─ <b>bloque_2\</b>
+│     ├─ 12345678Z.xlsx
+│     ├─ 23456789D.xlsx
+│     ├─ 56789012B.xlsx
+│     └─ X1234567L.xlsx
+├─ revision.html                zalantzen orria (beti birsortzen da)
+└─ <b>.correctest\</b>           barne-lan-fitxategiak</pre>
+  <table>
+    <thead><tr><th style="width:30%">Fitxategia edo karpeta</th><th>Edukia eta erabilera</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Resultados_CorrecTest.xlsx</strong></td><td>Bost orriko koaderno maisua: <strong>Laburpena</strong> (orri bakoitzeko errenkada bat: asmatuak, okerrak, zuriak, nota, egoera eta txosten indibiduala orrika), <strong>Ikasleak</strong> (notak azterketa bakoitzeko eta azken nota DNI bakoitzeko), <strong>Erantzunak</strong> (irakurritako letrak; laranjazko «?» zain badaude eta «—» zuria bada), <strong>Itemen analisia</strong> (zailtasuna, diskriminazioa, aukera bakoitzeko kontua eta zuriak, oharrak eta azterketa bakoitzeko KR-20 fidagarritasuna) eta <strong>Gorabeherak</strong> (zalantzak, DNI bikoiztuak, eskuzko zuzenketa baliogabeak, dokumentu aldatuak, erantzun zuzenik gabeko orriak eta erroreak).</td></tr>
+      <tr><td><strong>examenes\bloque_&lt;n&gt;\&lt;DNI&gt;.xlsx</strong></td><td>Txosten indibidual bat zuzendutako orri bakoitzeko. <strong>Laburpena</strong>, <strong>Erantzunak</strong> eta <strong>Zuzendutako irudia</strong> orriak ditu (jatorrizko orria, kaxak oharztatuta, Excelaren barruan txertatuta). Bloke bereko ereduek karpeta partekatzen dute: A1 eta B1 elkarrekin <code>bloque_1</code> karpetan. Txantiloia «Blokerik gabe» bada, <code>sin_bloque</code> erabiltzen da.</td></tr>
+      <tr><td><strong>revision.html</strong></td><td>Gorabeherak erakusten dituen orria, kaxaren edo DNIaren ebakiarekin. Ireki «Berrikusi gorabeherak…» botoitik zuzenean gorde ahal izateko. Gorabeherarik ez badago, ez duzu erabili behar.</td></tr>
+      <tr><td><strong>.correctest\</strong></td><td>Barne-karpeta: <code>datos.json</code> (berriro kalkulatzeko datu osoak), <code>correccion.toml</code> (txantiloiak, erantzun zuzenak, puntuazioa eta haztatzea), <code>resumen.json</code> (kontagailuak scriptetarako), <code>control\</code> (orri bakoitzaren kopia oharztatua) eta <code>correcciones.csv</code> (eskuzko zuzenketak, badaude). Ez ezabatu sorta berriro kalkulatu edo gorde behar duzun bitartean.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout info"><span class="ci">i</span><p><strong>DNI bera bloke ezberdinetan normala da:</strong> bere txostena bloke bakoitzaren karpetan dago. DNI bat falta bada, txostena behin-behinean <code>sin_dni_&lt;fitxategia&gt;.xlsx</code> deitzen da. DNI bera bloke berean bi aldiz agertzen bada, txostenak azterketa-kodearekin desberdintzen dira (<code>DNI_A1</code>, <code>DNI_A2</code>); azterketa bera ere errepikatzen bada, Ikasleak orriak «ERREPIKATUA» markatzen du zelula horretan. DNI errepikatu bat berrikuspen-orrian zuzendu daiteke orrietako bat gaizki markatu bazen.</p></div>
+  <div class="callout info"><span class="ci">i</span><p><strong>Nola irakurri itemen analisia.</strong> Erantzun zuzenak dituzten eta erantzun zainik gabeko azterketak bakarrik sartzen dira. Zailtasuna asmatzeen ehunekoa da eta diskriminazioa galdera hau asmatzearen eta gainerakoak asmatzearen arteko korrelazioa. Ohar bat jasoko duzu diskriminazioa 0,20 baino txikiagoa bada edo aukera okerren bat inork hautatu ez badu. Azterketa bakoitzeko KR-20 fidagarritasuna bi hamartarrekin erakusten da, edo «Ezin kalkulatu» 2 item baino gutxiago, 2 orri baino gutxiago edo bariantza osoa nulua bada.</p></div>
+
+  <h2 id="s53">5.3 Noten adibide osoa</h2>
+  <p>Hauxe da demostrazio-sortaren datu fikziozkoa gorabeherak konpondu ondoren. Puntuazioa lehenetsia da: asmatua +1, okerra −1/3, zuria 0, gehienezko nota 10 eta batez besteko arrunta.</p>
+  <table>
+    <thead><tr><th>DNI fikziozkoa</th><th>Azterketa</th><th>Asmatuak</th><th>Okerrak</th><th>Zuriak</th><th>Nota</th><th>Azken nota</th></tr></thead>
+    <tbody>
+      <tr><td rowspan="2"><strong>12345678Z</strong></td><td>A1</td><td>10</td><td>1</td><td>1</td><td>8.06</td><td rowspan="2"><strong>7.64</strong></td></tr>
+      <tr><td>A2</td><td>9</td><td>1</td><td>2</td><td>7.22</td></tr>
+      <tr><td rowspan="2"><strong>23456789D</strong></td><td>A1</td><td>7</td><td>3</td><td>2</td><td>5.00</td><td rowspan="2"><strong>6.67</strong></td></tr>
+      <tr><td>A2</td><td>10</td><td>0</td><td>2</td><td>8.33</td></tr>
+      <tr><td><strong>34567890V</strong></td><td>A1</td><td>11</td><td>1</td><td>0</td><td>8.89</td><td><strong>8.89</strong></td></tr>
+      <tr><td><strong>45678901G</strong></td><td>A1</td><td>6</td><td>4</td><td>2</td><td>3.89</td><td><strong>3.89</strong></td></tr>
+      <tr><td><strong>56789012B</strong></td><td>A2</td><td>8</td><td>2</td><td>2</td><td>6.11</td><td><strong>6.11</strong></td></tr>
+      <tr><td><strong>X1234567L</strong></td><td>A2</td><td>7</td><td>2</td><td>3</td><td>5.28</td><td><strong>5.28</strong></td></tr>
+    </tbody>
+  </table>
+  <p><strong>12345678Z</strong> ikaslearentzat, A1 nota 10×1 + 1×(−1/3) + 1×0 = 9.666… → <strong>8.06</strong> da; A2 nota 9×1 + 1×(−1/3) + 2×0 = 8.666… → <strong>7.22</strong>; eta azken nota, (8.06 + 7.22) ÷ 2 = <strong>7.64</strong>. <strong>23456789D</strong> ikaslearentzat, A1-ek (7 − 3/3) × 10/12 = <strong>5.00</strong> ematen du, A2-k 10 × 10/12 = <strong>8.33</strong> eta beraien batez bestekoa, 6.665, <strong>6.67</strong>era biribiltzen da.</p>
+  <p>Lehen pasadan, <code>34567890V</code> zain geratu zen 4. galderan marka bikoitz batengatik; berrikustean A aukeratu zen eta zuzena suertatu zen (11 asmatu, <strong>8.89</strong>). <code>12345678Z</code> ikasleak A2 ERREPIKATUA zuen <code>05_A2.jpg</code> eta <code>08_A2.jpg</code> orriek DNI bera zutelako; bigarren orrian DNI zuzena <code>56789012B</code> idatzitzean, honek <strong>6.11</strong> lortzen du eta <code>12345678Z</code> ikasleak A2 nota (<strong>7.22</strong>) eta azken nota (<strong>7.64</strong>) berreskuratzen ditu. Bi kasuak 6. kapituluan ebazten dira.</p>
+</section>
+
+<section class="chapter" id="ch6">
+  <div class="chapter-head"><div class="num">6. KAPITULUA</div><h1>6. Gorabeherak ebaztea eskuzko berrikuspenean</h1><p class="lead">CorrecTestek ez du asmatzen. Marka bat zalantzagarria edo DNI bat fidagarria ez denean, orria zain geratzen da eta programak ebaki zehatza erakusten dizu zuk erabaki dezazun. Hau da zuzentzaile arduratsuaren bihotza.</p></div>
+
+  <div class="grid2">
+    <div class="card soft"><h3>Berrikuspen-orrian ebazten diren gorabeherak</h3>
+      <ul><li><strong>Berrikusteko erantzunak:</strong> errenkada berean hainbat aukera markatuta, marka bateraezinak edo marka ahul edo partziala.</li><li><strong>Osatu beharreko DNIak:</strong> letra falta da, zenbaki osatugabea, letrak ez du bat egiten, marka ahulak edo kaxa irakurtezinak.</li><li><strong>DNI bikoiztuak:</strong> DNI bera bloke bereko bi orri edo gehiagotan, orrietako bat gaizki markatu denean.</li><li><strong>Eskuzko balio baliogabeak</strong> eta <strong>prestatu ondoren aldatu diren orriak</strong>: jada aplikatu ezin diren gordetako zuzenketak.</li></ul>
+    </div>
+    <div class="card"><h3>Eskaneatua zuzentzea behar duten gorabeherak</h3>
+      <ul><li><strong>Errorea duten orriak:</strong> izkinetako markak ez dira ikusten, lerrokatzea eskasa da, azterketa ez dago konfiguratuta, formatua ez da onartzen edo fitxategia hondatuta dago.</li><li>DNI bikoiztua, orrietako bat kopia bikoiztua denean edo jatorrizko papera gaizki markatu denean: kendu kopia edo eskaneatu berriro.</li></ul>
+    </div>
+  </div>
+
+  <h2 id="s61">6.1 Berrikuspen-fluxua urratsez urrats</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div class="body"><strong>Detektatu gorabeherak daudela.</strong> Erregistroan zero baino handiagoak diren kontagailuak agertzen dira eta noten taulan «Zain» edo «ERREPIKATUA» zelulak ikus daitezke. «Berrikusi gorabeherak…» botoia gaituta dago eta mezu urdinak ebaztera gonbidatzen zaitu.</div></div>
+    <div class="step"><div class="n">2</div><div class="body"><strong>Sakatu «Berrikusi gorabeherak…».</strong> Nabigatzailean «Berrikuspen eskuzkoa» orria irekitzen da, aplikazioak berak <code>http://127.0.0.1:&lt;portua&gt;/…/revision.html</code> helbidetik zerbitzatuta. Zerbitzari lokala da: ordenagailu horretatik bakarrik dago eskuragarri eta CorrecTest ixtean uzten du erabilgarri izaten.</div></div>
+    <div class="step"><div class="n">3</div><div class="body"><strong>Aztertu txartel bakoitza.</strong> Bakoitzak fitxategia, eragindako eremua eta arrazoia adierazten ditu. Azpian programak irakurritakoaren ebaki handitua erakusten da. DNI bikoiztu batean, inplikatutako orri bakoitzeko txartel bat agertzen da: normalean nahikoa da DNI zuzena gaizki markatutako orrian idaztea eta bestea ukitu gabe uztea.</div></div>
+    <div class="step"><div class="n">4</div><div class="body"><strong>Osatu ahal duzuna.</strong> Galdera batean, hautatu zerrendan balio oneko markari dagokion letra, edo «zurian» benetan erantzunik ez badago. DNI batean, idatzi DNI/NIE osoa letrarekin edo adostutako kode bakarra. Beste txartel batzuk hutsik utz ditzakezu; zain jarraituko dute. «Gordetako eskuzko zuzenketak» atalean «Kendu» marka dezakezu aurreko zuzenketa bat bertan behera uzteko.</div></div>
+    <div class="step"><div class="n">5</div><div class="body"><strong>Sakatu «Gorde emaitzen karpetan».</strong> Itxaron gordetako zuzenketa-kopuruarekin berrespen-mezua agertu arte. Ez itxi CorrecTest gordetzen duzun bitartean. Programak <code>.correctest\correcciones.csv</code> idazten du eta egoera-barran abisatzen dizu.</div></div>
+    <div class="step"><div class="n">6</div><div class="body"><strong>Itzuli CorrecTestera eta sakatu «Zuzendu azterketak».</strong> Gordetzeak ez ditu Excelak bere kabuz eguneratzen: errepikatu behar da zuzenketa gordetako erantzunak eta DNIak aplikatzeko. Zuzenketa bakoitza dokumentu, orri, azterketa eta orriaren hatz-markarekin lotzen da; edukia aldatzen bada, gorabehera gisa markatzen da aplikatu beharrean. Geroago eremu bererako beste zuzenketa bat gehitzen baduzu, aurrekoa ordezkatzen du.</div></div>
+  </div>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Eduki originala eskura berrikuspenan zehar.</strong> Orriaren ebakia programak zuzendutako orria da eta zalantza lokalizatzeko balio du; marka anbiguoa bada, alderatu paperarekin edo jatorrizko eskaneatuarekin erabaki aurretik. Aurrerapen partzialak gorde eta geroago itzul zaitezke: jada gordetako zuzenketak mantentzen dira.</p></div>
+  <figure><img class="shot w162" src="doc_assets/eu/11_revision_antes.png" alt="Berrikuspen eskuzkoa orria erantzun zalantzagarri batekin eta DNI bikoiztu batekin"><figcaption><b>16. irudia.</b> Berrikuspen-orri erreala osatu aurretik. Goian, <code>03_A1.jpg</code> orriko 4. galderan marka bikoitza: lehen errenkadan A eta C beteta ikusten dira. Behean, <code>05_A2.jpg</code> eta <code>08_A2.jpg</code> orrietako DNI bikoiztuaren bi DNI txartelak.</figcaption></figure>
+  <figure><img class="shot w162" src="doc_assets/eu/12_revision_guardada.png" alt="Berrikuspen eskuzkoa orria osatuta eta gordetzearen berrespena"><figcaption><b>17. irudia.</b> Orri bera 4. galderarako A aukeratu, DNI fikziozkoa <code>56789012B</code> <code>08_A2.jpg</code> orrian idatzi eta botoia sakatu ondoren. Mezu urdinak berresten du 2 zuzenketa gorde direla emaitzen barne-fitxategietan.</figcaption></figure>
+  <figure class="detail"><img class="w156" src="doc_assets/eu/13_estado_guardado.png" alt="correcciones.csv gorde ondorengo egoera-abisua"><figcaption><b>18. irudia.</b> CorrecTestek gordetako fitxategia detektatzean erakusten duen abisua: zuzenketak prest daude, baina «Zuzendu azterketak» sakatu behar duzu aplikatzeko.</figcaption></figure>
+  <p>«Zuzendu azterketak» bigarren aldiz sakatu ondoren, adibide-sortak ez du gorabeherarik. Noten taulak sei ikasleak nota numerikoekin erakusten ditu eta berrikuspen-orria ez da beharrezkoa jada:</p>
+  <figure><img class="shot w168" src="doc_assets/eu/14_notas_finales.png" alt="Azken noten taula ikasleka, gorabeherarik gabe"><figcaption><b>19. irudia.</b> Adibidearen azken emaitza zuzenketak aplikatu ondoren: 34567890V-k 8.89 lortzen du A1-en, 56789012B 6.11-rekin agertzen da A2-n eta 12345678Z-ren azken nota A1 (8.06) eta A2 (7.22) noten batez bestekoa da = 7.64.</figcaption></figure>
+
+  <h2 id="s62">6.2 Erantzun zalantzagarriak eta DNIA</h2>
+  <table>
+    <thead><tr><th style="width:24%">Erakutsitako arrazoia</th><th style="width:34%">Zer ikusi du programak</th><th>Zer egin</th></tr></thead>
+    <tbody>
+      <tr><td><strong>hainbat aukera lerro berean</strong></td><td>Agintzen duen errenkadako bi kaxa edo gehiagok betetze-atalasea gainditzen dute.</td><td>Begiratu ebakia eta, behar izanez gero, jatorrizko papera. Aukeratu benetan markatu nahi zenuen aukera. Marka bikoitza erantzun argirik gabeko errorea bada, ez bihurtu zuzen: jokatu adostutako irizpidearen arabera.</td></tr>
+      <tr><td><strong>bateraezinak diren markak</strong></td><td>X bat eta aukera bat markatuta daude agintzen duen errenkada berean.</td><td>Egiaztatu originala eta aukeratu baliozko aukera edo «zurian» galdera baliogabetu bada.</td></tr>
+      <tr><td><strong>marka ahula edo partziala</strong></td><td>Kaxaren bat hutsik eta beteta dauden atalaseen artean dago.</td><td>Egiaztatu originala: marka nahita egina eta irakurgarria bada, hautatu letra hori; baliozko erantzunik ez badago, aukeratu «zurian». Zalantzan bazaude, eskaneatu berriro orria kalitate hobearekin.</td></tr>
+      <tr><td><strong>letra falta da</strong></td><td>Ez da markatutako kaxarik detektatzen DNI/NIEaren letra-zutabean.</td><td>Idatzi DNI edo NIE osoa, letra barne. Ziurtasunez identifikatu ezin baduzu, ez asmatu: erabili adostutako kode bakarra edo eskaneatu berriro.</td></tr>
+      <tr><td><strong>zenbaki osatu gabea</strong></td><td>Digitu bat falta da edo bi marka daude zutabe berean.</td><td>Aurkitu DNIA originalean eta idatzi osoa.</td></tr>
+      <tr><td><strong>letrak ez du zenbakiarekin bat egiten</strong></td><td>DNI/NIEa irakurri zen, baina bere kontrol-letra ez da dagokiona.</td><td>Berrikusi originala: kaxa bat gaizki markatu daiteke. Idatzi DNI zuzena bere letrarekin.</td></tr>
+      <tr><td><strong>marka ahula edo hainbat marka zutabe berean</strong> / <strong>kaxak ez dira bereizten</strong></td><td>Identifikazio-gunea anbiguoa da edo ez da kalitate nahikoz lerrokatzen.</td><td>DNIa originalean irakurgarria bada, idatzi berrikuspenean. Ezer bereizten ez bada, eskaneatu berriro orria foku hobearekin.</td></tr>
+    </tbody>
+  </table>
+  <div class="callout warn"><span class="ci">!</span><p><strong>Urrezko araua: ez asmatu.</strong> Eskuzko berrikuspena giza erabaki bat erregistratzeko dago. Erantzun bat edo DNI bat ezin baduzu zehaztu originalarekin ere, ez aukeratu ausaz: eskaneatu berriro edo eskatu identifikazioa ezarritako bidetik.</p></div>
+
+  <h2 id="s63">6.3 DNI bikoiztuak eta errorea duten orriak</h2>
+  <h3>DNI bera bi aldiz agertzen da bloke berean</h3>
+  <p>Erregistroak «Errepikatutako DNIak» erakusten du eragindako identifikatzailearekin. <code>examenes\bloque_n\</code> karpetan, txosten indibidualak azterketa-kodearekin desberdintzen dira: adibidez <code>12345678Z_A1.xlsx</code> eta <code>12345678Z_A2.xlsx</code>. Errepikapena azterketa berekoa bada, Ikasleak orriak ERREPIKATUA markatzen du zelula horretan; bloke bereko eredu ezberdinak badira, bi notak agertzen dira, baina abisuak adierazten du egiaztatu behar dela ez dela orri bikoiztua ezta DNI gaizki markatua ere. DNI bera bloke ezberdinetan ez da errorea eta karpeta bereizietan gordetzen da.</p>
+  <ul>
+    <li><strong>Orri baten DNIA gaizki markatuta dago?</strong> Ireki «Berrikusi gorabeherak…», idatzi DNI zuzena orri horren txartelean (adibidez <code>56789012B</code> <code>08_A2.jpg</code> orrian), gorde eta sakatu berriro «Zuzendu azterketak». Adibidean, beste orria (<code>05_A2.jpg</code>) ukitu gabe uzten da.</li>
+    <li><strong>Orrietako bat kopia bikoiztua da?</strong> Kendu sortatik edo mugitu beste karpeta batera eta sakatu berriro «Zuzendu azterketak».</li>
+    <li><strong>Jatorrizko papera gaizki markatuta dago?</strong> Zuzendu orria berriro betez edo eskaneatuz; ez da asmatuz konpondu behar.</li>
+    <li><strong>Ikasle berak bloke ezberdinetan azterketak ditu?</strong> Ez egin ezer: ez da gorabehera eta notak azken notan konbinatuko dira.</li>
+  </ul>
+  <h3>Orri bat «Errorea duten orriak» atalean agertzen da</h3>
+  <p>Errore horiek erregistroan eta Excel maisuaren Gorabeherak orrian agertzen dira, baina ez dira berrikuspen-orrian editatzen. Aurkitu fitxategia eta jokatu mezuaren arabera:</p>
+  <table>
+    <thead><tr><th style="width:39%">Mezua edo egoera</th><th>Nola konpondu</th></tr></thead>
+    <tbody>
+      <tr><td><em>«no se ven las marcas de las esquinas: no sé qué modelo es»</em></td><td>Izkinetako marka bat edo gehiago falta dira edo ez dira ikusten ebakuntza, itzal edo kalitate eskasetik. Eskaneatu berriro orri osoa eta laua.</td></tr>
+      <tr><td><em>«alineación deficiente (…); vuelve a escanear la hoja»</em>, <em>«no se parece a la plantilla»</em> edo <em>«no se puede enderezar»</em></td><td>Argazkia okertuta, lausotuta, gehiegi biratuta dago edo ez dator baliozko txantiloi batekin bat. Errepikatu argazkia argi eta foku onekin; egiaztatu azterketa horretarako sortutako orria erabiltzen duzula.</td></tr>
+      <tr><td><em>«es el examen B1, que no está en la configuración»</em></td><td>Eskaneatua PDF txantiloia gehitu ez duzun eredu edo blokekoa da. Gehitu falta den txantiloia eta zuzendu berriro.</td></tr>
+      <tr><td><em>«formato no admitido o archivo dañado (usa JPG, PNG o PDF)»</em></td><td>Bihurtu HEIC edo beste formatu batzuk JPG/PNGra, edo sortu berriro hondatutako PDFa. Karpetako kanpoko fitxategi bat ere izan daiteke.</td></tr>
+      <tr><td><em>«No hay imágenes ni PDF en …»</em></td><td>Eskaneen karpeta hutsik dago edo azpikarpetak edo onartu gabeko fitxategiak bakarrik ditu. Kopiatu irudiak eta PDFak zuzenean aukeratutako karpetara.</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="s64">6.4 Zuzenketak ezin badira gorde</h2>
+  <h3>Gomendatutako erabilera: berrikuspena CorrecTestetik irekitzea</h3>
+  <p>«Berrikusi gorabeherak…» sakatzean, CorrecTestek zerbitzari lokala abiarazi eta orria irekitzen du <span class="quote-ui">«Gorde emaitzen karpetan»</span> botoiarekin. Irekita jarraitu behar du berrikuspena osatu eta gordetzen duzun bitartean. «Ezin izan da gorde: … Egiaztatu CorrecTest irekita dagoela.» bezalako mezua agertzen bada, itzuli aplikaziora, sakatu berriro orri eguneratua irekitzeko eta errepikatu gordetzea. Zerbitzaria ez bada abiarazten, «Ezin da berrikuspena ireki» elkarrizketak «Ezin izan da zerbitzari lokala abiarazi: …» adierazten du: itxi eta ireki berriro CorrecTest, edo erabili gordetze alternatiboa. Nabigatzailea ireki ezin bada, «Ezin da nabigatzailea ireki» agertzen da helbide osoarekin kopiatzeko.</p>
+  <h3>B plana: fitxategia eskuz gordetzea</h3>
+  <p><code>revision.html</code> klik bikoitzarekin ireki baduzu (<code>file://</code> helbidea) edo nabigatzaileak diskoan ezin badu idatzi, ez da zuzenean karpetan idazten. Kasu horretan orriak <span class="quote-ui">«Deskargatu correcciones.csv»</span> botoia eskaintzen du eta abisatzen du: «Deskargatu da. Mugitu emaitzen karpetako .correctest azpikarpetara.». Aplikatzeko:</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div class="body"><strong>Osatu txartelak eta sakatu deskargatzeko botoia.</strong> Nabigatzaileak <code>correcciones.csv</code> izeneko fitxategia gordeko du (edo <code>correcciones (1).csv</code>, Deskargak karpetan bat bazegoen).</div></div>
+    <div class="step"><div class="n">2</div><div class="body"><strong>Aurkitu sortaren emaitzen karpeta</strong> eta sartu barneko <code>.correctest</code> azpikarpetan. Exploratzailean ez baduzu ikusten, aktibatu «Elementu ezkutuak» edo idatzi bide osoa helbide-barran.</div></div>
+    <div class="step"><div class="n">3</div><div class="body"><strong>Mugitu edo kopiatu deskargatutako fitxategia</strong> <code>resultados\.correctest\</code> karpetara, <code>correcciones.csv</code> izen zehatzarekin, dagoena badago ordezkatuz. Ez utzi Deskargak karpetan ezta <code>resultados\</code> erroan ere.</div></div>
+    <div class="step"><div class="n">4</div><div class="body"><strong>Sakatu berriro «Zuzendu azterketak».</strong> Programak zuzenketak irakurri eta Excelak birsortuko ditu. Aplikatu direla egiaztatzen duzu erregistroan dagozkion zain diren elementuak desagertzen direlako.</div></div>
+  </div>
+</section>
+
+<section class="chapter" id="ch7">
+  <div class="chapter-head"><div class="num">7. KAPITULUA</div><h1>7. Notak berriz kalkulatzea eta doitzea eskaneatu gabe</h1><p class="lead">Erantzunak irakurri ondoren, CorrecTestek beharrezko datuak emaitzen karpetan gordetzen ditu. Erantzun zuzenak geroago gehi ditzakezu, balio bat zuzendu edo haztatzea aldatu eta Excel guztiak segundo batzuetan egunera ditzakezu.</p></div>
+
+  <h2 id="s71">7.1 Erantzun zuzenik gabe zuzendu eta gero gehitu</h2>
+  <p>Erantzun zuzenak aukerakoak dira. Utzi hutsik oraindik ez dituzun eremuak (edo markatu «Erantzun zuzenik gabe» berariaz baztertu nahi dituzun azterketetan) eta sakatu <span class="quote-ui">«Zuzendu azterketak»</span>. Programak erantzunak eta DNIak irakurri eta orri horiek <strong>«Erantzun zuzenik gabe»</strong> egoeran utziko ditu; erregistroak «Erantzun zuzenik gabe (osatzeko zain)» lerroan adierazten du. Excelak jada sortzen dira irakurritako erantzunekin, baina oraindik ez da nota numerikorik egongo azterketa horietarako.</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div class="body">Idatzi erantzun zuzenak dagokion azterketaren eremuan, dituzunean, edo kargatu Excel/CSV fitxategi batetik edo orri bete batetik.</div></div>
+    <div class="step"><div class="n">2</div><div class="body">Sakatu <span class="quote-ui">«Birkalkulatu notak»</span>. Ez da beharrezkoa irudiak berriro irakurtzea. Asmatuak, okerrak, zuriak eta notak berriro kalkulatzen dira, eta Excel maisua eta txosten indibidualak eguneratzen dira.</div></div>
+    <div class="step"><div class="n">3</div><div class="body">Amatzean «Azken notak» abisua eta «Notak ikasleka» taula agertzen dira. Egiaztatu erregistroan ez dela jada «Erantzun zuzenik gabe» geratzen eta notak espero diren bezalakoak direla.</div></div>
+  </div>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Erantzun zuzenak beranduago iristen direnean erabilgarria.</strong> Azterketaren egunean eskaneatu eta erantzun zuzenak dituzunean kalkula ditzakezu notak. Erantzun zalantzagarriak berrikusi arte zain jarraituko dute, erantzun zuzenak jada badaude ere. Emaitzen karpeta berean zuzenketa errepikatzen baduzu, gordetako erantzunak mantentzen dira; erabili «Erantzun zuzenik gabe» laukia horietakoren bat baztertzeko.</p></div>
+
+  <h2 id="s72">7.2 Erantzun zuzenak, puntuazioa edo haztatzea aldatzea</h2>
+  <p><span class="quote-ui">«Birkalkulatu notak»</span> botoia irteera-karpetan emaitzak daudenean gaitzen da. Azterketa baten erantzun zuzenak, puntuazioa edo azken nota konbinatzeko modua aldatzen badituzu, editatu kontrolak eta sakatu botoi hori: Excelak irizpide berriekin birsortuko dira eskaneatu gabe. Geroago CorrecTest berriro ireki eta lehendik dagoen emaitzen karpeta idatzi edo hautatzen baduzu, programak aurreko datuak ezagutzen ditu eta gordetako notak eta konfigurazioa kargatzen ditu, honela abisatuz: «Aurreko emaitzak kargatu dira … karpetatik. Erantzun zuzenak edo puntuazioa aldatu ditzakezu eta «Birkalkulatu notak» sakatu eskaneatuak berriro irakurri gabe.».</p>
+  <ul>
+    <li>Erantzun zuzen berriek luzera edo letra egokiak ez badituzte, «Berrikusi erantzun zuzenak edo puntuazioa» elkarrizketa ikusiko duzu eta ez da ezer berriro kalkulatuko.</li>
+    <li>Pisu pertsonalizatuek zenbaki ez-negatiboak izan behar dute eta zero baino gehiago batzen dute; 0 pisuak azterketa bat baztertzen du azken notaren kalkulutik.</li>
+    <li>Gordetako erantzun zuzenak mantentzen dira emaitzen karpeta berean zuzenketa errepikatzean. Sorta ezberdinetarako, erabili beti irteera-karpeta ezberdin bat.</li>
+    <li>Irakurritako erantzunak, berretsitako DNIak eta eskuzko zuzenketak ez dira galtzen berriro kalkulatzean: notak eta Excelak bakarrik eguneratzen dira.</li>
+  </ul>
+
+  <h2 id="s73">7.3 Haztatzearen eta berreskurapenaren adibideak</h2>
+  <p>Hartu adibideko <strong>12345678Z</strong> ikasle fikziozkoa, A1 = <strong>8.06</strong> eta A2 = <strong>7.22</strong> notekin. Bi azterketek 12 item dituzte demostrazioan:</p>
+  <table>
+    <thead><tr><th style="width:35%">«Azken nota» ezarpena</th><th>Kalkulua</th><th>Azken nota</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Batez besteko arrunta (lehenetsia)</strong></td><td>(8.06 + 7.22) ÷ 2</td><td><strong>7.64</strong></td></tr>
+      <tr><td><strong>Galdera-kopuru osoaren arabera</strong></td><td>Biek 12 pisatzen dute: (8.06×12 + 7.22×12) ÷ 24</td><td><strong>7.64</strong></td></tr>
+      <tr><td><strong>Pisu pertsonalizatuak</strong> A1: 2, A2: 1</td><td>(8.06×2 + 7.22×1) ÷ (2+1)</td><td><strong>7.78</strong></td></tr>
+      <tr><td><strong>Pisu pertsonalizatuak</strong> A1: 0, A2: 1</td><td>A1 baztertuta geratzen da; A2 bakarrik zenbatzen da</td><td><strong>7.22</strong></td></tr>
+    </tbody>
+  </table>
+  <p>A2 txantiloiak 12 itemen ordez 24 izango balitu, «Galdera-kopuru osoaren arabera» moduak 12 eta 24 pisuak aplikatuko lituzke eta A2ri garrantzi handiagoa emango lioke: (8.06×12 + 7.22×24) ÷ 36 = 7.50. 10. irudiak pantailan sartutako A1: 2 eta A2: 1 pisuak erakusten ditu; ezarpen horrekin «Birkalkulatu notak» sakatzean, 12345678Z-ren azken nota 7.64tik 7.78ra pasatzen da.</p>
+  <div class="callout info"><span class="ci">i</span><p><strong>Haztatzen ez diren egoerak.</strong> «Zain», «Erantzun zuzenik gabe» eta «ERREPIKATUA» ez dira nota numerikoak eta ez dute batez bestekoan parte hartzen. 34567890V berrikuspena baino lehen zain badago, bere azken nota hutsik dago. Ikasle batek A1 eskuragarri eta A2 zain baditu, behin-behineko azken nota A1-ena bakarrik da A2 konpondu arte; horixe gertatzen zaio 12345678Z-ri A2 ERREPIKATUA markatuta duenean lehen pasadan (behin-behineko azken nota 8.06).</p></div>
+  <div class="callout tip"><span class="ci">✓</span><p><strong>Erantzun zuzenak gaizki jarri zenituen?</strong> Zuzendu dagokion eremuan eta sakatu «Birkalkulatu notak». Irakurritako erantzunak, eskuzko zuzenketak eta DNIak mantentzen dira; notak eta Excelak eguneratzen dira. Ez duzu sorta berriro eskaneatu behar.</p></div>
+</section>
+
+<section class="chapter" id="ch8">
+  <div class="chapter-head"><div class="num">8. KAPITULUA</div><h1>8. Arazoak konpontzea eta azken egiaztapenak</h1><p class="lead">Gorabehera gehienak bide oker batek, bat ez datozen erantzun zuzenek edo errepikatu behar den eskaneatu batek azaltzen dituzte. Taula honek ohikoenak diren mezuak eta egoerak beren soluzioarekin lotzen ditu.</p></div>
+
+  <h2 id="s81">8.1 Mezu ohikoak eta zer egin</h2>
+  <div class="figrow">
+    <figure><img class="dialog w72" src="doc_assets/eu/18_falta_plantilla.png" alt="Txantiloia falta da abisua"><figcaption><b>20. irudia.</b> Txantiloirik gehitu gabe «Zuzendu azterketak» sakatzean agertzen den abisua.</figcaption></figure>
+    <figure><img class="dialog w76" src="doc_assets/eu/19_error_respuestas.png" alt="Erantzun zuzen osatu gabeak idaztean emandako benetako errorea"><figcaption><b>21. irudia.</b> Benetako errorea «ABC» idaztean A1 txantiloiak 12 item dituenean.</figcaption></figure>
+  </div>
+  <table>
+    <thead><tr><th style="width:27%">Mezua edo egoera</th><th style="width:29%">Zergatik gertatzen da</th><th>Nola konpontzen da</th></tr></thead>
+    <tbody>
+      <tr><td><strong>«Txantiloia falta da»</strong></td><td>«Zuzendu azterketak» sakatzen da zerrendan PDF txantiloirik gabe.</td><td>Sakatu «Gehitu PDF txantiloi(ak)…» eta hautatu sortako ereduetarako sortutako txantiloiak.</td></tr>
+      <tr><td><strong>«Eskaneatuak falta dira»</strong></td><td>Eskaneen karpetaren bidea hutsik dago.</td><td>Idatzi bidea edo sakatu «Aukeratu karpeta…» eta hautatu argazkiak edo PDFak dituen karpeta.</td></tr>
+      <tr><td><strong>«Karpeta ez da aurkitu»</strong></td><td>Eskaneen bidea ez da existitzen edo unitatea ez dago eskuragarri.</td><td>Egiaztatu bidea, unitate eramangarria edo sare-konexioa eta saiatu berriro.</td></tr>
+      <tr><td><strong>«Irteera-karpeta falta da»</strong> / <strong>«Irteera-karpeta baliogabea»</strong></td><td>Ez zen helbururik adierazi edo emaitzen karpeta eskaneen karpetaren barruan dago.</td><td>Aukeratu emaitzen karpeta bereizi bat, adibidez <code>Lote_Enero\Resultados</code>.</td></tr>
+      <tr><td><strong>«Txantiloi baliogabea»</strong></td><td>PDFa ez da CorrecTestek sortutako txantiloia, hondatuta dago, edukia aldatu zen edo orria ez dago prestatuta.</td><td>Erabili 1. fitxarekin sortutako jatorrizko PDFa. Galdu bada, sortu berriro datu berberekin.</td></tr>
+      <tr><td><strong>«Txantiloia errepikatuta»</strong> / <strong>«Konbinazio baliogabea»</strong></td><td>Bi PDFek kode bera dute edo prestatu gabeko orri bat beste txantiloiekin nahastu da.</td><td>Utzi txantiloi bakarra kodea bakoitzeko eta gehitu sortutako eta prest dauden txantiloiak bakarrik.</td></tr>
+      <tr><td><strong>«Berrikusi erantzun zuzenak edo puntuazioa»</strong></td><td>Erantzun zuzenak luzera okerrarekin edo onartu gabeko letrarekin; galdera guztiak baliogabetuta; puntuazioa ez numerikoa; asmatua edo gehienezko nota zero baino handiagoa ez izatea; pisu negatiboak, ez-numerikoak edo zero batzen dutenak.</td><td>Irakurri elkarrizketaren xehetasuna: azterketa eta arrazoia adierazten ditu. Zuzendu balioa eta sakatu botoia berriro. Adibidean, A1-ek 12 karaktere onartzen ditu A, B, C, D eta «-» artean (21. irudia).</td></tr>
+      <tr><td><strong>«Ezin izan dira erantzun zuzenak kargatu»</strong></td><td>Fitxategiak edo orriak ez du formatu ezagungarririk, kargatu gabeko kodea erabiltzen du, erantzun-kopuruak ez du bat egiten edo txantiloian existitzen ez diren aukerak ditu.</td><td>Berrikusi formatua «Zer formatua izan behar du fitxategiak edo foliak?» atalean. Gehitu behar diren txantiloiak. Errore batek ez ditu eremuak aldatzen.</td></tr>
+      <tr><td><strong>«No hay imágenes ni PDF en …»</strong></td><td>Karpeta hutsik dago edo azpikarpetak edo <code>desktop.ini</code> eta <code>Thumbs.db</code> bezalako fitxategi alde batera utziak bakarrik ditu.</td><td>Jarri irudiak edo PDFak zuzenean karpetan, ez azpikarpetetan. HEIC edo onartu gabeko beste formatu batzuk badaude, «Errorea duten orriak» gisa agertuko dira: bihurtu JPG/PNGra edo PDFra.</td></tr>
+      <tr><td><strong>«Errorea duten orriak: n»</strong></td><td>Lerrokatu ezin diren orriak, kargatutako txantiloirik gabeko eredu batekoak, irakurtezinak edo onartu gabeko formatua dutenak.</td><td>Kontsultatu xehetasuna Erregistroan eta Gorabeherak orrian. Eskaneatu berriro, bihurtu edo gehitu falta den txantiloia; ondoren errepikatu zuzenketa (6.3 atala).</td></tr>
+      <tr><td><strong>«Berrikusteko erantzunak»</strong>, <strong>«Osatu beharreko DNIak»</strong> edo <strong>«Errepikatutako DNIak»</strong> zero baino handiagoak</td><td>Ez da hutsegitea: giza erabakia behar duten markak edo identifikazioak dira.</td><td>Sakatu «Berrikusi gorabeherak…», osatu eta gorde; itzuli «Zuzendu azterketak». Zalantzak geratzen badira, errepikatu prozesua (6. kapitulua).</td></tr>
+      <tr><td><strong>«Eskuzko balio baliogabeak: n»</strong></td><td>Gordetako zuzenketa batek balio duen balio bat du jada azterketa edo eremu horretarako.</td><td>Ireki «Berrikusi gorabeherak…»: txartelak «Gordetako balio baliogabea: …» markatzen du. Zuzendu balioa edo kendu zuzenketa «Gordetako eskuzko zuzenketak» atalean eta zuzendu berriro.</td></tr>
+      <tr><td><strong>«Prestatu ondoren aldatu diren orriak: n»</strong></td><td>Eskaneatua aurreko zuzenketa baten hatz-markaren aldean aldatu da.</td><td>Gordetako zuzenketa ez da orri berrian aplikatzen. Ireki berrikuspena gorabehera ebazteko, leheneratu jatorrizko fitxategia edo zuzendu berriro hutsetik aldaketa nahita egina bada.</td></tr>
+      <tr><td><strong>«Erantzun zuzenik gabe» egoera duten orriak</strong></td><td>Azterketa horretako erantzun zuzenak falta dira edo «Erantzun zuzenik gabe» laukia markatuta dago; erantzunak jada irakurri ziren.</td><td>Idatzi edo kargatu erantzun zuzenak eta sakatu «Birkalkulatu notak». Ez eskaneatu berriro.</td></tr>
+      <tr><td><strong>Nota bat ez dator espero denarekin</strong></td><td>Erantzun zuzen okerrak, «-» bidez baliogabetutako galdera, «Okerra» zeinu positiboarekin edo nahi ez bezalako haztatzea.</td><td>Egiaztatu erantzun zuzenak, «Okerra»-ren zeinua, txantiloiaren aukerak eta azken nota modua; zuzendu eta sakatu «Birkalkulatu notak». Kalkuluak eta biribiltzea 4.2 eta 4.3 ataletan azaltzen dira.</td></tr>
+      <tr><td><strong>«Ezin izan da gorde: … Egiaztatu CorrecTest irekita dagoela.»</strong></td><td>Aplikazioa itxi zen edo berrikuspen-zerbitzari lokala galdu zen.</td><td>Ireki berriro orria «Berrikusi gorabeherak…» botoitik eta gorde. Beste aukera gisa, erabili deskarga eta mugitu <code>correcciones.csv</code> <code>.correctest\</code> karpetara (6.4 atala).</td></tr>
+      <tr><td><strong>«Ezin da berrikuspena ireki»</strong></td><td>Zerbitzari lokalak ezin izan du abiarazi.</td><td>Egiaztatu CorrecTest irekita dagoela, itxi programaren beste prozesu batzuk eta saiatu berriro. Irauten badu, berrabiarazi ordenagailua edo erabili 6.4-ko eskuzko fluxua.</td></tr>
+      <tr><td><strong>«Ezin da nabigatzailea ireki»</strong></td><td>Nabigatzaile lehenetsiak ez zuen erantzun edo ez dago konfiguratuta.</td><td>Erabili abisuan agertzen den helbide osoa edozein nabigatzailetan edo erabili 6.4-ko eskuzko fluxua.</td></tr>
+      <tr><td><strong>Windows-en fitxategi edo karpeta elkarrizketak huts egiten du</strong></td><td>Ordenagailuaren arazo bat Windowsen hautatzaile natiboarekin.</td><td>1. fitxan, markatu «Erabili aplikazioaren hautatzaile propioa…» laukia eta sakatu botoia berriro. Bidea zuzenean idatz edo itsats dezakezu eremuetan.</td></tr>
+      <tr><td><strong>Baimen-errorea Excel bat eguneratzean</strong></td><td>Fitxategia Excelen irekita dago edo beste programa batek blokeatzen du.</td><td>Itxi koadernoa Excelen eta sakatu «Birkalkulatu notak» edo «Zuzendu azterketak» berriro.</td></tr>
+      <tr><td><strong>Berrikuspenak ez ditu Excelak aldatzen</strong></td><td><code>correcciones.csv</code> gorde zen baina zuzenketa ez zen errepikatu.</td><td>Sakatu «Zuzendu azterketak» CorrecTesten. Egiaztatu emaitzen karpeta bera dela eta fitxategia <code>.correctest\correcciones.csv</code> bidean dagoela.</td></tr>
+      <tr><td><strong>«Berrikusi gorabeherak…» ez da gaitzen</strong></td><td>Ez dago erantzun, DNI edo gorabehera blokeatzailerik zain, edo oraindik ez dago irakurketarik emaitzen karpetan.</td><td>Gorabeherarik ez badago, ez dago berrikusteko ezer. Bazituela uste bazenuen, exekutatu lehenik «Zuzendu azterketak» eta begiratu erregistroaren kontagailuak.</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="s82">8.2 Azken egiaztapen-zerrenda</h2>
+  <div class="grid2">
+    <div class="card soft"><h3>Zuzendu aurretik</h3>
+      <ul class="checklist">
+        <li>Eredu eta bloke bakoitzeko txantiloi bat sortu dut eta %100ean inprimatu dut, ebakitzerik gabe.</li>
+        <li>Eskaneatuak lauak, garbiak, JPG/PNG/PDF formatuan eta lau izkinetako markak ikusgai dituzte.</li>
+        <li>Beharrezko txantiloi guztiak gehitu ditut; bakoitzak kodea eta item-kopuru zuzena erakusten du.</li>
+        <li>Erantzun zuzenak irakasle-taldearekin berrikusi ditut: luzera, letrak, aukerak eta baliogabetutako galderak.</li>
+        <li>Asmatua, okerra, zuria eta gehienezko nota balioak azterketaren irizpideak dira; haztatzea adostutakoa da.</li>
+        <li>Emaitzen karpeta eskaneen karpetatik kanpo dago eta ez ditu sorta ezberdinak nahasten.</li>
+      </ul>
+    </div>
+    <div class="card soft"><h3>Zuzendu ondoren</h3>
+      <ul class="checklist">
+        <li>Erregistroa irakurri dut: ez da geratzen «Erantzun zuzenik gabe», berrikusteko erantzunik, osatu beharreko DNIK, errepikatutako DNIK, eskuzko balio baliogaberik, aldatutako orririk ezta errorea duten orririk ere.</li>
+        <li>Gorabeherak bazeuden, originala berrikusiz konpondu ditut, zuzenketak berrikuspen-orritik gorde ditut eta «Zuzendu azterketak» sakatu dut berriro.</li>
+        <li>Excel maisua ireki dut eta Laburpena, Ikasleak, Erantzunak, Itemen analisia eta Gorabeherak orriak egiaztatu ditut.</li>
+        <li>Txosten indibidualak espero diren bezalakoak dira <code>examenes\bloque_n\</code> karpetan eta zuzendutako irudia dute.</li>
+        <li>Azken nota hautatutako irizpidearekin eta bi hamartarreko biribiltzearekin bat dator.</li>
+        <li>Emaitzak baimendutako leku batean gordetzen ditut eta ez ditut eskaneatuak, DNIak edo notak ordenagailutik kanpo partekatzen.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout tip" style="margin-top:4mm"><span class="ci">✓</span><p><strong>Gomendioa azterketa errealetarako.</strong> Azterketa ofizial batekin erabili aurretik, egin proba pilotu bat sorta txiki batekin eta berrikusi kopiak oharztatuta. Egiaztatu izkinetako markak osorik inprimatzen direla, irakurketa zuzena dela eta notak eskuzko kalkuluarekin bat datozela.</p></div>
+</section>
+
+<section class="chapter" id="ch9">
+  <div class="chapter-head"><div class="num">9. KAPITULUA</div><h1>9. Nola aipatu, lizentziak eta hedapena</h1><p class="lead">CorrecTest software librea eta dokumentazio irekia da. Kapitulu honek egiletza, afiliazio instituzionala, programa eta eskuliburua aipatzeko erreferentziak, lizentziak eta hedapenerako QR kodeak biltzen ditu.</p></div>
+
+  <h2 id="s91">9.1 Egiletza eta afiliazioa</h2>
+  <div class="grid2">
+    <div class="card soft"><h3>Egilea</h3>
+      <p><strong>{{author}}</strong><br>ORCID: <a href="{{orcid_url}}">{{orcid}}</a></p>
+      <p style="margin-bottom:0">Kodea MIT lizentziarekin banatzen da © 2026 {{author}}. Aplikazioak egiletza leihoaren beheko zerrendan eta «Honi buruz» leihoan erakusten du, eta Windows-eko exekutagarriek egilea, copyrighta eta bertsioa dituzte propietateetan.</p>
+    </div>
+    <div class="card"><h3>Erakunde-afiliazioa</h3>
+      <p><strong>{{univ}}</strong><br>{{faculty}}<br>{{department}}</p>
+      <p style="margin-bottom:0">Aipamena egilearen erakunde-afiliazioa da: ez dakar babesik, finantzaketarik ezta berretsi gabeko titulartasunik ere. EHUren logotipoak erakundea identifikatzen du txantiloietan, interfazan eta eskuliburu honetan.</p>
+    </div>
+  </div>
+
+  <h2 id="s92">9.2 Nola aipatu CorrecTest eta eskuliburu hau</h2>
+  <p>CorrecTest irakaskuntzan, ikerketan edo prestakuntza-materialetan erabiltzen baduzu, aipatu softwarea bere bertsio-datuekin. Eskuliburu hau banatu edo egokitzen baduzu, aipatu gida ere. Erreferentziak APA estiloari jarraitzen diote, 7. edizioa. Erreferentziak gaztelaniaz ematen dira, argitalpen-datu ofizialak diren bezala.</p>
+  <h3>Softwarea</h3>
+  <div class="cite"><p class="ref">Olveira-Araujo, R. (2026). <em>CorrecTest</em> (Versión {{version}}) [Software]. GitHub. <span class="url">{{apa_software_url}}</span></p></div>
+  <h3>Eskuliburua</h3>
+  <div class="cite"><p class="ref">Olveira-Araujo, R. (2026). <em>Manual de uso y resolución de incidencias de CorrecTest</em> (Versión {{version}}) [Guía práctica]. GitHub. <span class="url">{{releases_url}}</span></p></div>
+  <div class="callout info"><span class="ci">i</span><p><strong>Metadatuak eta DOIa.</strong> Aipamen-metadatuak biltegiko <code>CITATION.cff</code>, <code>codemeta.json</code> eta <code>.zenodo.json</code> fitxategietan daude; <code>CITATION.cff</code> zure erreferentzia-kudeatzailean inporta dezakezu. Bertsio honetan, Zenodo DOIa {{doi_text}}; argitaratzean, metadatuetara, bertsioen orrira eta dokumentaziora ere gehituko da. Proiektu osoa aipatzeko erabili kontzeptuaren DOIa; bertsio zehatz bat aipatzeko, bertsio horren DOIa.</p></div>
+
+  <h2 id="s93">9.3 Lizentziak eta QR kodeak</h2>
+  <div class="license-grid">
+    <div class="license-card"><span class="lic">MIT</span><h3>Kodea</h3><p>Software librea eta lokala. Kodea erabil, kopiatu, aldatu eta banatu dezakezu copyright-oharra mantenduz. Ikus <code>LICENSE</code>.</p></div>
+    <div class="license-card"><span class="lic">CC BY 4.0</span><h3>Eskuliburua eta dokumentazioa</h3><p>Eskuliburua eta dokumentazioa partekatu eta egokitu ditzakezu egiletza eta lizentzia aipatuz. Ikus <code>LICENSE-DOCS</code>.</p></div>
+    <div class="license-card"><span class="lic">CC0 1.0</span><h3>Adibide-datuak</h3><p>Adibide-orriak eta datuak fikziozkoak dira eta domeinu publikora lagatzen dira. Ikus <code>ejemplo/LICENSE</code>.</p></div>
+  </div>
+  <p>Eskuliburu hau <strong>Creative Commons Aitortu 4.0 Nazioartekoa (CC BY 4.0)</strong> lizentziarekin banatzen da: partekatu eta egokitu dezakezu egiletza eta lizentzia aipatuz. © 2026 {{author}}. Hona hemen QR kodeek estekak: biltegira, argitaratutako bertsioetara eta DOIra:</p>
+  <div class="qr-grid">
+    <div class="qr-card"><img src="doc_assets/comun/qr_repo.png" alt="CorrecTest biltegiko QR kodea"><b>Iturburu-kodea</b><span>{{repo_label}}</span></div>
+    <div class="qr-card"><img src="doc_assets/comun/qr_releases.png" alt="CorrecTest-en argitaratutako bertsioen QR kodea"><b>Deskargak eta eskuliburua</b><span>{{releases_label}}</span></div>
+    <div class="qr-card">{{doi_qr}}<b>DOI</b><span>{{doi_text}}</span></div>
+  </div>
+  <p class="small">Biltegia eta bertsioen orria goiko helbideak nabigatzailean idatziz ere kontsulta daitezke. Pantaila-argazkiak eta demostrazio-sortako datuak sintetikoak dira; ez dute benetako informazio pertsonalik.</p>
+  <div class="endnote"><strong>CorrecTest {{version}}</strong> · Erabilera-eskuliburua eta gorabeheren ebazpena · {{date_label}}. Pantaila-argazkiak datu fikziozkoekin exekutatutako benetako aplikaziotik datoz. Lokalean funtzionatzen du, adimen artifizialik eta kanpoko zerbitzurik gabe. Eskuliburua CC BY 4.0 lizentziarekin © 2026 {{author}}. Kodea MIT lizentziarekin.</div>
+</section>
+
+</body>
+</html>

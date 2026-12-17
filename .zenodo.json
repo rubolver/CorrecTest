@@ -1,0 +1,24 @@
+{
+  "title": "CorrecTest: Automated Multiple-Choice Exam Correction for Higher Education",
+  "description": "CorrecTest es una aplicación de escritorio y de línea de órdenes, local y sin conexión, que genera hojas de respuestas PDF para exámenes tipo test en papel y corrige lotes a partir de escaneos o fotografías. Deriva los casos dudosos a revisión manual, calcula notas individuales y finales, y genera informes en Excel con análisis de ítems (dificultad, discriminación, distractores, avisos y fiabilidad KR-20). Incluye interfaz en castellano, euskera e inglés y documentación asociada.",
+  "creators": [
+    {
+      "name": "Olveira-Araujo, Rubén",
+      "orcid": "0000-0003-4797-8746",
+      "affiliation": "Universidad del País Vasco / Euskal Herriko Unibertsitatea (EHU), Facultad de Ciencias Sociales y de la Comunicación, Departamento de Comunicación Audiovisual y Publicidad"
+    }
+  ],
+  "keywords": [
+    "multiple-choice exams",
+    "exam correction",
+    "OMR",
+    "educational technology",
+    "item analysis",
+    "open-source software"
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "language": "spa"
+}

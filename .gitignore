@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+build/
+build_pyinstaller/
+.venv/
+dist/
+resultados*/
+escaneos/
+_build_log.txt
+.correctest/
+docs/manual/manual_guess.*
+docs/manual/manual_final.html
+docs/manual/manual_raw.pdf

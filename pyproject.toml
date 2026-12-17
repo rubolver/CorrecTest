@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "correctest"
+dynamic = ["version"]
+description = "Automated multiple-choice exam correction for higher education: printable answer sheets, OMR grading, manual review and Excel reports"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "Rubén Olveira-Araujo" },
+]
+keywords = ["exam correction", "multiple-choice", "OMR", "education", "open-source"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Education",
+]
+dependencies = ["numpy", "opencv-python-headless>=4.7", "pypdfium2", "pypdf", "reportlab", "pillow", "openpyxl"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/rubolver/CorrecTest"
+Repository = "https://github.com/rubolver/CorrecTest"
+Issues = "https://github.com/rubolver/CorrecTest/issues"
+Releases = "https://github.com/rubolver/CorrecTest/releases"
+
+[project.scripts]
+correctest = "correctest.cli:main"
+correctest-gui = "correctest.gui:main"
+
+[tool.setuptools]
+packages = ["correctest"]
+
+[tool.setuptools.package-data]
+correctest = ["recursos/*"]
+
+[tool.setuptools.dynamic]
+version = {attr = "correctest.__version__"}
